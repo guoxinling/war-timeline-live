@@ -1,20 +1,584 @@
 {
-  "generatedAt": "2026-11-29 03:28",
+  "generatedAt": "2026-11-29 13:18",
   "entries": [
     {
-      "time": "2026-11-29 02:51",
+      "time": "2026-11-29 12:47",
+      "actor": "US",
+      "action": "通报",
+      "place": "Tehran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US-Iran war: Tehran reportedly used Starlink internet service to attack US forces; Musk fumed over unauthorised use - Livemint",
+      "sources": [
+        "Livemint"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZGhvMWJTTy1nZ3VNRm1JV2ZYR09BcXhLTWdhRnNockRlc0VXcU1oYy1XZENNR0VzR0RvXzJPVmNCZWpUbGtYbFdnRGRyWTluci1sVUNMU2hpWl9FajJYVlhUM1ZsQjhmc2dLa2pqMnlicHZUTWI0S0VRZ1l4UHBTQUZ2TmMtelBPbG9Wb3BmSGdBRnhOaEhjbEhaOElRNVg4dzl4N0p1aEJJZnA1T1ZJMWNKRC1WbU5yTkdfVzBoVk1fc3gyU3dqbDE3VzdEekN5T3ZUYzhPQkV2eURmelpacHZEcXdETi1MUVJPOFN6MVZlVTF4UVdFckcweGFTN0FLbkHSAYcCQVVfeXFMTnNnWVFIVVpQZTVETjRQbHZVTllhYjY1bHY2cXNHdHkwTGUyMlZyUlAyNUkxMWlmdlZLNjRQOVBfdE5lTUhmUVlHUmtLbUlHakZpWmV1Smx0SzdlamZYcHJYVEZfaXhCQ1loS0dkNGpmdkVvOFZTaklQcDluSkVDOWZwaEx3bTZ6Z0tQM2hOVTN0cXRaWU5SeEJMVGJJWGxTSEJBLXpVZmZ1VV9qQWpOVC01alZkeDJNbnlOTnE3TTFPQS1uWnlwZjhhdUVMYkx3YVM3WkxJRGs0eGFXTmFQMXN3dGsySGwwSFpDdXlBNkE4cWJIUjRidDRqRmttSlpaQmJEUHJhSU0?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 12:40",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran suspected of using Starlink satellite system to attack US forces - Laodong.vn",
+      "sources": [
+        "Laodong.vn"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMi1ZOS14d2Q5Q0hJcWUtUEJtTTJJRUduX2lreUVJODZpdUhfT3NwNGZKSVd6XzF0dmQ0bWxLRzU5ZVZZeVc5M2VGbTRiYURwRTJWNkJyRlVjUXFCaHRsY3hHbkdmNC05WFE2Ym0zakgyUFFVLXo1QTd4emVLOFVMbEtUVmN2anN5SjMxZmF0eHhjaGdBUDVZWTJSUURzMUt2SzdtQTlfZ094YVRqZGdPX3RfWQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 12:33",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Aaj English TV",
+      "sources": [
+        "Aaj English TV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbWoyanM3ZkdlVXdzZXVQUUpYYk15Y25OMUZPb0pfb19QSEliZWVaTXZlelNmQ2J6TFQ4Q1kxYVItRkpLd2ZXdG54QlRSMWpRUXRIbEtxMGd4OVBZVmRGdFgzVFdHTlhTUVI1SXFjeUQxbzdtMWYzV1o3RW1VWC03cnVXM0tncUZOVDJ4NXpKdkVlaVZnZkZKWThnTEfSAVNBVV95cUxPX1JwdTRKclVabWk3X2hQR0tiRHdWbFhsOFp4QVpFSURMS0dEdlpTQ3YxZFQxclp2TVg2b2FoUGtWbENEUExFR05HNGQ2UnhQV2puMA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 12:24",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran used Starlink in attacks on US forces, Washington Post reports - Aaj English TV",
+      "sources": [
+        "Aaj English TV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxONllBZnBUY0J2RHlsbzJVNjhnWVA5MHZqRFkzZmZYWHlUS21yVDc4RU1CRExBeHFucjdrN2p6emZ4WmV5VG0wdDFCd1JrUlRKRDZIbHQ4Ny00OGsxdlU3UFV3ZFlFYWdhc3RIcE42cHFVSmVpT0NrUlg2akxQaklPS0hZUm54V1hnM3FkOUk2MHhqbk5BMU9qaWpkZzV0aUJDRUFvdV9qMNIBU0FVX3lxTFBtX1c5WEE5dlRBaDgyRmYxX0RSdzJXcGtwaVpQZ0pmWExPVXFWUFl0dkMyVkVZMnphZTh1X3RxWHlyQ1hOWElCeWJxc2xtYl9IbTNB?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 11:22",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel-Gaza news today: 2 watchmen for Doctors Without Borders killed in Israeli strike in Gaza Strip - ABC7 Bay Area",
+      "sources": [
+        "ABC7 Bay Area"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQajZfdzRaUHlQUFo4TFZ0OGV0NndSSkNramlZc2lQOGNnSGZ5Yk42bVRtTnJLenpRbFl0MkVibEhJRHhlRm1IQl95SVB6SHhQZ3pCSEpodGJja3NGUk9YZnBXbDVCMFAtYXpjZ0tLSW1SLTJVcDZJNHQ0Y3dlTFVtSVEwY0U2anhaQ2ZtMlN6Ymk1LU1pWjVTMkN5Mkd6MVhxUmZBUG5nUnNjTW1IYlg1NVE2RnhxTzlU0gG4AUFVX3lxTFBqNl93NFpQeVBQWjhMVnQ4ZXQ2d1JKQ2tqaVlzaVA4Y2dIZnliTjZtVG1Ockt6elFsWXQyRWJsSElEeGVGbUhCX3lJUHpIeFBnekJISmh0YmNrc0ZST1hmcFdsNUIwUC1hemNnS0tJbVItMlVwNkk0dDRjd2VMVW1JUTBjRTZqeFpDZm0yU3piaTUtTWlaNVMyQ3kyR3oxWHFSZkFQbmdSc2NNbUhiWDU1UTZGeHFPOVQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 11:15",
+      "actor": "Iran",
+      "action": "发射",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran Used Starlink to Coordinate Drone Attacks on U.S. Forces - Udaipur Kiran",
+      "sources": [
+        "Udaipur Kiran"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUdHWF9wNlFHRkdtdTU5eVZBUHEzV0tvT1lRMDh1dHNTSW80bHRYdk5GSmlUS2ljREhHdDBYcXNHeDZOdVJCWS1TRWszakhIcGRGSVphbTVRTzFtZUdybnNwNHgtMW5wcC1QdkFqUGZCY1VjcnlyX3c0LTM0QXkyNTRqazZmUUE5ZklHSTNIbw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:49",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran used Elon Musk's Starlink in attacks on US forces — Washington Post - TRT World",
+      "sources": [
+        "TRT World"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tZENoM2FibFp4RUtLNWhfZU1Yb1FKTElLZU9FMi1EQXgtSS05bWxydjdwTFZuXzFQLUZpTkE4QW9TZHVjTkFsaHJLbVdYeDRsbkpMc1Z1UVI?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:39",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness - Al Jazeera",
+      "headline": "Israel: Netanyahu, Eisenkot to Meet for Coalition Talks - Tempo.co English",
+      "sources": [
+        "Tempo.co English"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcXRQbThVU3otZ1ZMajQyNklnajB5ZTVKcFJneVhodGVoNUtScVF0REVOV3ZPaU1rM3ZCNlQxbG1BOV9jdkJUZWFiWjFXMWlNbnpxWHRCQnY0LWt0bVVpMFg4NVZ2R3JRaldGSFRVTjZuekRnU09UdXAzU2tBUVFyclc1T00zbDVZX2FiN2h3NA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:17",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran Used Starlink In Attacks On US Forces, Elon Musk Was 'Enraged': Report - NDTV",
+      "sources": [
+        "NDTV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0ZfWXhiUDNBRE9TVGdkTWhtNGRFUXZfSk01RmdZVjYyUFhCZzFodGt5VXpSOWJ1OVc1Zy16X2M1VVJFc0M4cExpbWUteXRVNHJKdjU2a3V5NHZNYXVWeE1MeWVuemw1WGd5UncxcWd6ZVdsOUVzeURvellwXzh6Y1JyNVpzNDJGT0hSS3pVSHgxajBYVzZfeEI0NEQyNTlHelp3eHRKOTdFYW45VlRDOUVDZVIwVkhWa0htaXBEck9PUnFhQTUyeUdYeTFIWDNvOThR0gHbAUFVX3lxTFB6ZkIwOXNWVUMzN0NMTlJQRTdaYTJON0tyZEo2X1FvT3kwWl9uZWhEbmxjczVCRFBwN0Facm1mOUFWT19zOU1BMWFPWUlqS0F2YjE0R2JlRHYyY1BRcm1xM2hEcnZqX0N2bVJyaDQxSjI2ZHRscDZrVjBTSmxJTFZjSUVJSVYwV3Q3eDRJMzlsRldkREZMY2ZOSDFfQjkwWDJuN0otMEthdlhKRGlvLVJYS21UOWdQcG8tNmRXSlZhSjlXSUljMS1JbnpzRGNWTi1BLVFzU0xWM0lFdw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:12",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Uneasy ceasefire - can diplomacy prevent another escalation as 2027 approaches - Greater Kashmir",
+      "sources": [
+        "Greater Kashmir"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGxhT3NPOUpfMndzVVphdnpkNlBLZzl6SmQtd19aRUVUVHItZHpqQ1JmdW9tcjdwaTl3ZHd2OW4zeUNRV3BsdU4zTENyRW1nejE2M1kta1ZXbThzYWxyUXpweExLaHdVS1V3UXotbXJZLU9wTm5oc21DeGh3VGt3LWtoRWpTUTJrVk5wWDJ2MkxscTBYNzdmT05kbUVfdVZHMEl4NGY3akp4RjhNSDJ0ay01LW8xS0lpT1lzMUdTMTRiQdIBxwFBVV95cUxNcllnLVdzVTRhb3NzaEhZd25UZ3VZMDNsUEw5d1RwaG9KUmVPU0pseThONDBYN0JTNXVKck40S3ZYd21SYUhjWXl1TWFyLXF1YUxzcjk1b0szdTNobmRQbnNmcmg4TlVtZlo4NmxWSmhiYjhpTkVyXzR2VEJOS3ZsRXhZYnFNZlM3bUlxalBFRTZGaHlMWk0yUS1xWUhtZ2NOOFl5b2JnejhXMExmTVZnWnU3cEJlWDlDV1RTT0JDWkNLOFdpYXdV?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:10",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Live - Iran used Musk's Starlink to coordinate attacks on US forces, report says - Iran International",
+      "sources": [
+        "Iran International"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 10:03",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Jerusalem",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Former IDF commander warns Israel lacks strategy on multiple fronts - The Jerusalem Post",
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGVTMzNndqMkVZaWRMeC1BdDV5Qi1XY0JlVm56UHhpNGFaR2lROUhLcWE3ekVkSHhlUmhxTmV0a0p3ZGVTTjFINVZwUkE1eXl6VkxxNnU2bl80cDBLWG9PcXRXM3NoT2tMRVFMVUVR?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 09:43",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Islamic State Claims Attack That Killed 13 Niger National Guard Members - The Defense Post",
+      "sources": [
+        "The Defense Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTbGJobE92TFNCT2l6T2gyUGVJT2lJU3pkRFRtdm5oZ091bWF1bjg3RGJ1R0kxRUZDM1FNUGZFLWZnVy1hMU9uZmd3WGNMY3luZERaS3NkcHRJd3JMRlBaV0FKaXJNb2R5SmpUQ3BKMXNobmxjYUhLU3pn0gF6QVVfeXFMUFNsYmhsT3ZMU0JPaXpPaDJQZUlPaUlTemREVG12bmhnT3VtYXVuODdEYnVHSTFFRkMzUU1QZkUtZmdXLWExT25mZ3dYY0xjeW5kRFpLc2RwdEl3ckxGUFpXQUppck1vZHlKalRDcEoxc2hubGNhSEtTemc?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 09:38",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran Used Elon Musk’s Starlink to Support Military Operations Against U.S. Forces Despite Efforts to Block Enemy Access — Classified CENTCOM Assessment Raises Questions About SpaceX’s Role in the War - NewsBreak: Local News & Alerts",
+      "sources": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNQzVnNW53VWRLZXNYbzlpU2xRZWs1bVBMSHE5V1d1ZXlaWDNGeWtIQU12eGd3OE9ZNElpX0E3U1hRaUdTd0tJX2tPSE5WTTN6Vi1uZVhMUGtpRHVIbFNBNFJRRjhqdnh2SW9LYVlWbVRWQzFfcE5Bb1JPWUpaM2owT3VGa3djTjFNTVM2TFRHVGtDWEkxR2JoSkRhb2gxYk5XOER6WnlxM21Sa2Mzd1FXRFFtR3hMa2xicl9fOVBBYUNKZEZUMzI2V2U0V1dkaXhGTVFIc2xzM3FfZzlibkVwX2hyLWZSLXNXRXNlY19vQnRYU04xcVBxbWxVRzU2VU5PTGFIY3pfd21WdjhiRUhPRW1ZTmFsc2pnTWhaMXNMdlFsWEVKdS1ub2xSUUVVY1VycDZPQlMwcS1PLWo4ZThPaXVDdTQ5THFQVWhKQWhPSFowbnptbXAtNXNWd3BGNmFRbGppdGdLd25sREZkN09uNUJ0M1ZOZw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 09:25",
+      "actor": "US",
+      "action": "发射",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Middle East Violence Escalates as Iran and Joint US‑Israel Forces Launch New Missile & Drone Waves - News On AIR",
+      "sources": [
+        "News On AIR",
+        "News On AIR"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVE1OXdqcC1sN0xLYkNJTS1qY0ljOUcwN3Nmc3hpOTZXZW5pUzlRelNlenJUSWxDSTVMVnBJcURJSTh0cEhSdnAzaF9EYUFaRkJjOTIyaDFTOHhWdUVGcmFvMnc1Uzh1dnUzdmtDQXBMRlFPOHctZGE0NGhNSEJCZFhVVzhNQVB2ay1DMkUtaTNzblpGeWl3eUpaTzhSZUJkSmdLV0FaelhneFM0UFpyck5IZFhlWEVxZWYyd0w0c1hhRnc?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVE1OXdqcC1sN0xLYkNJTS1qY0ljOUcwN3Nmc3hpOTZXZW5pUzlRelNlenJUSWxDSTVMVnBJcURJSTh0cEhSdnAzaF9EYUFaRkJjOTIyaDFTOHhWdUVGcmFvMnc1Uzh1dnUzdmtDQXBMRlFPOHctZGE0NGhNSEJCZFhVVzhNQVB2ay1DMkUtaTNzblpGeWl3eUpaTzhSZUJkSmdLV0FaelhneFM0UFpyck5IZFhlWEVxZWYyd0w0c1hhRnc?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 08:46",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran war live: Iranian currency plunges to record low as inflation and sanctions intensify - Arabian Business",
+      "sources": [
+        "Arabian Business",
+        "Arabian Business"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 08:00",
+      "actor": "Israel",
+      "action": "发射",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel Strikes Hezbollah Rockets at Radwan Force Camp in Lebanon - The Defense Post",
+      "sources": [
+        "The Defense Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRTZVeXU4aGlEc1ZDRWM1TU9hV2ZJUm1TQ1gxeUNkaXNVaVItN3ZHQWZ0NDJid21DR1Z6eVBOWjVwbkZBeUFVQ1Fhazk3RFJudVJReUhVbk95VDBBN3dwbE8zWlo0Tll1VE8xZ3U0SDE4YUJuMmdIbtIBfkFVX3lxTE9ZYXZtQlVwbGJhY2tycFdFa2JSWnZSTWJZSE1OTDRyREdJVkZla0RCMndqeEJnMENDa2tLaHNjVEF2YmNfelhxWHR3WVRWSS01S0tVMmNQRDQ1TXdPdnFWNWlaRm1ZNUZOZVY4Qjg3SVRoTVR0REFfVUxNRlFUQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 07:48",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government - The Express Tribune",
+      "sources": [
+        "The Express Tribune"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHF4SVd0YWFnOUcxUnBrdDJBLU4wNDUwS2ZxbWdMbXJhUEVIM1NZRGxGa1lXWG9kUGFQdW15RWdudHpnUFpaSEpWRHhNdElmcWJvMkZsZmNma05mYlBDVG14TTE2UGlibzhiYlhvcm1xSUtnM0Zsa1F6RmZNT0pZSXhoOXNQZHlTWHNQdVhFTkVIalRRYWZ1c0FDYldKWlRObUtDRl9ic0NSbmNfRTdmdVBUeWh1QnBPT2NKUW9HUUhCSlJNSzFHcg?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 07:41",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "U.S. Disables Iran-Linked Vessel in Gulf of Oman - Wisevoter",
+      "sources": [
+        "Wisevoter"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSS0zUk9GRC1aYldTN0NNS1RNT05pUVh4UTlCOXlTa3dsZlRnVkp5RXZjX21ZZGxZRVdHTGh3LWRlT09CTVZta1Q4QzlxbXR0cVBLZ0xjM1J0YlBTYkxmdlpYaHBJUldQY3FGNldLblFCeWZFUWRPTGdUVG5qYnlhN2N6V0NwMmxkbmR6QUpUMkF2aG03MkVINQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 07:25",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports - CNBC",
+      "sources": [
+        "CNBC"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 06:58",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Starlink in the service of Iran - Israel National News",
+      "sources": [
+        "Israel National News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsejQtNmYya3FnRE1mZ0lxMG1qYURyV3dESHhvbFpaVEJkVjhHR1l3Qkc4UWJWelg5Rlh2bmlJcmpTWVRZbUVmTkdWSUtteW9VV1EyUUZBbHItUQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 06:36",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Abbas Araghchi | Iran, Education, Life, Biography, War, & Nuclear Diplomacy - Britannica",
+      "sources": [
+        "Britannica"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Wa0M3c0FyUzhwZklhaEJ3bWRfaE4xcFdtcXJCTzR5QmwxemVkUDFpUXVqRmJRZkNWS0EtNkZRX01hNWNHdXMwLXQzTFREUUhzejZndFd5Ykc1YkF1czBkaQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 05:38",
+      "actor": "Iran",
+      "action": "空袭",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike - upi",
+      "sources": [
+        "upi"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 05:31",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran used Musk’s Starlink to support attacks on US forces at start of war - report - The Jerusalem Post",
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybFdpMWM0S282RjhrQllZeHp4TzNDNW02dkVTN3dxWjBXbUNFcWp5bUVWYVBYTW4zR0pWYjVTS2twNjJ0V0RMcmtKYnJDaVp3Zi14d21Gb2xUVXV1LTBYSFBEckl3OTZDS1E?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 05:21",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot - Al Jazeera",
       "sources": [
         "Al Jazeera"
       ],
       "links": [
         "https://news.google.com/rss/articles/CBMitwFBVV95cUxORU54NG9SMTJXWW9zTDctTUlLZnNlM0ZqLVpfNExJbXNfVURUNnVNTi1Gb2pWdmNrOTZHVklCVnBmTEpYdUYyV0lkckVjSG12RXUxZ19YNFg2UTF6eFEweTBSOFRieU5PNW9Wbm01TVE5U0VGZUVEdE5kRDRyb3VXbDVEcXhBZHNvUjFmeUVaVTl4N1BNNUhTc0NsYW1FbHpsUXlrWGt6NHVwT1VnSURKcHgyRDlDbkHSAbwBQVVfeXFMTmExc1BwSWRldG1WWmc3cFlkZUF6SmhDUW9CTVQzc0FiMWYyS0REMXIxeG5rdUgycWVVb05KVXBmSlpITi03ZlBBLVdmb2U3ZGQtTDA1RkVBOWdyU2U1bXNjVXRfMGt4alVFOEVlQTVmMEFCV1ZaR2l6dHVtQll3TVZzdjU3ak1BX2lVaTVWRHItdmVMTm1oUkVLT2Q3WWpPTGduYUN2X2s3UTEtMXV1dldYVkJocTdld3Q4eEU?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 05:04",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff - Pittsburgh Post-Gazette",
+      "sources": [
+        "Pittsburgh Post-Gazette"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSG9Wd1NNb2lQVG95dXBXeUt2VlpBWVF2OVJhWTRZaVRWRUh2MUk4dzhwZEx2MVZkSzNaRVpfRXpBTlZUcUFkU05yU3pxdjRDY08zWjBNRUYtUW5udzVrQThtaGljN2NVdnN6eWRQMC1mQkdpVW5rc0wzMFJJWEU1dmlNQmsydTRiYVZNYlllSjFDdjhXcWs1V1lEQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 04:59",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure",
+      "sources": [
+        "Beinsure"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 04:43",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iranian Threat Looms as Israel and U.S. Heighten Military Preparedness - وردنا",
+      "sources": [
+        "وردنا"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTGhqYzM3cEdTUFRpNnNIQVhjaGdqVnR6TlRDSENQRE1UUUx0RW9Iekt3Tlp4VnFaVzNhVjhRNDJRWklnLUY5eFhGLU01aXpCMlM1c3AzOVVnTWs4clduNVRvbHZiUXBGb0tENl9KZFRNWXp5SnNiWTRtMXBIRGhnUV9ZQS0tanZUTWw0T3JfQTA0SHc1djZCblV2dF9NLW0yS2ZUY0ZTeWpYVFZkU2pqVzJn?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 04:37",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Keane: Iran Won’t Break U.S. Blockade As Nuclear And Chemical Threats Loom - Tampa Free Press",
+      "sources": [
+        "Tampa Free Press"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3Q4QWRCNVV1MmZzajl6YkVwV3czMWtJbWxVY1pKZ3M4RTB4V1d1RzRpWmN6c3ZXUWNaX1pRU3haMXQ2VXFBYzdvVEVfMlJCTXpVZFBnUHptWnFfc3JVeFFQR2dSYnV4RzNvT1didU1jRTJvN3JrUG1iUXplZkJkMzMxMF9Wd3NpN3R4ZUk0dERCY0FLQjljajBicGQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 03:56",
+      "actor": "Iran",
+      "action": "空袭",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran warns it will strike anywhere on Earth as RAF base faces drones and Netanyahu eyes Dec 1 attack - Bankingnews",
+      "sources": [
+        "Bankingnews"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeUVSOXdUaVF0ZF9SaDJfOVFkVUdQQmRYSU5ENHlWbFc2S0xXY1dmZzYxMlIydHg5MzMyTjY4Ukxqa0pOSUNiOFgwMnhpcUxZeEtscmRUZ2MtUTlqblpYQ0hYNDdwZFo2eFFFOGcxQkVwejQwQm9VM3dZLTBMVjVvWEhLWVo3cU9vR09mYnVsMEYyYXBhMzZPWVlqeE1sXzVnZXN4LUVXY1UtQ3hJb1FTcjlVcjNmUEFPMDBfMDdLaWd2VmY5Nk1rTVEwT2J1NnlSb0RoMnJaakJzMm1ySzkyT1NsSl80STUwYnRlZ0JNMnQtNzdoODc5Szl4Y2w1bUZULXVuMQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 03:49",
+      "actor": "US",
+      "action": "空袭",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US Rejects Iran Claims of Carrier Strike and Hormuz Tolls - cwibc.co.id",
+      "sources": [
+        "cwibc.co.id"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pY0E3TGlXZmg1MjRaYV9NOWFQUy1CN2pTUTJiSzNEOXlQNk5rb1ZUWk1TRkN5RjBBTF9UVWtlNjVmUjItS2dxZTE2TXJVMkpTQjgyUXhSRkVjZEk2dTNjLWdB?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 03:40",
+      "actor": "Israel",
+      "action": "发射",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran Threatens Launch Sites as Hamad bin Jassim Warns Israel - Sada Elbalad English",
+      "sources": [
+        "Sada Elbalad English"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnNKcjl6SnNLYnNuOWp6UnJoZkpNUnY1V21Zdi1VRnNXbHpmN0dOTk1ORnAyc0J5RG9Ud1YyMmxjSHU1bmdmUFE1ZkJMUDZ6ZjgyM05TTFB5d0J4eE5ialhXMGxydDdGbHdsLV9YVUJnajlpVTNyTk9xcU13SEZmNXlyVQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 02:49",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Here's where things stand after a tentative, 2-week Iran ceasefire took effect - WBIR",
+      "sources": [
+        "WBIR"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaXJIMXZmTkpuUnVqT2ZWZ2pwYVItZVl1Q0Y5TGhJVDFUNkRGRTRqV2ZvNE5Ya1Y0ZXRrdVczLTV6UHVWMmNkUHJlM3RnMzZyQXBxQ3hyOUlNQ3lCcjFIY2EwYW5NcndLSEtGQmtORDA4TlBWYWc0NVJkRXlSQllZLXdIRTYtaFBFYjB0bThkVzBvRkdOR1dRTDR6LW1IMlFzSXRfQVJveDQtZHo4OW13OXVINVNPSmktV2liU3J4WUZWNnRGTi15aDNkNk81Q2taOEw5cFFVV1Y3MDlvaFEzMWhmYnJEM3FzUGpCN0hITlNadjltMjFFX3MxeDhEMWlHcURzRw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 02:46",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Fears of a Surprise Iranian Attack as Israel Raises Military Readiness - شبكة يافا الإخبارية",
+      "sources": [
+        "شبكة يافا الإخبارية"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44WnlxdGJkUUR1Y2RTZ2N3enRzU3RwM1E2ZWx6Z0FUbHJRSFY2M1FGTGdpTW4zbnRDa2tEdFg3eWlCVVlvTlJ2a09EemJjbFd4?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 02:16",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Concerns Over a Potential 'Surprise' Iranian Attack.. Israel on High Alert - وكالة صدى نيوز",
+      "sources": [
+        "وكالة صدى نيوز"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44eThPYW81RXZjaG5TWFNBS0ZwelNOTkUzaW5xY3U5TlFmaElLM3FyWFdyRHh6NU5vTDlra3FEdG9CR0J2cFRsall6R3pvaFg5cl9CbkNn?oc=5"
+      ]
+    },
+    {
+      "time": "2026-11-29 02:13",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US disables ship in Gulf of Oman under Iran blockade - DW.com",
+      "sources": [
+        "DW.com"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUWtINzR3WjFVSnplSDEtRnRPLXMwZzVyWnEyTWdrRjV3UkVJTlYtZlNfTVJNa2lRQUk2U3JzOUNDd3lBMUh4MU9NSy02NVBRVjg3RjBGeXBRdk1fNk1waWpKQU1fTGl3eURodGxnVllrMTB2UHpXVEFiXzVBWU8xUkRDR3V4Z2tJTTBSMGxR0gGOAUFVX3lxTE5WSzlZVEN4UGNiUmZ0ZXpLOXZHb05tQ0NRd05GUGJVd3R1YzVjazlIbEtUWWc2VDBncmN3aExiZDdtTjFNdVRaVVZ1VVR4YXMzN0EtcVFCVXpIRXlvUzBxWnoxTFpKaENQR0wxTDdudVdhOWVmcVJUUkdWN0ZiR1ZyS25ZdnFEWERvOXhRcFE?oc=5"
       ]
     },
     {
@@ -27,11 +591,9 @@
       "confidenceNote": "C 现场初报待核实",
       "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike - Al Jazeera",
       "sources": [
-        "Al Jazeera",
         "Al Jazeera"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
         "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5"
       ]
     },
@@ -45,522 +607,10 @@
       "confidenceNote": "C 现场初报待核实",
       "headline": "WATCH: US strikes ship trying to break blockade - World Israel News",
       "sources": [
-        "World Israel News",
         "World Israel News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVm5KZjh5RmFYZmdYanpSbUc5Z0k1eF9QNFI1RU82VVFvM3d1bVJHcUtoOGJHWEplZ0l1S1djT093czhzczNQU0ZxRmxXWklCRGNJWE9HYTZiUEZtVEhZSnE2UDlwVzNKUHNTRXczMVN4YmlRUGc1dE5velA5ZjdqV9IBhgFBVV95cUxQcjJreGxJV0lrTjV4MFZzRjJuNk9fV1dsNXlnMkYtSDB3bk85bXpScmNMaG9TcFhvZEo0QnR6SGJodGFuSEZ3bFB1YlhEUVFUVFR2Y05UMk1EZ0NtMnZhb3RHNHNQZkZjSS1TTlpTek8xMG5nSERnUDZPb3NmelhlSlVkaXYwZw?oc=5",
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjJreGxJV0lrTjV4MFZzRjJuNk9fV1dsNXlnMkYtSDB3bk85bXpScmNMaG9TcFhvZEo0QnR6SGJodGFuSEZ3bFB1YlhEUVFUVFR2Y05UMk1EZ0NtMnZhb3RHNHNQZkZjSS1TTlpTek8xMG5nSERnUDZPb3NmelhlSlVkaXYwZ9IBhgFBVV95cUxQcjJreGxJV0lrTjV4MFZzRjJuNk9fV1dsNXlnMkYtSDB3bk85bXpScmNMaG9TcFhvZEo0QnR6SGJodGFuSEZ3bFB1YlhEUVFUVFR2Y05UMk1EZ0NtMnZhb3RHNHNQZkZjSS1TTlpTek8xMG5nSERnUDZPb3NmelhlSlVkaXYwZw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:48",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Tehran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Ex-Qatari PM admits 6 Arab monarchies run intelligence collusion with Israel - Tehran Times",
-      "sources": [
-        "Tehran Times"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGlILUk2MzFJN2pHVm9SOHZadGtmeko4TjF3OXVsbkVELTR4czJVcHphemJpRjRBQm9LUXc2ZnE0UE9IQ25TX1FZRVk1Wk51cnVGZW5qdXdfZ3M0TjRfSU5la1FuQ2hPUTNXRjJON0NpMUNIZHBqZWx5RUZFTG56a1ZkZnNidE90Yko4cGZRdDlvTzg2Y2dlYVc0dVNjUUZPVU5jWWNmbw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:47",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza - Edition.mv",
-      "sources": [
-        "Edition.mv"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wSEQ1UVRMbmlJcWplV2RmRGdzeU9LaFVBd0hhSzN2clhUd2VIeWdSa3kxUVhMd3dXRkFnckJfNlFsRGxHeUNPTXRKYlI4WV9CcEU0bHJ6OUZDb2M5YW9paGd3bjhQT3hVTHc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:23",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Pape: Major Iran War Escalation Risk Rising - Newsmax",
-      "sources": [
-        "Newsmax"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEJndzhmVGNZVVVBMGc5YzFuM2w3aDdXVXhpNnA1Tk9FNjdzQ01xX05rSUtFbW5JMDNpNnNyaUZCZVhicmtRQVBoVnRXMk1tUEZwcUVtUXpHczdFVWxrOF9lWXNPSy1LT3h6YlYwRlIxN3VqMUM1b1AzUkY4a1d4Yk5jaGJnRmc5VHFyRzNtc1NTSzJIT1hidQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:06",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Kempel, Bedrosian to Newsmax: New Congress Could Undermine Israel on Iran - Newsmax",
-      "sources": [
-        "Newsmax"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWRNeEdPSjhwcE5pUTBzMkpMRUhSbmJnbk1uU3ViOUk2UjdUN2Q1YmJfOEprWGJTV2xSNVZqa0tCaTZUYkF0bVJvLXlXdUtFbnhtcW5GLURFYTlTb2c2c1QxVEhTR0JkX2Zvc3hCWUlROFVJekwxdVlVcWp0RGlDb25CNTdNT0lBVks0?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:03",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Are Australian sheep & cattle \"winning\" the U.S. & Israel vs. Iran war? - Animals 24-7",
-      "sources": [
-        "Animals 24-7"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3h6V2FZc3A4TVh1aU5YM3p0RVg1el9hblp1cmxVdzdkNVJYWUNkNGNhN0R2MFlNNUVpeGI4dkVNNnJXSmZTdXdkRVdhSDl4Nkc2N0kzdFNpMWZ2LTZPRkRiOVdvYU1UWWhyekRvdmJOeTFwemN0RVlXZjNlTDBpckxLWFdfZTgwMU9lZXAyUjdrb2ZUNFlFVWF3ZUtoRXhucGxDYQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 01:02",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 00:43",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports - Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbnQxVFlBZk9lUm5sLUJwUFN3N1ZTbURQUG9sSWxSNlA1OU9qQTF3eDdyTWJpek4xU3N5RzJCa0hrV2xJc1AtVDhFRDU4Z0J5LWpiLW9mN1JlQWZmNkNjY19ZdEYtSWx3YnQ2WkNuODNIM25FR3lSbW96RVVPSWNMUFBRR2pSRmZRZTZHWnBDVVY3XzBaY1NkaXN2TlQ4eU45S1N4bkRaaEdnRDgwc2VhZ1JjbG9nWVVZNEhJMkIxSdIBvwFBVV95cUxNbnQxVFlBZk9lUm5sLUJwUFN3N1ZTbURQUG9sSWxSNlA1OU9qQTF3eDdyTWJpek4xU3N5RzJCa0hrV2xJc1AtVDhFRDU4Z0J5LWpiLW9mN1JlQWZmNkNjY19ZdEYtSWx3YnQ2WkNuODNIM25FR3lSbW96RVVPSWNMUFBRR2pSRmZRZTZHWnBDVVY3XzBaY1NkaXN2TlQ4eU45S1N4bkRaaEdnRDgwc2VhZ1JjbG9nWVVZNEhJMkIxSQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-29 00:28",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "6 p.m. recap: Iran warns Iraq, two MSF staff members killed by Israel in Gaza, Geagea urges state to act against Hezbollah - L'Orient Today",
-      "sources": [
-        "L'Orient Today",
-        "L'Orient Today"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMlAwbEVpclVhTnN2d2xya0FuT3QyNEowc3hyNEtMczc1UlFJV1pnbWtoR09mTl90d0ljLWQ1N0JyU3V1cGVLNTdvdTRZT3loMjJzd2lHSEdmNGVzeEtXN3RYc3NvUnQwSHZmWmxtOXN3ZVB1UXVveGhqYUgyU21pZlgtU1hyY0EtT0ljd01qcjVCSmRsYjFyS1dZelBwNWZkMnRJRkRlOU02VVlhMi1Ua2FVLUx5RHdkLWVFbmVNa3lLTGRKOHc3VFJCOTBjWVp5MzA5VmlDSkJ5c0dLM0FBa1Y5MUlhdkkzREpuVllzZWJfZ2hLTVRoSHpidmVKdDQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMlAwbEVpclVhTnN2d2xya0FuT3QyNEowc3hyNEtMczc1UlFJV1pnbWtoR09mTl90d0ljLWQ1N0JyU3V1cGVLNTdvdTRZT3loMjJzd2lHSEdmNGVzeEtXN3RYc3NvUnQwSHZmWmxtOXN3ZVB1UXVveGhqYUgyU21pZlgtU1hyY0EtT0ljd01qcjVCSmRsYjFyS1dZelBwNWZkMnRJRkRlOU02VVlhMi1Ua2FVLUx5RHdkLWVFbmVNa3lLTGRKOHc3VFJCOTBjWVp5MzA5VmlDSkJ5c0dLM0FBa1Y5MUlhdkkzREpuVllzZWJfZ2hLTVRoSHpidmVKdDQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 23:58",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Lebanon-Israel ceasefire, two years on: What is happening? - The New Arab",
-      "sources": [
-        "The New Arab",
-        "The New Arab"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelBsZHZRUE15R05GMG15OV9nQlRhUXJzZmlFWDBQM1I0TWRJZV9DSWFpSWNtUlRPRkZLSm90RVRCSUZwMmEyeHNPakRGUWM0WGoxaEM5dGJOY3dwN3EtaG03SGh6cW9Ma1NmaEVzNmhFRXkzNzZvczRpNFpEV2RfXzlkMk9rNkFHOWfSAY8BQVVfeXFMUEZ4Y0tOZHFaeHRZdFBQSmtjU05hMXk1VmNmbi1wT3JKSUpXTjBBUXpSdVNYczVMY1BhOWdtSHJfRS14WU11dVdoZE1GWDhDQ1BTWXhNTUs0R1pVWGNHWTk1ZWY2dGF3c1Y5SC1xTnUya2dYbmlRMHE0cEFxcGliQkFZRjN0TW45VFRsbWpmM1U?oc=5",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelBsZHZRUE15R05GMG15OV9nQlRhUXJzZmlFWDBQM1I0TWRJZV9DSWFpSWNtUlRPRkZLSm90RVRCSUZwMmEyeHNPakRGUWM0WGoxaEM5dGJOY3dwN3EtaG03SGh6cW9Ma1NmaEVzNmhFRXkzNzZvczRpNFpEV2RfXzlkMk9rNkFHOWfSAY8BQVVfeXFMUEZ4Y0tOZHFaeHRZdFBQSmtjU05hMXk1VmNmbi1wT3JKSUpXTjBBUXpSdVNYczVMY1BhOWdtSHJfRS14WU11dVdoZE1GWDhDQ1BTWXhNTUs0R1pVWGNHWTk1ZWY2dGF3c1Y5SC1xTnUya2dYbmlRMHE0cEFxcGliQkFZRjN0TW45VFRsbWpmM1U?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 23:53",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news - PBS",
-      "sources": [
-        "PBS"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU0xOM1V3TDBlSDJwUng2YXFBWkFQYmVzemFQRUUtV0tLWjMtT1RPcnNINHZNU0ltbDV0bFVJM0pFY2NUQjh3V2VXUWtIN2t0TnF0Nk1ySlp1VFdLcWFDMVIwcmJIUW1jYlRRVzVJcjFRQlZnY09HMEo5dDdMQkY3RFRXdlFpM2RlUVZNamR3VDVkYUtrcnp5MzdHMXFXazEwSXJlSjJ4dkxPX2VjYlFfQU1MYi0xczZmLU5nQmdGMkt4YndkYi1lNlh2TXlnekXSAdQBQVVfeXFMT0lGVlRkVXBCa1VGRnNRUWVoOUQxalA4emNPVHFRZlJoYnVJZWNUb0x2aHZ0VWtTNkx4ZzdSak9yMEN3WlNHMjV6M1Vta2cxR0xzVGEwSVYwX25Td2h1ekRUWnZrYUZHMEc0cjlPLU9pRldQYVZ3LVFEbG5WNmVNanZXYmtHdXg1WWZvVTY3WTdjY3Y3Uk9BdkdSOTQ2S0N5SFJVdU84VVJEb1BuQ01QR21UNjJqanVKUWZEaHVhNlJIQl9vU3dWS25MY1Q4cWUxVFE1eGI?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 23:00",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "未明确",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Netanyahu’s rival promises peace in charm offensive aimed at Trump - The i Paper",
-      "sources": [
-        "The i Paper"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSndna0N1Z0N1QTR2OVJsNEszTFpPcmUwR2pIcTRjTkFqYnVnMGRIVzdpSERRY0FPcHB4aUU3ME1YbjgwQ0VVTjlIMG05WXhOR2J1eFRaS281bzJnckZQYXZTV3M4NUtaWW41clV4dWtiaGlKbmRFQWpuU3dNQjFoamZkR2l4TGctUmc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 22:59",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "NBC pulls ad calling for end to military aid to Israel - The New Arab",
-      "sources": [
-        "The New Arab"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPaFhSaEhCTzI3VFd4akhscnJjc0J5Mk5LT0I3YnRFQ2t4MjhjY0FLQ2lPcG1FbHdLWFdkek1IWmZsWWtaUGhfejJtSWxxLXl0bDRjajJiVk1uSjRLOGpZVzFKZ21uNHZ0SWx5d2FCdUloQldzbTc2eXZDa2ZHd9IBgwFBVV95cUxQVjdmVGNobEhfNjFnVjBmd2JsRVN3SVdRdXhaU0lkaXZRTTlDSlJRRzhuOEgyclhNVXlyVURrS1dHdHBEd2daODBRYTFFLVVuODR0RldET1RVUHVtX0pFamY0eUx1cGs5eE1PQ1dfMDVra0hLYjhNVzJ2RGMwcUhnTVdOSQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 22:41",
-      "actor": "US",
-      "action": "通报",
-      "place": "Syria",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Syria kills two suspects in Tartus operation targeting attacks on security patrols - Business Upturn",
-      "sources": [
-        "Business Upturn"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmRrUXpvX1JGd3hVTVNjZVNUWkVydFN5RWdPa0QwYWxDeFdtV0tlR081Ul9henI2aTFLMlMxTHB0OHZ2QTM1NXRQTTUxbnZqZHpUellQM0FKQ1NyWXBuMTItY0tJampNckFoLUJRUjNCV1gzb2tNX1NGeW11QTRVVnBoMHFtZEQ1RTZsZ2RNWTVoNWUzYXIzNGhkSnp1OXpSbXBKUzZfTk1kRm9RWnBKSVRYQ0FXY19MUkZFS0I0OWtwSjQzVEN2ajFWcnlISlFYTmNjMw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 22:31",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "CENTCOM rejects Iran navy chief's claims on USS Lincoln and Hormuz tolls - MLQ.ai",
-      "sources": [
-        "MLQ.ai"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm5WNVdTX0FWSHVySUlObXVvVVl1VUNkaVlnZFo3WHVSV0RiYUpETjJtUjBackpodGNxdFF1Q09WalppeG5uQmRoWTM0bDBGa2JSUGtNSjFjYlQxazhlX000NnMtVGdSazZ1eldBSjMwMUJHcEpDMlJOZm9PNGhsaEVLdF9rcy1CdW4zNHFjT1ZPVE5lcFNF?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 22:06",
-      "actor": "Iran",
-      "action": "空袭",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 21:43",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "‘Israel’ on high alert over potential surprise Iranian attack - Roya News English",
-      "sources": [
-        "Roya News English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTZ3ajN2TlZpbmJUSkx3cXh5U2J1OGttM0hJS0N2Z0tCZXFwaElNcFhzZHdBaTUyQlBCbHRtdXA5YkNXdVVVUEQ3bGJvWHFRTDlBbm15ckItMUJYYnNCa1NYU3l5TXpxdF9XdGRRQkxoOG9LdktwQmVwN29zdUxVU0tHVzIzbDBMZURudjNFNWJzZFBvVzBNYmN2VlVEZzFhdG1IMm83NVQ5SktJZjhmag?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 21:39",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran war live: Trump reiterates hope of a ‘permanent’ deal with Iran - Arabian Business",
-      "sources": [
-        "Arabian Business"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 21:25",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "UPDATE - Palestinian killed, 5 others wounded in Israel’s ongoing ceasefire violations in Gaza - US Muslims",
-      "sources": [
-        "US Muslims"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2NobmxsSVV1aXNqWFZSbjh5QlkzakdBa29HblhmOFNILVRiUV9wTnZWVmZyc1JuMUt4dV9wSGVma2h1WTNXMXY4UDRZZkZLYTh3Q1pqNVMwZm9Yb012TnlsekQzSGN1OUV5LXU4T0p2U25nMzZELWlxQWZTczlQVkMzWjdWYjBNYnJTNjkzOVYxU0ZPTEdkZktwTTNxRklxMDE5ZUFZdGwyYnNVVHfSAb4BQVVfeXFMUDZIXzhXclpCTV9GVTlVRU16ZkdLV2paOFRZUlVUeWFIMTZZdmRQWmNuUjVxYUNMVjRoUGpCTXBWMTdhNVl6aVp6aVVtZmhtczRacUVTZ1ZfanpURDlUekstWldjUTRpNHA1eHdZRVNZVVRWVnZsYjhpX3ZEUG1OVTVwLU90c1dndHQ3cnpiYmplSVdtTXlIdUw3NVJVZ1VQRHVwdHB1b1ctd25MeFBYOHhrNnpoZ0lPc3lDUjZfdw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 20:43",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "IDF on high alert for potential Iranian surprise attack, strengthening coordination with US - The Jerusalem Post",
-      "sources": [
-        "The Jerusalem Post",
-        "The Jerusalem Post"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdmNoaFRTYk04S2N0andBc1dTMFFuMXE4bGlHMnVjdTNEbFpOX2YwRkx1ZkV6RndYUVlaVjdPcVdoU0VJejJ1UlNmT1RZSjh2XzRwd0xpUXRuTFd6YXdYRDdTQlNDOUFsMnN4bWdR?oc=5",
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdmNoaFRTYk04S2N0andBc1dTMFFuMXE4bGlHMnVjdTNEbFpOX2YwRkx1ZkV6RndYUVlaVjdPcVdoU0VJejJ1UlNmT1RZSjh2XzRwd0xpUXRuTFd6YXdYRDdTQlNDOUFsMnN4bWdR?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 19:32",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran-US War: Saudi Arabia Issues Jazan Alert, Ship Hijacked Off Yemen Coast - Mathrubhumi English",
-      "sources": [
-        "Mathrubhumi English",
-        "Mathrubhumi English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSWtWcGVWR3M3MWU0aGNlcWxyUXJsS1hBWkxCZV9xY0lZdXNQU3EzcUtBaUcySGtQNG1HemJ2TndSVFdRXzJLenRlMl9idjhnSklDVnl0dUltMDByZmJRMk5nRC1fM05nQko0UWdhbnkyWlludWpybEZWR01waWFmOHZ6a0ZHcWY5S2FBUlFBMUg0M0pyWks3QWQ4ZmgzYkdSaHfSAacBQVVfeXFMTlMxRElUTk1rMTVoUjJBdUhhb01EbExDTzU4TFNudE8tZlRUNjBqQVNiSlFSamdLREY4Z1VDOUhvdG9RNVExVVlLUG9GVVFHZ09feGs2clBfU0NMejhObmpiX3Q0b3Jqd3ZtSThacERGUFVGZDR1ZXozSU44amZFV25meElZYTdZbm1CVGhLQlBDYlhwYTJNZ0IyVldPRzZIMEI1WGx0Z1U?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzFESVROTWsxNWhSMkF1SGFvTURsTENPNThMU250Ty1mVFQ2MGpBU2JKUVJqZ0tERjhnVUM5SG90b1E1UTFVWUtQb0ZVUUdnT194azZyUF9TQ0x6OE5uamJfdDRvcmp3dm1JOFpwREZQVUZkNHVlejNJTjhqZkVXbmZ4SVlhN1lubUJUaEtCUENiWHBhMk1nQjJWV09HNkgwQjVYbHRnVdIBpwFBVV95cUxOUzFESVROTWsxNWhSMkF1SGFvTURsTENPNThMU250Ty1mVFQ2MGpBU2JKUVJqZ0tERjhnVUM5SG90b1E1UTFVWUtQb0ZVUUdnT194azZyUF9TQ0x6OE5uamJfdDRvcmp3dm1JOFpwREZQVUZkNHVlejNJTjhqZkVXbmZ4SVlhN1lubUJUaEtCUENiWHBhMk1nQjJWV09HNkgwQjVYbHRnVQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 19:20",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Report: US military repelled drones at UK airbase this month; Iran suspected - The Times of Israel",
-      "sources": [
-        "The Times of Israel"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX19SUmNqWVg1cWU1eThLa1BxQUxlS2VXNjBRbU9nUUtpeTBFUmhFZDFmaFo0cFprdUE2YzUtMEFlUVJ1UG1kSnFKSnh3dDAyZFFpdWVYNE1BSjNkTXVKWWhGb1V0Wjd2dklueElWT2x5eU44X2dwdDBsX1NWTGJEdGFaZF8zR1A0Y1REdDFkN3R2RFJuMElIMFNvazFiRVRrT1dUVFRWRXfSAa4BQVVfeXFMTUtTcHNJQ0pLcERoXzlzcC1KcVp3WnVtM0NjYndobTJxeUdSQjVWRGNUV3B3X0tGcmpid3d3Z0tJSmx5Y0tCTDRWU2tlRTdUMklNSTRqN3J4a1JaN3JXVDQwRU04amtlRjJySHF1SWJQalhCazBSWC0xZkFobmdSdFdaNnFEdklnNk0zWFJ3QWhvT0hQNmtTOVdGRDY4SG9fYXBiaFRtUkF1T3ZKWUxB?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 19:02",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US CENTCOM denies Iranian claims and accusations - Al Arabiya English",
-      "sources": [
-        "Al Arabiya English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR05kWmw4Nkc4anhtTFZoc2pzcVVzcmlfS2ppc1VQNzFmU2JxZU52MHJWNS1qWEVuUWxYU0Y0dVE3VFlPak41QTN5Z1JmaXM5bjJ3YldrNTM5NGNwcGZkVy1XOXFmRkhvd2NBQ28zOHNqMjIzVVd4V3BIRWI5dmRvQnFOTndFcF9ZLVdsSmVuWVFjZ2xPZDlBYzIza0wya0J5NlHSAacBQVVfeXFMT3JUTWFZaEVjbGszclhGUUxaNDIyd0ZKY0NKN0o2RjRsRnVFYkFHTTMwOTdqa3dkM0NVcmVrdDQzNkhjZjJoZFBhQldHdXRFLVBhODFza2Z3Zll2Vm5CRzI0NGx6aTFZQ3Z1NXEtYkFudU5HNVlDV3VydFEzQ2Uzd2RiVXhSc0E2MmVYX1VVR3JGQUR1V1VxM0ZBT2dERkU0Rlp6WnYycGc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 19:01",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israeli army acknowledges Gaza strike that killed two MSF workers - Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWxZUnBJdGF4ZnJCVXdZWXdTQnFGNEZiY0NEUFM5WjQxLVZTTzJQVzc0MkpNbXVTQUp6a0hvbkZOZko3VkI4UGRrb0JuQU16Y1ZjSFVRUnFkdzFGZE9CVjlfQUw0M3FNM1FiZHo0TUlxVzRPcWYySHhEZ2txRGJVMERjMTZ2V25sSVdjSnNrUXNkblR2VmVtX1RkVnVTNkVFR0J2NHMxbDQ2eS1tVjVRTThzcUpRRnZG?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 18:53",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic, and other Mideast news - The Tribune-Democrat",
-      "sources": [
-        "The Tribune-Democrat",
-        "KTVO"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMk5aOHNnTmJ1eFFybTc0YW02MlJoODFOcFZ0d3k4ZmNXSnFRMjVESWwySVJTeVMtQmFuRHdUQmZPODlOUGluMVVPYW5Td0t4OG44Q2dDb1lTcG1QeTEwT3NwaWR3VHQ1UlhKV3BqUUhINGU0dnlUMW9lVEhPa0MyYmVScWlMQldjOWNWc29ka3JsUDRxdGh0TkMtNmdSSngxVm16YWN5WkVoaWM0SGNEZ0g0SnlDY0czMEpWWDFSdzRXV1ItNkJhamw4WjlEVEdCcWtTWlg4WjhYVEI2a1NjZHRpODBNbnZhZGZJUm1YazdfMmxkeFd4c1VqV3pTekhQbUhoMFFlUWNxSl8xamJESQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdWtWMUNQODFPd1JwblFXc3RtRjlfREduOTkwcWdJMmRBdV9OVWk4Q0VYZWk2ZGNlMnlNdmlxcWRSaC1HRV9Idzk1dF9EVzcyR3d3RHl4UWppQmFIbFF0MG9LZkx3cXpHb3JkaHRqSGc3bDR4MjBiMkdzcEdXYnB0bkRGSUN6ZWN0VVlWUG9XUnpYSWJMZVlDOV9UYktBald5NXM0a24td011VlZxQUxxRUpWM2lkRUNiM1FXaHVZbC1Ja3g5S3A2b09ZRVV4cTBmdEJudGVJSnhsVUttbWRVX3h6N2hPdW92VlBZaS1GM2MtckVmNnEta3JjN1FkVlRhbGZ4Q1hCdzdMdEZ4cVE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 18:03",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Iran",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran live updates: 2 MSF workers killed in Israeli strike in Gaza - Yahoo",
-      "sources": [
-        "Yahoo",
-        "Yahoo"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVEyRmNLVDhuM29lbl9Cd1ZYUXc1YnViSEdycW5teDJ6ZHpNM25xQkEwdmIycUxkMU9pdlJxTGhYc1FYYnRINm15YkNZeTFKVno4SmhiRG1VeUY2TEQzX0ZDMElhTUJCdlNyQnhveXZUczI2bXVpc1lIeGR5NGZNaXVjWks5dTdjVm01dDFueGFhQVk?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVEyRmNLVDhuM29lbl9Cd1ZYUXc1YnViSEdycW5teDJ6ZHpNM25xQkEwdmIycUxkMU9pdlJxTGhYc1FYYnRINm15YkNZeTFKVno4SmhiRG1VeUY2TEQzX0ZDMElhTUJCdlNyQnhveXZUczI2bXVpc1lIeGR5NGZNaXVjWks5dTdjVm01dDFueGFhQVk?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 17:24",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "未明确",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Financial independence key to women's empowerment, says Maryam - Aaj English TV",
-      "sources": [
-        "Aaj English TV"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUklrb3lVVXRTdDVHVlVUYmpLS0VvOENZdUVIUU1zWFluVXh1WXFKb0xiVXl5dUN1M1R6YTdETnltY3BYeWNwajEyQnhTa2I0OFRlMFNHb2w1aWZoREJJWFh6bWZMTFpUT2pueVFQei1YVVYwMEtrQTRPaFlnT1Fld0xmel9GUWxpTTl6akw4LW1jb0tSbjQxMnlRTlVFeHPSAVNBVV95cUxNV3VfUzFXMmdCWV8yb0t4V0VNZ00wQkpYaXBnZkkxM0NzVGxZQU9IdmdmNmpkdjQ3R295LXpValdNUnJ1b1hFWkc2aXFRbUF2YjYtOA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 17:20",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US forces in Persian Gulf may be redeployed to bases in Israel, Jordan - Report.az",
-      "sources": [
-        "Report.az"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUZrZjNHaXBfX0tEMXNOVUdpSC10cWwweGx4bG5zTGRiMldZR295TUVSd2JJNWRmRlJfVUJFdFZKU2VqSUx4Uy1kanJRQjMtUi1PXzU1dTFSSXhQVHV4Y0FjZndrVjVoSVJoYmRKTHgtUkxtRUdTRVRnVTF1aG93ZE5XQVNLeWZ6cTU5clNWU3V5M0tFSXdHdWFST1FONU5oYXhyZ2VGdjJhdw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 16:36",
-      "actor": "Iran",
-      "action": "发射",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iranian AI Video Warns Amazon, Microsoft and SpaceX of Possible Drone Attacks - Deccan Chronicle",
-      "sources": [
-        "Deccan Chronicle"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmJiRW9WbGNHNE9FeXJLWW01MTZZSVQ0WERSR2t0cXFJNjhfd0VmV0pLVTFKTVY0WWJpVzZtcnZTRjhUMklxR3VMN0NZWWR6ejJXY3BFMFlLbjhOSzQzY1BVeGYyQmlzak1ZM2ltZmZ1bmNWZmQ1LW1JMTg2dEtOLXIxb0JLeUJBcEVfNE1lUTF3eWMzSGVYUlZGNGZrY0dPNlotRGhvbDU3bVpKTzVJTDZSOE1JVi01eFZWXy1UV3NaTzdBM3F4RFViZGxiZmpkOEHSAdIBQVVfeXFMTXZiYkVvVmxjRzRPRXlyS1ltNTE2WUlUNFhEUkdrdHFxSTY4X3dFZldKS1UxSk1WNFliaVc2bXJ2U0Y4VDJJcUd1TDdDWVlkenoyV2NwRTBZS244Tks0M2NQVXhmMkJpc2pNWTNpbWZmdW5jVmZkNS1tSTE4NnRLTi1yMW9CS3lCQXBFXzRNZVExd3ljM0hlWFJWRjRma2NHTzZaLURob2w1N21aSk81SUw2UjhNSVYtNXhWVl8tVFdzWk83QTNxeERVYmRsYmZqZDhB?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 16:21",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran war live: Italy says drone that killed two of its citizens was made in Iran - Arabian Business",
-      "sources": [
-        "Arabian Business"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 16:07",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US-Israel-Iran War Latest Live Updates: Iran Warns US Against Fresh Large-Scale Attacks, Says It Has ‘More Surprises’ In Store As Diplomatic Talks Through Pakistan And Qatar Slow Down - The Sunday Guardian",
-      "sources": [
-        "The Sunday Guardian",
-        "The Sunday Guardian"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwJBVV95cUxOMjdVWHVqa0VaLW1seHNLTjlKNGc2NWhXNmkxRC1ldDVhRWhMWU91bWNHNVVudTdpZ0VxSmJHUmxvRDg1WXV2YUFiSEhzSDBQaTQwbnR2ci1qTGlCbnRyam5mMkU0UzJ1YVQwZjRUVFUyV3R2TUsxMlJaOVN5T3MySFlnMDR1R053NEw5WFZvUnJsVDdCY1pvb1EwS1BEV0FMY0dncEFwV0txdFhocTAxdm5DYlFaSUxaUkdNaF9FTVprWnB0ME5ELVNHM0xkamxXbE1EbGR4RmN1Y1p2dzEtRGdqTGlJd2VQaHNmUG5ZU1FmRHk2M25NQnoyalpiOC1YdXdacVc0WkVpZDBKZWF2THRQTjZKVGFnREg5WWpoaUp2alJxTjdXaG0wWnR2MGtPZS05NzluVERSOHkzMlZKRWpnVEd1cmPSAcwCQVVfeXFMTW5lemVsMGZ1Q19TYVd2TlJXZTkzUXBGQ0VKOVUxbnV1SklsWGNNRHo0ZHZvR1M4RDA4X2piU3dhdFM1QjVJSC1yYjhzenkzVXE2VjMtTERmd2JBbDdxQjBHWVJ4ekZEM3Nlek9nVXhhNkxsLWFzT2NCdWtDMmR0WEY3THBWcEhpeFZiS0tDOFNfMXN6ak9yQjVMZUs5ck1uSGQ5YlN4MnBPQll6RVZab1BxaGJ6d2U4MkhfbFhPUUlNTXhFOUpMTThCQzgybF93NjhaZUZiTGVSX2oteDFZX3NJTHVKS0o5UjdLc1ctaEFGTEstZTdEM1plX3VFcEZiRlMwYXhudUZybTJTZ3hEQkhPV1RSLUNZTWFxWEhrVDZYMXJWaFVuTWVucV9jUWpPMVN3X1EyYzg5bC1PZlBLa3JFemhjRWFSVDJEeXY?oc=5",
-        "https://news.google.com/rss/articles/CBMixwJBVV95cUxOMjdVWHVqa0VaLW1seHNLTjlKNGc2NWhXNmkxRC1ldDVhRWhMWU91bWNHNVVudTdpZ0VxSmJHUmxvRDg1WXV2YUFiSEhzSDBQaTQwbnR2ci1qTGlCbnRyam5mMkU0UzJ1YVQwZjRUVFUyV3R2TUsxMlJaOVN5T3MySFlnMDR1R053NEw5WFZvUnJsVDdCY1pvb1EwS1BEV0FMY0dncEFwV0txdFhocTAxdm5DYlFaSUxaUkdNaF9FTVprWnB0ME5ELVNHM0xkamxXbE1EbGR4RmN1Y1p2dzEtRGdqTGlJd2VQaHNmUG5ZU1FmRHk2M25NQnoyalpiOC1YdXdacVc0WkVpZDBKZWF2THRQTjZKVGFnREg5WWpoaUp2alJxTjdXaG0wWnR2MGtPZS05NzluVERSOHkzMlZKRWpnVEd1cmPSAcwCQVVfeXFMTW5lemVsMGZ1Q19TYVd2TlJXZTkzUXBGQ0VKOVUxbnV1SklsWGNNRHo0ZHZvR1M4RDA4X2piU3dhdFM1QjVJSC1yYjhzenkzVXE2VjMtTERmd2JBbDdxQjBHWVJ4ekZEM3Nlek9nVXhhNkxsLWFzT2NCdWtDMmR0WEY3THBWcEhpeFZiS0tDOFNfMXN6ak9yQjVMZUs5ck1uSGQ5YlN4MnBPQll6RVZab1BxaGJ6d2U4MkhfbFhPUUlNTXhFOUpMTThCQzgybF93NjhaZUZiTGVSX2oteDFZX3NJTHVKS0o5UjdLc1ctaEFGTEstZTdEM1plX3VFcEZiRlMwYXhudUZybTJTZ3hEQkhPV1RSLUNZTWFxWEhrVDZYMXJWaFVuTWVucV9jUWpPMVN3X1EyYzg5bC1PZlBLa3JFemhjRWFSVDJEeXY?oc=5"
-      ]
-    },
-    {
-      "time": "2026-11-28 15:41",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran lashes female singer in warning to dissenters, insiders say - Aaj English TV",
-      "sources": [
-        "Aaj English TV"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSll0NktkUVp6REVib1M1LXluVnVEVTY2NTJ1RlB2SVE2UnAzWHNsQ0E4QUFzLWlFemowOVB2WlVaclB6bVlrSEltd2FxU1NxRXY2czl0U1EyN3c3bFpqVU5VVm9tcm91Wjd6LWRucnp3bFNVWm9jLTQ2YWhqdWVFbVh1dXp2SXk1Mnhnd2JFUWFPU0tla1RBVlZZclRLUF95dXBv0gFTQVVfeXFMUG8tMFJaYmdMYkgxWkl6Nzg1MEhFM2VZeVk0UUw1N1FNQ2J6YzdqNm5jb0dNQktkVjg0cDFESGRKb2tFWGtVd1pCVnBsYzN2eGJxN28?oc=5"
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVm5KZjh5RmFYZmdYanpSbUc5Z0k1eF9QNFI1RU82VVFvM3d1bVJHcUtoOGJHWEplZ0l1S1djT093czhzczNQU0ZxRmxXWklCRGNJWE9HYTZiUEZtVEhZSnE2UDlwVzNKUHNTRXczMVN4YmlRUGc1dE5velA5ZjdqV9IBhgFBVV95cUxQcjJreGxJV0lrTjV4MFZzRjJuNk9fV1dsNXlnMkYtSDB3bk85bXpScmNMaG9TcFhvZEo0QnR6SGJodGFuSEZ3bFB1YlhEUVFUVFR2Y05UMk1EZ0NtMnZhb3RHNHNQZkZjSS1TTlpTek8xMG5nSERnUDZPb3NmelhlSlVkaXYwZw?oc=5"
       ]
     }
   ]
