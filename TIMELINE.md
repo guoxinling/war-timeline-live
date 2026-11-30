@@ -1,48 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-11-30 03:52
+更新时间（北京时间）: 2026-11-30 13:53
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-11-30 03:05 | US | 通报 | Iran | 待确认 | C | SpaceX rejects Iran Starlink report as Pentagon says it has "no record" of CENTCOM report - Big News Network.com |
+| 2026-11-30 13:05 | US | 通报 | Iran | 待确认 | C | Trump’s ‘Stab-in-the-Back’ Exit From Iran - The American Conservative |
+| 2026-11-30 13:02 | US | 通报 | Iran | 待确认 | C | US CENTCOM destroys Iranian sea drone attempting to lay sea mines in Strait of Hormuz - Lokmat Times |
+| 2026-11-30 12:19 | US | 空袭 | Iran | 待确认 | C | US Strikes Iranian Sea Drone In Strait Of Hormuz, CENTCOM Says / LIVE BLOG - i24NEWS |
+| 2026-11-30 12:07 | US | 通报 | Iran | 命中 | C | Iran rial hits record low amid US blockade - Telangana Today |
+| 2026-11-30 12:05 | Iran | 通报 | Iran | 待确认 | C | Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says - Al Jazeera |
+| 2026-11-30 11:52 | 未明确 | 通报 | 未明确 | 待确认 | C | Oil heads for first monthly loss in five on Middle East exports - Aaj English TV |
+| 2026-11-30 11:44 | US | 通报 | Iran | 待确认 | C | US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says - The Jerusalem Post |
+| 2026-11-30 11:18 | US | 通报 | Iran | 设施受损 | C | US says it destroyed Iranian vessel attempting to lay mines in Strait of Hormuz - Ynetnews |
+| 2026-11-30 11:09 | US | 通报 | Iran | 待确认 | C | SpaceX denies report of Iran using Starlink for military ops against US - Business Standard |
+| 2026-11-30 11:01 | US | 空袭 | Iran | 待确认 | C | US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz - The Times of Israel |
+| 2026-11-30 10:53 | US | 通报 | Iran | 待确认 | C | Watch: US forces destroy Iranian sea drone attempting to lay mines in Hormuz - Israel National News |
+| 2026-11-30 10:40 | US | 空袭 | Iran | 待确认 | C | US strikes Iranian sea drone in Strait of Hormuz over alleged mine-laying attempt - Gulf News |
+| 2026-11-30 10:36 | US | 通报 | Iran | 待确认 | C | SpaceX says report Iran used Starlink to attack US forces is 'patently false' - Dunya News |
+| 2026-11-30 10:18 | Iran | 通报 | Iran | 待确认 | C | Iran War: Mojtaba Khamenei orders intelligence shake-up after security failures expose Iran's vulnerabilities - Mathrubhumi English |
+| 2026-11-30 09:52 | US | 通报 | Iran | 待确认 | C | 'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans - Breitbart |
+| 2026-11-30 09:48 | Iran | 通报 | Iran | 待确认 | C | How Iran And Its Proxies Use Western Technology To Wage Wars – Analysis - Eurasia Review |
+| 2026-11-30 09:10 | US | 通报 | Iran | 待确认 | C | Iran's judiciary chief claims US has been driven out of Persian Gulf - NewsCord |
+| 2026-11-30 09:06 | Iran | 通报 | Iran | 待确认 | C | Iran - NewsCord |
+| 2026-11-30 09:03 | Houthis | 空袭 | 未明确 | 待确认 | C | Saudi coalition, Houthis trade strikes after evacuation warnings - The New Arab |
+| 2026-11-30 08:35 | Iran | 通报 | Iran | 命中 | C | Iran's currency hits another record low, and other Mideast news - THV11 |
+| 2026-11-30 08:26 | US | 通报 | Iran | 待确认 | C | US lawmaker presses SpaceX over reports Iran used Starlink during war - Iran International |
+| 2026-11-30 08:19 | Israel | 发射 | Israel | 命中 | C | Israeli Army Says It Struck Dozens of Hezbollah Launchers Near Ain al-Tineh in Western Bekaa - Envanter Medya |
+| 2026-11-30 07:50 | Israel | 通报 | Israel | 伤亡 | C | Israel forces killed two Palestinians in Gaza and attacked southern Lebanon - The Muslim News |
+| 2026-11-30 07:28 | US | 通报 | Iran | 待确认 | C | Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post |
+| 2026-11-30 05:29 | US | 通报 | Iran | 待确认 | C | Iran Legal Action US Israel: 241 Formal Cases Filed in Landmark Move - teleSUR English |
+| 2026-11-30 05:21 | US | 通报 | Iran | 待确认 | C | ‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US - Al Jazeera |
+| 2026-11-30 05:16 | 未明确 | 通报 | 未明确 | 待确认 | C | Swiss voters approve proposals to ease weapons export curbs - Al Jazeera |
+| 2026-11-30 04:35 | US | 通报 | Iran | 待确认 | C | Gen. Jack Keane Urges Serious Response To Reports On Iranian Chemical Weapons, Deep Underground Sites - Tampa Free Press |
+| 2026-11-30 04:26 | Israel | 空袭 | Tehran | 待确认 | C | Israeli airstrikes and bulldozers keep erasing southern Lebanese villages - Tehran Times |
+| 2026-11-30 04:07 | Israel | 通报 | Iran | 待确认 | C | WATCH: Trump 'Avoids' Netanyahu Question After Israel Election; Iran’s Biggest Win Post War? - The Times of India |
+| 2026-11-30 04:00 | US | 通报 | Iran | 待确认 | C | US Bombs Chinese-Owned Bulk Carrier That It Says Attempted To Run Iran Blockade - Antiwar.com |
+| 2026-11-30 03:40 | US | 通报 | Iran | 待确认 | C | SpaceX Rejects Iran Starlink Report, Pentagon States No Record of CENTCOM Document - Lokmat Times |
+| 2026-11-30 03:28 | Israel | 通报 | Iran | 待确认 | C | How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran - analysis - The Jerusalem Post |
+| 2026-11-30 03:20 | Israel | 通报 | Jerusalem | 待确认 | C | Spain after Sánchez: Where does PP leader Alberto Núñez Feijóo stand on Israel? - The Jerusalem Post |
+| 2026-11-30 03:04 | US | 通报 | Iran | 待确认 | C | Iran reportedly used Starlink satellites in attacks on US forces - News24 |
+| 2026-11-30 03:00 | Iran | 通报 | Iran | 待确认 | C | How popular is the Iran War? - Silver Bulletin |
+| 2026-11-30 02:56 | US | 通报 | Iran | 命中 | C | Pacific Archer hit by US forces in Gulf of Oman amid Iran's naval blockade - The Business Standard |
 | 2026-11-30 02:51 | Israel | 通报 | Jerusalem | 待确认 | C | Lebanon's legal paradoxes: Hunting Hezbollah, arrest over Nasrallah poster, Israel-linked funds - The Jerusalem Post |
-| 2026-11-30 02:18 | US | 通报 | Iran | 待确认 | C | SpaceX rejects Washington Post report Iran used Musk’s Starlink to attack US - South China Morning Post |
-| 2026-11-30 01:26 | 未明确 | 通报 | Lebanon | 待确认 | C | Lebanon weighs Yemeni visa curbs, Al-Masirah TV closure: report - The New Arab |
-| 2026-11-30 01:17 | US | 通报 | Iran | 待确认 | C | Pentagon denies WAPO report on Iranian Starlink use against US troops - Roya News English |
-| 2026-11-30 00:52 | 未明确 | 通报 | Beirut | 待确认 | C | Evening recap: Qabalan’s remarks strain ties between Beirut and Manama, Netanyahu and Eisenkot cite ‘deep differences’ over government formation - L'Orient Today |
-| 2026-11-30 00:37 | US | 通报 | Iran | 待确认 | C | Iran reportedly used Starlink satellites in attacks on US forces - News24 |
-| 2026-11-30 00:24 | US | 通报 | Iran | 待确认 | C | Iran Legal Action US Israel: 241 Formal Cases Filed in Landmark Move - teleSUR English |
-| 2026-11-29 23:34 | Israel | 通报 | Israel | 待确认 | C | ‘Israel Will Not Be Able to Survive’: Israeli General Warns of Netanyahu’s War Plans - Palestine Chronicle |
-| 2026-11-29 22:51 | US | 空袭 | Iran | 待确认 | C | Mossad chief backs Israeli strike on Iran, but not necessarily without US support, 'Post' learns - The Jerusalem Post |
-| 2026-11-29 22:48 | Israel | 通报 | Israel | 待确认 | C | Israel's political leadership reportedly prevented IDF action against Hezbollah tents before Oct 7 - All Israel News |
-| 2026-11-29 22:48 | US | 通报 | Iran | 待确认 | C | Charter flights set to return stranded Americans as travelers scramble amid Iran war, State Dept. says - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 22:18 | Iran | 通报 | Iran | 待确认 | C | Trump says 'we're blowing up the whole country' if no Iran deal is reached in 48 hours - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 22:07 | 未明确 | 通报 | Beirut | 待确认 | C | Dahr al-Baydar Explosives on Cabinet Agenda Tuesday - Daily Beirut |
-| 2026-11-29 21:20 | Israel | 通报 | Iran | 待确认 | C | Israeli Developers Threaten to Abandon Iran War Reconstruction Projects - Haaretz |
-| 2026-11-29 21:00 | 未明确 | 撤离 | Yemen | 待确认 | C | Saudi coalition issues Yemen evacuation warning - The New Arab |
-| 2026-11-29 20:54 | Israel | 通报 | Israel | 待确认 | C | Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news - WTOP News |
-| 2026-11-29 20:40 | US | 通报 | Iran | 待确认 | C | Elon Musk's Starlink at centre of growing Iran-US military controversy - The Business Standard |
-| 2026-11-29 20:32 | Iran | 通报 | Iran | 待确认 | C | Iran's supreme leader orders intelligence ministry overhaul - Aaj English TV |
-| 2026-11-29 20:30 | US | 通报 | 未明确 | 待确认 | C | US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 20:20 | Iran | 通报 | Iran | 待确认 | C | Netanyahu's desperate bid to retain power? Offers Eisenkot PM seat amid Iran tensions - Mathrubhumi English |
-| 2026-11-29 20:09 | US | 通报 | Iran | 待确认 | C | Did Iran use Musk’s Starlink in attacks against US forces? - Al Jazeera |
-| 2026-11-29 19:52 | US | 通报 | Iran | 命中 | C | Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 19:11 | US | 通报 | Iran | 伤亡 | C | Pentagon identifies all 6 American troops killed in Kuwait amid Iran war - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 19:05 | Israel | 空袭 | Israel | 伤亡 | C | Israeli Airstrikes Killed Three Hamas Terrorists In Rafah - i24NEWS |
-| 2026-11-29 19:03 | Iran | 通报 | Iran | 待确认 | C | What to know about Mojtaba Khamenei, Iran's next supreme leader - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 18:54 | Hezbollah | 通报 | Beirut | 待确认 | C | Report: Hezbollah Bunkers Under Central Beirut Homes - JFeed |
-| 2026-11-29 18:49 | US | 通报 | Iran | 待确认 | C | Trump appears to downplay Iran war deaths in social posts comparing them to previous conflicts - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 18:49 | US | 通报 | Iran | 待确认 | C | Most Americans oppose military action in Iran, give Trump negative ratings on the economy: Polls - ABC News - Breaking News, Latest News and Videos |
-| 2026-11-29 18:40 | Israel | 通报 | Israel | 待确认 | C | Israeli military kills a Palestinian in occupied West Bank, and other Mideast news - The Tribune-Democrat |
-| 2026-11-29 18:38 | Israel | 通报 | Israel | 待确认 | C | Israel’s Netanyahu, Eisenkot meet after rotating premiership proposal - Al Jazeera |
-| 2026-11-29 18:15 | Iran | 通报 | Iran | 待确认 | C | Iran war helps stir Gulf demand for bunkers and safe rooms - The Straits Times |
-| 2026-11-29 18:12 | US | 通报 | Iran | 待确认 | C | Iran exploited Musk’s Starlink network to wage war against US forces – report - World Israel News |
-| 2026-11-29 18:00 | Iran | 通报 | Iran | 命中 | C | Iran reels from ‘silent war’ as Trump’s blockade hits hard - NBC News |
-| 2026-11-29 18:00 | US | 空袭 | Tehran | 待确认 | C | Israeli Reserve Colonel Warns More US Strikes on Iran Could Make Tehran Want the Bomb Even More - Military.com |
-| 2026-11-29 18:00 | Iran | 通报 | Iran | 待确认 | C | Iran conflict helps stir Gulf's demand for bunkers and safe rooms - Business Standard |
-| 2026-11-29 17:33 | Israel | 空袭 | Iran | 待确认 | C | Live: Israel ramps up strikes on Gaza after Iran attack - Middle East Eye |
-| 2026-11-29 17:14 | Iran | 撤离 | Iran | 待确认 | C | Iran war live: Saudi-led coalition urges civilians to evacuate Yemen’s Ras Isa port - Arabian Business |
-| 2026-11-29 16:52 | Iran | 通报 | Iran | 命中 | C | Iran's currency hits another record low, and other Mideast news - WKMG |
-| 2026-11-29 16:39 | US | 通报 | Iran | 命中 | C | US-Israel-Iran War Latest Live Updates: Iran Makes Fresh Allegation Against US After Fishing Boat Is Reportedly Hit By American Drone Near Hormuz, Search Underway For Missing Third Person - The Sunday Guardian |
+| 2026-11-30 02:28 | Houthis | 通报 | 未明确 | 待确认 | C | Saudi-Houthi fighting continues, Pakistan to send troops - The New Arab |
+| 2026-11-30 02:19 | US | 通报 | Iran | 待确认 | C | Pentagon denies WAPO report on Iranian Starlink use against US troops - Roya News English |
