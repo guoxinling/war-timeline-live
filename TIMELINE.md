@@ -1,48 +1,44 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-06 03:48
+更新时间（北京时间）: 2026-12-06 13:33
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
+| 2026-12-06 13:22 | US | 通报 | Iran | 待确认 | C | Trump confirms US fighter jet crash near Iran - The Daily Telegraph |
+| 2026-12-06 13:13 | Iran | 通报 | Iran | 待确认 | C | Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine - The National |
+| 2026-12-06 11:36 | US | 通报 | Iran | 命中 | C | US-Israel-Iran War Latest Live Updates: Iran Claims Five Oil Tankers Caught Fire In Strait Of Hormuz After Allegedly Violating Blockade, UKMTO Reports Three Ships Struck - The Sunday Guardian |
+| 2026-12-06 11:00 | Iran | 通报 | Iran | 待确认 | C | Live - CIA chief says IRGC effectively runs Iran, could remove Khamenei - Iran International |
+| 2026-12-06 10:37 | 未明确 | 通报 | 未明确 | 待确认 | C | Sheikh Naim Qassem: I declare that the movement to defend existence ha… · Near East News - Yakın Doğu Haber |
+| 2026-12-06 10:32 | Houthis | 空袭 | Yemen | 待确认 | C | Yemen's Houthis threaten Riyadh landmarks if Saudi Arabia strikes Sanaa - The Business Standard |
+| 2026-12-06 10:04 | US | 通报 | Iran | 待确认 | C | Araghchi Warns US Iran War Risks Escalation at Doha Forum - Demokratis.co.id |
+| 2026-12-06 09:23 | Iran | 通报 | Iran | 待确认 | C | Iran's IRGC says five 'violating' oil tankers exploded east of Hormuz Strait - Lokmat Times |
+| 2026-12-06 09:19 | US | 通报 | Iran | 待确认 | C | ‘All negotiations with the US have ended up with war’: Iran warns of fresh conflict - Gulf News |
+| 2026-12-06 08:54 | Iran | 通报 | Iran | 待确认 | C | Nigeria and Foreign Military Bases in Africa: Dangers of Extension of Iran-U.S. Conflict to Africa - THISDAYLIVE |
+| 2026-12-06 08:38 | 未明确 | 通报 | 未明确 | 伤亡 | C | Premier: Over 80 Lebanese soldiers, security personnel injured in protests by Hizbollah supporters - NST Online |
+| 2026-12-06 07:55 | US | 通报 | Iran | 待确认 | C | Iran sets seven demands to end war with US, insists Israel stop fighting Hezbollah - World Israel News |
+| 2026-12-06 07:43 | Hezbollah | 发射 | 未明确 | 待确认 | C | Hezbollah’s Sheikh Qassem Declares Launch of Nationwide Movement to Defend Resistance’s Existence - اسلام تايمز |
+| 2026-12-06 07:37 | Iran | 通报 | Iran | 待确认 | C | Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera |
+| 2026-12-06 07:17 | US | 通报 | Iran | 待确认 | C | US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel integration debate - Anadolu Ajansı |
+| 2026-12-06 07:02 | Israel | 通报 | Israel | 待确认 | C | Motsai Shabbos Updates From Israel - 5 Towns Central |
+| 2026-12-06 06:18 | US | 通报 | Iran | 命中 | C | As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera |
+| 2026-12-06 05:54 | Iran | 通报 | Iran | 待确认 | C | Leaders Question U.S.-Iran War Exit Plan - Wisevoter |
+| 2026-12-06 05:13 | Israel | 通报 | Israel | 待确认 | C | Hezbollah chief says riots will continue as terrorist group fights for its existence - World Israel News |
+| 2026-12-06 05:11 | Israel | 通报 | Iran | 待确认 | C | Israel's military chief shifts position, now favors joint attack on Iran - report - Iran International |
+| 2026-12-06 04:24 | Hezbollah | 通报 | 未明确 | 待确认 | C | Hezbollah vows to continue protests against government 'indefinitely' - Euronews.com |
+| 2026-12-06 03:57 | Israel | 通报 | Israel | 待确认 | C | Hezbollah protests in Lebanon continue for 5th day as country’s PM decries ‘warfare’ - The Times of Israel |
+| 2026-12-06 03:55 | Hezbollah | 发射 | Beirut | 待确认 | C | Hezbollah's Qassem Launches Campaign Over Lebanon Court Case as Beirut Protests Continue - Around Prague |
+| 2026-12-06 03:44 | Houthis | 通报 | 未明确 | 待确认 | C | Saudi Arabia accuses Houthis of port attack, and other Mideast news - The Daily Reflector |
+| 2026-12-06 03:32 | Israel | 通报 | Israel | 命中 | C | Belgian king meets UNIFIL chief in south Lebanon town where Israel struck Hezbollah - The Times of Israel |
 | 2026-12-06 03:27 | Hezbollah | 通报 | Lebanon | 待确认 | C | Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares - France 24 |
+| 2026-12-06 03:22 | US | 通报 | Iran | 待确认 | C | Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News |
+| 2026-12-06 03:04 | US | 通报 | 未明确 | 待确认 | C | Pilot rescued after US fighter jet downed in Strait of Hormuz - BBC |
 | 2026-12-06 02:55 | US | 通报 | Iran | 待确认 | C | Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment - The Jerusalem Post |
-| 2026-12-06 02:52 | Iran | 通报 | Iran | 待确认 | C | Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine - The National |
+| 2026-12-06 02:55 | Hezbollah | 发射 | 未明确 | 待确认 | C | Hezbollah says it is launching political movement to defend its existence - BBC |
 | 2026-12-06 02:31 | Hezbollah | 空袭 | 未明确 | 待确认 | C | Evening recap: Houthis threaten strikes on Riyadh; Hezbollah supporters stage fifth day of protests; Araghchi warns Middle East tensions could ‘escalate at any moment’ - L'Orient Today |
-| 2026-12-06 01:48 | US | 通报 | Iran | 待确认 | C | Iran says war with US remains volatile as leaders at Doha Forum voice frustration - AP News |
-| 2026-12-06 01:30 | Iran | 通报 | Iran | 待确认 | C | Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home - Iran International |
-| 2026-12-06 00:33 | US | 通报 | Israel | 待确认 | C | Hezbollah chief says protests to continue ‘indefinitely,’ accuses Beirut of cowing to Israel and US - The Times of Israel |
-| 2026-12-06 00:17 | US | 通报 | Iran | 待确认 | C | US F-16 Crashes Near Hormuz, Pentagon Suspects Iran - JFeed |
-| 2026-12-06 00:15 | US | 通报 | Israel | 待确认 | C | Persian Gulf insecurity direct result of US, Israeli war - نورنیوز |
-| 2026-12-06 00:09 | US | 拦截 | Gaza | 拦截 | C | Today's Headlines: US F-16 Shot Down over Hormuz / Floods Hit Gaza Camps / Meningitis Spreads - Palestine Chronicle |
-| 2026-12-05 23:46 | Israel | 发射 | Israel | 待确认 | C | IDF helicopters strike armed gunmen who fired on drone in southern Syria - World Israel News |
-| 2026-12-05 23:43 | Hezbollah | 通报 | Lebanon | 待确认 | C | Lebanon tightens security amid Hezbollah protests, army closes roads to Baabda Palace - Business Upturn |
-| 2026-12-05 23:33 | US | 通报 | Iran | 待确认 | C | Iran’s Araghchi says US war goals have failed, urges negotiated solution - Al Jazeera |
-| 2026-12-05 23:32 | US | 通报 | Tehran | 命中 | C | Trump says F-16 pilot rescued near Iran; Tehran claims US jet was hit by friendly fire - Mathrubhumi English |
-| 2026-12-05 23:31 | Israel | 通报 | Israel | 待确认 | C | WATCH: Bondi Jews light Chanukah menorah one year after massacre - World Israel News |
-| 2026-12-05 23:29 | US | 通报 | Tehran | 待确认 | C | Iran US Conflict 2026: 1 Fierce Warning From Tehran’s Top Diplomat - teleSUR English |
-| 2026-12-05 23:13 | Hezbollah | 通报 | 未明确 | 待确认 | C | Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival - The New York Times |
-| 2026-12-05 22:58 | Houthis | 通报 | 未明确 | 待确认 | C | Saudi Arabia accuses Houthis of port attack, and other Mideast news - WTOP News |
-| 2026-12-05 22:55 | Iran | 通报 | Iran | 待确认 | C | Trump says pilot rescued after F-16 lost near Iran - France 24 |
-| 2026-12-05 22:46 | US | 通报 | 未明确 | 待确认 | C | US F-16 aircraft downed near Hormuz: What happened and how? - Al Jazeera |
-| 2026-12-05 22:43 | Hezbollah | 通报 | 未明确 | 待确认 | C | Hezbollah accuses Lebanese government of violating constitution, demands reversal of decisions - Business Upturn |
-| 2026-12-05 22:31 | 未明确 | 通报 | 未明确 | 待确认 | C | Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’ - Al Jazeera |
-| 2026-12-05 22:26 | US | 通报 | 未明确 | 待确认 | C | US F-16 pilot rescued after jet goes down near Hormuz - Aaj English TV |
-| 2026-12-05 22:23 | US | 通报 | Iran | 待确认 | C | Trump confirms US fighter jet crash near Iran - The Daily Telegraph |
-| 2026-12-05 22:13 | Israel | 通报 | Israel | 待确认 | C | UN Finding Of Likely Israeli War Crimes In Lebanon May Be Non-Binding But That Doesn't Mean It Isn't Important - MENAFN.com |
-| 2026-12-05 22:08 | US | 通报 | Iran | 待确认 | C | US F-16 Crashes Near Iran: Every American Aircraft Lost In War So Far - Newsweek |
-| 2026-12-05 21:52 | US | 空袭 | Iran | 待确认 | C | Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on - RiverBender.com |
-| 2026-12-05 21:47 | US | 发射 | Iran | 待确认 | C | US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile - The Times of Israel |
-| 2026-12-05 20:30 | 未明确 | 通报 | 未明确 | 待确认 | C | The Mediterranean villages that are being wiped off the map - The i Paper |
-| 2026-12-05 20:28 | US | 通报 | 未明确 | 待确认 | C | Pilot rescued after US fighter jet downed in Strait of Hormuz - BBC |
-| 2026-12-05 20:16 | US | 发射 | Iran | 命中 | C | US F-16 jet ‘struck by a missile fired by another US jet,’ Iran’s top military command claims - Middle East Monitor |
-| 2026-12-05 19:39 | US | 通报 | Iran | 待确认 | C | Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general - The Guardian |
-| 2026-12-05 19:34 | Hamas | 通报 | Gaza | 待确认 | C | Hamas demands international action as heavy rains flood Gaza displacement camps - Business Upturn |
-| 2026-12-05 19:19 | US | 空袭 | Iran | 待确认 | C | Doha Forum: Leaders question US-Iran war exit strategy, condemn Israel's continued Gaza strikes - Firstpost |
-| 2026-12-05 18:44 | US | 通报 | Iran | 待确认 | C | Doha Forum exposes regional fears over US-Iran war, Gaza crisis / Daily Sabah - Daily Sabah |
-| 2026-12-05 18:41 | US | 拦截 | Iran | 待确认 | C | Iranian media claim air defenses targeted US F-16 that crashed - Yeni Şafak English |
-| 2026-12-05 18:34 | US | 通报 | Tehran | 命中 | C | US Says it Struck Iranian Military Sites, Tehran Responds with Air Base Attack - EnergyNow.com |
-| 2026-12-05 17:27 | US | 通报 | Iran | 待确认 | C | Iran War, US-Israel Ties and the Push for Peace - Frontline Magazine |
-| 2026-12-05 17:04 | US | 发射 | Iran | 拦截 | C | Report: US F-16 Likely Shot Down By Iranian Missile Near Hormuz - i24NEWS |
-| 2026-12-05 17:00 | Iran | 通报 | Iran | 待确认 | C | Iran evades Hormuz blockade exporting oil over land, sea, to UAE, Asia, Russia - The Jerusalem Post |
+| 2026-12-06 02:29 | Hezbollah | 通报 | 未明确 | 伤亡 | C | Security officers injured in clashes with Hezbollah supporters, Lebanese interior minister says - Middle East Monitor |
+| 2026-12-06 02:14 | US | 通报 | Iran | 待确认 | C | Trump says US F-16 pilot 'in great shape' after jet went down near Iran - Reuters |
+| 2026-12-06 02:10 | Hezbollah | 通报 | 未明确 | 待确认 | C | Lebanese Army Chief Holds Talks With Hezbollah Over Protests - The Defense Post |
+| 2026-12-06 02:00 | Iran | 通报 | Iran | 待确认 | C | All sides of the Iran War are finding incentives to escalate - The Hill |
+| 2026-12-06 01:55 | US | 通报 | Iran | 待确认 | C | Doha Forum 2026: Iran says US failed to achieve its war aims - Euronews.com |
