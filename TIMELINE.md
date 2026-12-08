@@ -1,48 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-07 13:55
+更新时间（北京时间）: 2026-12-08 09:09
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-12-07 13:44 | US | 通报 | 未明确 | 待确认 | C | US military confirms F-16 downed by friendly fire near Strait of Hormuz - Türkiye Today |
-| 2026-12-07 13:22 | US | 通报 | Israel | 待确认 | C | US Army Deploys Dozens of VAMPIRE Counter-Drone Systems to Middle East - Israel Defense |
-| 2026-12-07 13:11 | Hamas | 通报 | 未明确 | 伤亡 | C | Hamas confirms several senior members were killed. - Vietnam.vn |
-| 2026-12-07 13:10 | Israel | 通报 | Israel | 待确认 | C | Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters |
-| 2026-12-07 13:04 | US | 通报 | Iran | 待确认 | C | Iranian army says it downed US drone near Strait of Hormuz - The Express Tribune |
-| 2026-12-07 13:03 | 未明确 | 通报 | 未明确 | 待确认 | C | The Middle East in photos: A year of war, loss and the resilience of the human spirit - 巴士的報 |
-| 2026-12-07 13:03 | Israel | 空袭 | Israel | 待确认 | C | Israel kills Hamas resistance wing chief in Gaza strike - Aaj English TV |
-| 2026-12-07 12:29 | 未明确 | 通报 | 未明确 | 待确认 | C | Jordan convenes conference to protect humanitarian workers — Tagesschau - UA.NEWS |
-| 2026-12-07 12:17 | Iran | 通报 | Iran | 命中 | C | Oil tanker explodes after hitting mine in Strait of Hormuz: Iran - Aaj English TV |
-| 2026-12-07 11:53 | 未明确 | 通报 | 未明确 | 待确认 | C | Tracking U.S., state and county gas prices, in maps and charts. Updated daily. - NBC News |
-| 2026-12-07 11:11 | US | 空袭 | Iran | 待确认 | C | US military strikes tanker trying to evade its blockade of Iranian ports - Business Standard |
-| 2026-12-07 11:00 | 未明确 | 通报 | 未明确 | 待确认 | C | Oil prices extend losses for third session as supply concerns ease - Business Standard |
-| 2026-12-07 10:54 | Israel | 通报 | Iran | 待确认 | C | After blaming Israel for Iran war, Tucker Carlson gives Araghchi a platform - Israel National News |
-| 2026-12-07 10:48 | Iran | 通报 | Iran | 待确认 | C | Arab League chief fears Iran war will get ‘more violent’ before peace is reached - The National |
-| 2026-12-07 10:30 | US | 通报 | Iran | 待确认 | C | US says downed F-16 ‘incorrectly targeted’ by own side near Iran - South China Morning Post |
-| 2026-12-07 10:24 | US | 通报 | Iran | 待确认 | C | F-16 crash near Hormuz: CENTCOM cites ‘incorrect targeting’ by another US aircraft; Iran mocks Washington - The Statesman |
-| 2026-12-07 10:22 | US | 通报 | Iran | 待确认 | C | US disables Angola-flagged tanker in Gulf of Oman over Iran blockade breach; 166 vessels redirected since - The Economic Times |
-| 2026-12-07 10:07 | US | 通报 | Iran | 待确认 | C | World News 7-12: Ukrainian army confident against Russia; US Democrats use budget card in Iran case. - Vietnam.vn |
-| 2026-12-07 09:58 | US | 通报 | 未明确 | 待确认 | C | US F-16 jet went down after 'incorrect targeting' by American aircraft - Business Standard |
-| 2026-12-07 09:29 | Israel | 空袭 | Israel | 待确认 | C | Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters |
-| 2026-12-07 09:23 | US | 通报 | Iran | 待确认 | C | US-Iran war: Saudi Arabia cuts January crude prices for Asia to decades low, says report - Livemint |
-| 2026-12-07 08:45 | US | 通报 | 未明确 | 待确认 | C | Fighter jet downed near Hormuz was 'friendly fire' incident, US military says - BBC |
-| 2026-12-07 08:29 | US | 通报 | 未明确 | 待确认 | C | Centcom admits F-16 fighter jet went down due to 'incorrect targeting' by another US aircraft - Firstpost |
-| 2026-12-07 08:24 | Israel | 通报 | Israel | 待确认 | C | Eisenkot says Israel emergency government clinched, ousting Netanyahu - Al Jazeera |
-| 2026-12-07 08:16 | Israel | 空袭 | Israel | 伤亡 | C | Hamas' armed wing chief killed in Israeli military strike in Gaza / World News - Hindustan Times |
-| 2026-12-07 07:56 | US | 空袭 | Iran | 待确认 | C | US Carried Out Precise Strike On Its Own F-16C Fighter Jet, Claims Iran's IRGC - Lokmat Times |
-| 2026-12-07 07:48 | Hamas | 通报 | 未明确 | 伤亡 | C | Netanyahu reveals Hamas leader dead hours before his expected ousting - The Daily Telegraph |
-| 2026-12-07 07:43 | US | 通报 | Iran | 待确认 | C | US says F-16 likely downed by ‘incorrect targeting’ near Iran - Al Jazeera |
-| 2026-12-07 07:41 | US | 通报 | Iran | 待确认 | C | Live - US and Iran report separate tanker attacks around Hormuz - Iran International |
-| 2026-12-07 07:41 | US | 通报 | Israel | 设施受损 | C | Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US - The Guardian |
-| 2026-12-07 07:19 | US | 通报 | 未明确 | 待确认 | C | Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Dunya News |
-| 2026-12-07 07:00 | US | 通报 | 未明确 | 待确认 | C | Centcom confirms F-16 downed by friendly fire near Strait of Hormuz - The Hill |
-| 2026-12-07 06:51 | Israel | 通报 | Israel | 待确认 | C | Gadi Eisenkot is ready to form the next Israeli government - what happens now? - BBC |
-| 2026-12-07 06:43 | US | 通报 | 未明确 | 待确认 | C | US says downed F-16 'incorrectly targeted' by own side - The New Arab |
-| 2026-12-07 06:34 | Israel | 通报 | Israel | 待确认 | C | Israel’s Netanyahu Faces Ouster: What It Means for Trump - Newsweek |
-| 2026-12-07 06:31 | US | 通报 | 未明确 | 待确认 | C | Preliminary assessment indicates US F-16 crash near Strait of Hormuz caused by friendly fire - Anadolu Ajansı |
-| 2026-12-07 05:50 | Iran | 通报 | Iran | 待确认 | C | Araghchi Says Iran Ready for Talks or War, Outlines Two-Day Plan to Reopen Strait of Hormuz - WANA News Agency |
-| 2026-12-07 05:38 | Hezbollah | 通报 | Beirut | 待确认 | C | Shafaq News..Hezbollah supporters block Beirut roads - شفق نيوز |
-| 2026-12-07 05:34 | Iran | 通报 | Iran | 待确认 | C | Iran Update, December 6, 2026 - Critical Threats |
-| 2026-12-07 05:32 | US | 通报 | 未明确 | 待确认 | C | US F-16 pilot ejects after targeting error by another aircraft – CENTCOM - Daily Post Nigeria |
+| 2026-12-08 09:00 | US | 通报 | Iran | 命中 | C | The Heat: US-Iran Conflict / Oil tankers hit in Hormuz - Modern Ghana |
+| 2026-12-08 08:26 | Israel | 通报 | Israel | 待确认 | C | APTOPIX Israel Palestinians Gaza - TelegraphHerald.com |
+| 2026-12-08 08:07 | Israel | 空袭 | Iran | 待确认 | C | Trump refuses Netanyahu's phone call as Israeli PM pushes for fresh Iran strikes: Report - Dailyhunt |
+| 2026-12-08 07:59 | US | 通报 | Iran | 待确认 | C | US and Israel have two-year window on Iran, ex-Israeli security adviser says - Iran International |
+| 2026-12-08 07:52 | Iran | 空袭 | Iran | 待确认 | C | Trump Reportedly Snubs Netanyahu's Call Amid Iran Strike Push: 'Cook Up A War' - Times Now |
+| 2026-12-08 07:42 | US | 通报 | Iran | 待确认 | C | US-Israeli war with Iran: Unexpected outcomes - Pakistan Observer |
+| 2026-12-08 07:29 | Israel | 通报 | Iran | 待确认 | C | Israel, from Gaza to Iran via the Abraham Accords: the hot dossiers for Eisenkot - jiji press |
+| 2026-12-08 07:27 | US | 通报 | Iran | 待确认 | C | Iran ‘will lose all oil income by end of month,’ says US Treasury Secretary Bessent - The Times of Israel |
+| 2026-12-08 07:01 | 未明确 | 通报 | 未明确 | 待确认 | C | Trump threatens Ukraine aid, military shift over budget row with Democrats - Al Jazeera |
+| 2026-12-08 06:47 | US | 空袭 | Iran | 待确认 | C | Trump reportedly declines Netanyahu call as US downplays imminent Iran strike - Chosunbiz |
+| 2026-12-08 06:38 | US | 通报 | Iran | 待确认 | C | 'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad - Fox News |
+| 2026-12-08 06:38 | Israel | 通报 | Iran | 待确认 | C | Would Eisenkot take Israel back to war with Iran? - Iran International |
+| 2026-12-08 06:30 | US | 通报 | Iran | 待确认 | C | American analyst: The war has given Iran a new strategic trump card · Near East News - Howl.Link |
+| 2026-12-08 06:28 | Iran | 空袭 | Iran | 待确认 | C | Netanyahu minister falsely claims imminent Iran strike amid government struggle - Axios |
+| 2026-12-08 06:07 | US | 通报 | Iran | 待确认 | C | US CENTCOM chief reportedly working on ways to define ‘victory’ in war on Iran - The Times of Israel |
+| 2026-12-08 05:40 | US | 通报 | Iran | 待确认 | C | Iran’s supreme leader has not authorized nuclear talks with US: Nuclear chief - Anadolu Ajansı |
+| 2026-12-08 05:39 | Iran | 通报 | Iran | 命中 | C | Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news - AP News |
+| 2026-12-08 05:30 | Hezbollah | 通报 | Lebanon | 待确认 | C | Lebanon Is Testing Hezbollah’s Limits - Sri Lanka Guardian |
+| 2026-12-08 05:14 | US | 通报 | Iran | 待确认 | C | Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy - CNN |
+| 2026-12-08 05:13 | Hezbollah | 通报 | Tyre | 待确认 | C | Hezbollah supporters block roads, burn tyres as protests in Lebanon persist - Al Jazeera |
+| 2026-12-08 05:11 | Iran | 空袭 | Iran | 待确认 | C | Trump refuses Netanyahu call, has no immediate Iran strike plans: Report - Türkiye Today |
+| 2026-12-08 05:08 | Israel | 空袭 | Iran | 待确认 | C | Trump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media - Anadolu Ajansı |
+| 2026-12-08 05:07 | Israel | 通报 | Iran | 待确认 | C | Trump snubs Netanyahu, refuses his call as rift over Iran deepens – report - World Israel News |
+| 2026-12-08 04:35 | US | 通报 | Iran | 待确认 | C | War: latest news. Iran: no nuclear talks with the US. Israel: Eisenkhot announces a government without Netanyahu - Il Sole 24 ORE |
+| 2026-12-08 04:17 | Hezbollah | 通报 | Beirut | 命中 | C | Hezbollah Clashes: Molotovs Hit Government House - Daily Beirut |
+| 2026-12-08 04:07 | US | 通报 | Iran | 待确认 | C | F-16 crashed near Iran last week after ‘incorrect targeting’ by another US aircraft, Pentagon says - NewsCord |
+| 2026-12-08 04:04 | US | 通报 | Iran | 待确认 | C | Iran: It makes no difference to us who becomes Israel’s leader - The Times of Israel |
+| 2026-12-08 03:48 | Iran | 通报 | Iran | 命中 | C | Energy briefs–U.S. hits tanker, Iran seized unmanned U.S. boat and Ovintiv acquires Canadian firm - Oklahoma Energy Today |
+| 2026-12-08 03:37 | Israel | 通报 | Iran | 待确认 | C | Eisenkot moves to form 38th government; Trump reiterates vow to deny Iran nukes TV7 Israel - 7 Dec. - TV7 Israel News |
+| 2026-12-08 03:14 | Israel | 通报 | Israel | 待确认 | C | Eisenkot faces 'toughest job on the planet' if Israeli PM, says analyst - Reuters |
+| 2026-12-08 03:14 | US | 通报 | Israel | 待确认 | C | Schumer says new Israeli government can 'readjust' Democratic and American attitudes to Israel - Middle East Eye |
+| 2026-12-08 03:13 | US | 通报 | 未明确 | 待确认 | C | Vance says US not considering major combat operations despite rising tensions near Strait of Hormuz - Anadolu Ajansı |
+| 2026-12-08 02:57 | US | 通报 | 未明确 | 待确认 | C | Trump says pilot 'in great shape' after US F-16 fighter jet goes down near Strait of Hormuz - Anadolu Ajansı |
+| 2026-12-08 02:50 | US | 通报 | Iran | 待确认 | C | US Democrats demand 9/11-style commission to investigate Iran war - Dunya News |
+| 2026-12-08 02:39 | Israel | 通报 | Israel | 待确认 | C | Evening recap: Hezbollah protests reach Martyrs' Square; Salam says Lebanese have the right to hold Israel accountable - L'Orient Today |
+| 2026-12-08 02:16 | US | 通报 | Iran | 待确认 | C | Iran's Supreme Leader Has Not Authorized Nuclear Talks With US, Says Atomic Energy Chief - Radio Free Europe/Radio Liberty |
+| 2026-12-08 02:00 | Iran | 通报 | Iran | 待确认 | C | Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war - Fox News |
+| 2026-12-08 01:37 | Israel | 通报 | Israel | 待确认 | C | As Gadi Eisenkot gets closer to ousting Netanyahu, here's what to know about Israel's aspiring prime minister - CBS News |
+| 2026-12-08 01:10 | Israel | 通报 | Tehran | 待确认 | C | The Dahiya doctrine butcher who turned civilian villages into military targets is set to rule Israel - Tehran Times |
+| 2026-12-08 01:00 | Hezbollah | 通报 | 未明确 | 待确认 | C | 'Open political confrontation between Hezbollah and the Lebanese government' - France 24 |
