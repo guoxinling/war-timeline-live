@@ -1,48 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-09 06:59
+更新时间（北京时间）: 2026-12-09 17:17
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-12-09 06:41 | 未明确 | 通报 | 未明确 | 待确认 | C | Ocasio-Cortez Announces 2028 Senate Bid To Succeed Schumer, Forgoes Presidential Run - The Media Line |
-| 2026-12-09 06:20 | US | 通报 | Iran | 待确认 | C | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters |
-| 2026-12-09 06:13 | Israel | 通报 | Iran | 待确认 | C | Can the U.S. End the Iran War Without Israel? Why Peace Remains Out of Reach - Sherafy.com |
-| 2026-12-09 06:12 | Israel | 通报 | Iran | 待确认 | C | What Israel's new leadership could mean for the Iran war - Reuters |
-| 2026-12-09 06:04 | US | 通报 | Iran | 待确认 | C | Report: CENTCOM Head Asked Staff to Define How US Could Declare Victory in Iran - Truthout |
-| 2026-12-09 05:58 | US | 通报 | Israel | 待确认 | C | Israeli attacks strain religious coexistence in Lebanon - America Magazine |
-| 2026-12-09 05:00 | 未明确 | 通报 | 未明确 | 待确认 | C | Gadi Eisenkot pitted against odds / Gulf Times - Gulf Times |
-| 2026-12-09 05:00 | US | 通报 | Iran | 命中 | C | White House Denies Trump Waved Off Call From Netanyahu Amid Push For Iran War Escalation - The Daily Caller |
-| 2026-12-09 04:59 | Israel | 空袭 | Iran | 待确认 | C | Israeli Defense Chief Says Eisenkot Blocked Iran Strike; U.S. Denies Plan - Seoul Economic Daily |
-| 2026-12-09 04:56 | 未明确 | 通报 | 未明确 | 待确认 | C | Netanyahu calls for protest against Eisenkot as confidence vote nears - Türkiye Today |
-| 2026-12-09 04:46 | Houthis | 通报 | 未明确 | 设施受损 | C | Middle East latest: UAE condemns Houthi attack on Saudi gas facility - The National |
-| 2026-12-09 04:34 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah urges nationwide strike in Lebanon over explosives case - Al Jazeera |
-| 2026-12-09 04:32 | Hezbollah | 通报 | 未明确 | 待确认 | C | Hezbollah denies calling for general shutdown Wednesday - L'Orient Today |
-| 2026-12-09 04:09 | Israel | 通报 | Israel | 待确认 | C | Beyond Netanyahu: Will Israel’s Next Leader Actually Change Course? - U.S. News & World Report |
-| 2026-12-09 03:35 | Hezbollah | 空袭 | 未明确 | 待确认 | C | Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case - France 24 |
-| 2026-12-09 03:34 | Hezbollah | 空袭 | 未明确 | 待确认 | C | No step back from Hezbollah: Call for a general strike and protest acr… · Near East News - Yakın Doğu Haber |
-| 2026-12-09 03:32 | US | 通报 | Israel | 待确认 | C | US Congress expected to scrap plan to deepen military and intelligence ties with Israel - Ynetnews |
-| 2026-12-09 03:17 | Israel | 通报 | Israel | 待确认 | C | Eisenkot will inherit a country 'in intensive care,' ex-Israeli national security chief warns - Ynetnews |
-| 2026-12-09 02:41 | Israel | 通报 | Iran | 待确认 | C | COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters |
-| 2026-12-09 02:37 | Hezbollah | 空袭 | 未明确 | 待确认 | C | Shafaq News..Hezbollah calls nationwide strike over explosives case referral - شفق نيوز |
-| 2026-12-09 02:32 | Israel | 通报 | Israel | 待确认 | C | Israel’s Government : Old Problems, New Solutions? - TV7 Israel News |
-| 2026-12-09 02:29 | US | 空袭 | Iran | 待确认 | C | Iranian Army Reports 600+ Strikes on US Bases, Israeli Targets - - WANA News Agency |
-| 2026-12-09 02:20 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah calls for strike and protests across Lebanon on Wednesday - Middle East Eye |
-| 2026-12-09 02:16 | Iran | 通报 | Iran | 命中 | C | Trump Just Got Hit with a New Problem: His Top Commander in the Middle East Is Asking What Victory in Iran Would Even Look Like - National Security Journal |
-| 2026-12-09 02:15 | Israel | 通报 | Israel | 待确认 | C | U.S. ambassador: Israel must hold settlers accountable for West Bank attacks, and other Mideast news - CTV News |
-| 2026-12-09 02:03 | Iran | 通报 | Tehran | 待确认 | C | Trump on Hormuz: 'We Own It'; Meanwhile, Pakistan Pushes for Another Deal with Tehran - CBN.com |
-| 2026-12-09 01:58 | US | 通报 | Iran | 待确认 | C | CENTCOM Chief Tasks Staff With Defining What 'Victory' Against Iran Could Look Like: Report - Antiwar.com |
-| 2026-12-09 01:56 | Iran | 空袭 | Iran | 待确认 | C | Netanyahu minister falsely claims imminent Iran strike amid government struggle - Axios |
-| 2026-12-09 01:56 | Hezbollah | 空袭 | 未明确 | 待确认 | C | Hezbollah calls for a general strike on Wednesday against corruption and nepotism by the Lebanese government - Demócrata |
-| 2026-12-09 01:41 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah calls for strike, protests across Lebanon on Wednesday - Arab News PK |
-| 2026-12-09 01:29 | Iran | 通报 | Iran | 待确认 | C | Trump Can't Walk This Back: The Iran War Was Supposed to Last 96 Hours, and 9 Months Later His Military Is Still Defining Victory - National Security Journal |
-| 2026-12-09 01:25 | US | 通报 | Iran | 待确认 | C | US Ramps Up Economic Pressure On Iran With Sweeping Shipping Sanctions - i24NEWS |
-| 2026-12-09 01:24 | US | 通报 | Iran | 待确认 | C | 59 suicide attempts reported aboard US aircraft carriers during Iran war - Dunya News |
-| 2026-12-09 01:16 | US | 通报 | Iran | 待确认 | C | US Commander Seeks Iran War Victory Plan as Strategy Falters - BeritaJejaring.co.id |
-| 2026-12-09 01:13 | 未明确 | 通报 | 未明确 | 待确认 | C | Pakistan Railways raises economy class berth charges - Aaj English TV |
-| 2026-12-09 01:13 | US | 通报 | Iran | 待确认 | C | US Commander Orders Victory Scenarios as Iran War Strategy Falters - gadget.qoo10.co.id |
-| 2026-12-09 01:13 | US | 通报 | Iran | 待确认 | C | US Commander Seeks Victory Plan as Iran War Strategy Falters - Demokratis.co.id |
-| 2026-12-09 01:09 | US | 通报 | Iran | 待确认 | C | CENTCOM Seeks Iran War Victory Plan as Trump Faces Pressure - bsinews.id |
-| 2026-12-09 01:03 | Iran | 通报 | Iran | 待确认 | C | Netanyahu, Katz seeking Iran war to remain in office: Report - The Express Tribune |
-| 2026-12-09 01:03 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah calls for nationwide strike in Lebanon on 9.12 - JFeed |
+| 2026-12-09 17:12 | Houthis | 通报 | 未明确 | 伤亡 | C | Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack - The National |
+| 2026-12-09 17:00 | Israel | 通报 | Israel | 待确认 | C | Israel’s Netanyahu closer to losing power but rival Eisenkot still faces hurdles - Philenews |
+| 2026-12-09 16:50 | Israel | 通报 | Iran | 待确认 | C | How Iranians view the prospect of a new Israeli prime minister - Middle East Eye |
+| 2026-12-09 16:35 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah supporters block major roads in and around Lebanese capital Beirut - The Journal |
+| 2026-12-09 16:02 | Israel | 通报 | Israel | 待确认 | C | Senior Jewish Democrat Nadler says Israel committed genocide - Muslim Network TV |
+| 2026-12-09 15:55 | Iran | 通报 | Iran | 待确认 | C | Iran in public shutdown over flu outbreak and gas shortages - BBC |
+| 2026-12-09 15:40 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah supporters block major roads in and around Beirut - Naharnet |
+| 2026-12-09 15:38 | US | 通报 | Iran | 待确认 | C | Israel on alert over Iran as US budget crisis threatens defense preparedness - The Jerusalem Post |
+| 2026-12-09 15:24 | Israel | 发射 | Iran | 伤亡 | C | Iran Hypersonic Fattah Gets Deadlier; New Missile Can 'Wipe Out' Israel Within Minutes / Details - The Times of India |
+| 2026-12-09 15:18 | US | 通报 | Iran | 待确认 | C | UPDATES: US War on Iran, Day 285 — Trump Administration Split Over Next Move - EA WorldView |
+| 2026-12-09 15:15 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah calls for nationwide strike as Lebanon protests escalate - Al Jazeera |
+| 2026-12-09 15:12 | 未明确 | 通报 | 未明确 | 待确认 | C | In Photos: The Middle East's Year Of War, Loss And Human Resilience - Outlook India |
+| 2026-12-09 15:11 | Israel | 空袭 | Israel | 待确认 | C | Clashes in Lebanon between Hezbollah supporters and army after terror group calls for general strike - The Times of Israel |
+| 2026-12-09 15:08 | Hezbollah | 发射 | 未明确 | 待确认 | C | Hezbollah supporters launch early protests nationwide, blocking roads; Houthis strike Kingdom Tower: Everything you need to know this Wednesday - L'Orient Today |
+| 2026-12-09 15:05 | Houthis | 通报 | 未明确 | 待确认 | C | Saudi-led coalition announces military response to Houthi attacks as group threatens targets in Riyadh - The Business Standard |
+| 2026-12-09 14:56 | US | 通报 | Iran | 待确认 | C | US-Iran Tensions: Riyadh Attacks & Netanyahu Protests - Daily Beirut |
+| 2026-12-09 14:54 | Israel | 通报 | Iran | 待确认 | C | The Banality of Faux Analysis of the U.S.-Israel War Against Iran - CounterPunch.org |
+| 2026-12-09 14:31 | US | 通报 | Iran | 待确认 | C | Trump touts US industrial revival, defends decision to attack Iran - TRT World |
+| 2026-12-09 14:25 | US | 通报 | 未明确 | 待确认 | C | US House releases government funding package to avert Dec. 11 shutdowns - Muslim Network TV |
+| 2026-12-09 14:20 | Hezbollah | 空袭 | Lebanon | 待确认 | C | Hezbollah calls for nationwide strike as Lebanon protests escalate / #AJ shorts - Modern Ghana |
+| 2026-12-09 14:03 | US | 通报 | Israel | 待确认 | C | Pentagon Replaces 'Friendly Fire' Term with 'Incorrect Targeting' - Israel Defense |
+| 2026-12-09 14:00 | Israel | 通报 | Israel | 待确认 | C | Israel is one vote away from a post-Netanyahu era. Here's what could change - CNBC |
+| 2026-12-09 13:56 | Hezbollah | 空袭 | 未明确 | 待确认 | C | Hezbollah supporters called to strike nationwide over explosives case - Al Jazeera |
+| 2026-12-09 13:56 | 未明确 | 通报 | Lebanon | 待确认 | C | Lebanon today — a Kurdish perspective - Green Left |
+| 2026-12-09 13:49 | Iran | 通报 | Tehran | 待确认 | C | Iranian lawmaker warns Tehran could cut undersea cables in Strait of Hormuz - Muslim Network TV |
+| 2026-12-09 13:46 | US | 通报 | Iran | 待确认 | C | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters |
+| 2026-12-09 13:06 | Israel | 通报 | Israel | 待确认 | C | Netanyahu brought Israel Condemnation and Isolation: What a New Leader Means - Informed Comment |
+| 2026-12-09 12:55 | 未明确 | 通报 | 未明确 | 待确认 | C | 'Batman' and 'Sin City' comic book writer Frank Miller dies at 69 - Aaj English TV |
+| 2026-12-09 12:39 | Iran | 空袭 | Iran | 待确认 | C | Pompeo: Only a decisive strike ends Iran war - The National |
+| 2026-12-09 12:36 | Iran | 通报 | Iran | 待确认 | C | Is Iran losing its grip on Iraq? - Iran International |
+| 2026-12-09 12:27 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah supporters throw flares at security forces in Beirut - Reuters |
+| 2026-12-09 12:22 | Iran | 通报 | Iran | 待确认 | C | Iran Update, December 8, 2026 - Institute for the Study of War |
+| 2026-12-09 12:18 | US | 通报 | Israel | 待确认 | C | US-Israel military integration provisions reportedly dropped from defence bill - TRT World |
+| 2026-12-09 12:16 | Hezbollah | 通报 | 未明确 | 待确认 | C | Government disarmament push puts Hezbollah on the back foot - Al Majalla |
+| 2026-12-09 12:12 | Israel | 通报 | Israel | 待确认 | C | Israel at a Crossroads Eisenkot, the Jewish World, and a Region Demanding Proof - The Times of Israel |
+| 2026-12-09 11:58 | US | 通报 | 未明确 | 待确认 | C | Netanyahu-backed proposal cut from Pentagon policy bill - The Washington Post |
+| 2026-12-09 11:47 | Iran | 通报 | Iran | 待确认 | C | Iran declares nationwide holiday to save energy as war deepens gas shortage - The Economic Times |
+| 2026-12-09 11:41 | US | 通报 | Iran | 待确认 | C | 'Next War Will Be Hell': Iran Army Chief's Fiery Warning To Trump & Israel; 'US Bases Will Burn' - The Times of India |
+| 2026-12-09 11:38 | US | 通报 | Israel | 待确认 | C | US lawmakers scrap plan for military 'merger' with Israeli forces: Report - India Today |
+| 2026-12-09 10:34 | US | 通报 | Iran | 命中 | C | White House denies Trump waved off call from Netanyahu amid push for Iran war escalation - BizPac Review |
