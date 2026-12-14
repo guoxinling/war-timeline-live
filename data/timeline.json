@@ -1,654 +1,488 @@
 {
-  "generatedAt": "2026-12-13 11:49",
+  "generatedAt": "2026-12-14 11:07",
   "entries": [
     {
-      "time": "2026-12-13 10:58",
+      "time": "2026-12-14 11:00",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "A new chapter in Israeli politics: Opportunities and challenges. - Vietnam.vn",
+      "headline": "Local experts asses Israel’s future as Netanyahu exits - The Citizen",
+      "sources": [
+        "The Citizen"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWk50UThaWVcyMHN2SHJfZExfMVpvbW9SMU93VjljTEFBWkpuaDRGX290eGQwdElqY0QyUnhZVGpERWRveGpJMFg4clVsVzhZUjFmWF8yMlhLUll0eDY4TDVIWFlVRFdPZGVqQUNrdnFHN3ZPUHNfMkdWZGxKQzBPQ0VJWjMwa2YxYnYybGV5NGhHMkJNd3lBNks3Q2hvaFJSdHdKOWN5QlJ5UF8xZEhEdEVCU2FzZw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 10:45",
+      "actor": "Houthis",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks - The Straits Times",
+      "sources": [
+        "The Straits Times",
+        "The Mighty 790 KFGO"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3VXYlBJSmhmYzBEdG1ySFMwZ2Z2cU9Odm1fc0kwbFk0bGgtSGRBZ3ByclVoVXU3R3lYN245a055SWRwNVU5dkN6c3drS1N0R3R4OExfcWd0a0c4TEE3VHFXaV9CTUplUWh6NjBrM1RCVVdISzhuR3pwc3E3dFJWaklOR0dOc0FlNmJsZDVTRGhWTU9QNElUdTBIcXNZU2hmenpGNQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVdjanMyR0ZnR19jeDU0VkhzTEVEdktVRjVxYjh1VFRkSzJxaXktSUx0RERSMGxwd1UxczJyWXg0enBWNXU0QkRtT3hnckVIZjRVVjFYYVdoUzA0ZDM4SkJpcWNWaGFuRllmQ0wwcVVsSGtKQktrSFlDeHIzMW0wdXl6QkdXWmh4NzM2MFhGWmFlbDBuRUtTMg?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 10:31",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Two confirmed attacks in Hormuz as US and Iran trade counter claims - Seatrade Maritime News",
+      "sources": [
+        "Seatrade Maritime News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDVTb2I4M3lhek5rZDN1UEFndVFtRVFLcFFmWTZubmFESk5tYnNKcTVfMWQxc2l5ZTYwM2Z6M0RjTXNVNUxZa2QtMlVhdlZGMlVFTlNrYTZoRFExbmMzaDlUU0xZUzFvTnZ2a2trLTViRnNLUmpRMl9nbGJtOGxaRzEyeV9lV1dfUDJ4dG9Ub3N3aHlQUk5QQk1Jc0dNNHk3XzdsYll0U05HM3BMUWVN?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 10:07",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "An endless war - Dawn",
+      "sources": [
+        "Dawn"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zdWF0Q2djV3Rjb2UyUzFTZlpMeVRwOFlYMHVNZk5rSjA0VDRRV1lEM0VCYmN1YldoZEF6X3pPVFdidU8yRVRoX0lMeU1kY2REcXFkanBLOW1HSWxn?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 10:07",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "1. Oil Rebounds But Demand Concerns Keep Gains In Check - BusinessToday Malaysia",
+      "sources": [
+        "BusinessToday Malaysia"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFVpT2tpdVBYcTB2LWRZNFVvWXNFYk52cDZwMVpneTlPSGUtUDdqTllmZkotaW9MbWdhRnhLQXAyWmgzTWpwU3htZkMxN0p6ZTJMeWhpZTZEN2J4cVV1VkdBYVBlNnFpX3dUVG8tT2xVOEZoOGpwZzc5MWdhcGZNZGJrRnhNMjNqMlU4OFIyZUhlUFRhVm5DWnJiTnF0QQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 09:49",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump Eyes Exit From Iran - The Rising Nepal",
+      "sources": [
+        "The Rising Nepal"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50VGFsLU83TDhBaDIyM0RmUkRnc19oblVxQS1SZUlhb1lCejE5THVjX0pJaUU2UmFMbXpOUlRfVFdHU1Fxell3U1RpRG9JQmo5?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 09:25",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Looking back at the world in 2026: A new balance, old uncertainties. - Vietnam.vn",
       "sources": [
         "Vietnam.vn"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczZyS3MtM205RlpBYklFZFQ1OFNJNTdJZ3VPV2JVR3kwRVZKcWNHa19rakQ4SlRzOTRtZER3TDM2b1Q3TlVmUEFoZld2LTlGcGpyUzQ1SUhWSEhNaGV6Tnc5Rnc1TjR1UW4xd2RQR2dSS25VTkRFWTFiR0RVOWRuQWowbENCTTk4c05NYUxB?oc=5"
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xVkJnODlwZWZFU2xEMURiM1RzUmJvVVM1em04UVNqZmJMZ2xUa2J2UkN6TDZnSHBjSnh6UWNjR0RHLTF3TmdmOEVvYWZsa1Z2Z0Z1R3dXNjVqaVFRd2tzcHBaT2xTN2RjOTZGVVNXWkRWaUhMNi05RW13?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 10:51",
+      "time": "2026-12-14 09:05",
       "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Protests in Israel as Netanyahu rallies supporters against Eisenkot - Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVVtNnFXMWs0eDFVUEJyWkxfZl8wcEZEQXZKNndCTU1oYUIydnJUeTQyREJkMVhHblVwb2JkVHJvR2NOamhmZzRvU2pSdGw0ZlNHcnY3di1vOFFxRFhFNWVUcmRoOUQ0RVpTOW5ib1VGYWVDLWNfQ3RjNGlKZ0JjWlV5dVZIMG1pZDNydk9XRU94eG94RnplQzVfNExfd0VXUm0xZUwtbnV2WTFRcHFTcTFKckZvT2taQWpj0gHAAUFVX3lxTE51Q19xS3lTOFVQaFgwV2IxdWgwQXNRcnBVRnFvQTNfZFU3ZlVtZmhaSFRUWkpmRFFLemxmVWNxY2lvZDBDYlZpRkNsbGZ1bTlQWFAxb19Sdzdua2NrWlJDczlEVWItVm9mTHFTZGdXcTEtbHpJSFJXZ2ZZQzVyUk1zTFdoenRXTHoyNUZjamlRVE9YNXhVS2JuVEZZRUExUjZPdVFBdnQzSVp5NlotdkZ0cWM5eEJfUG5CR3RsdDRjUg?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 10:33",
-      "actor": "US",
-      "action": "撤离",
-      "place": "Iraq",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iraq’s Prime Minister Pushes Militia Disarmament And Federal Control After US Counter-ISIS Withdrawal - OpEd - Eurasia Review",
-      "sources": [
-        "Eurasia Review"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjVzc2YtMDdNVTlFQU13cUJMdHNpMHl2VnZ5elJaT1FRaDA5RkExTU8xYThra2hkeVJGcEFZalpZNkJnSk5SeWgySnNGOXE1THlDMExGLUhQck5mV3ZVbURnTXlKZEl5dTNQbVdHb2dZOGJZa293eTZ0QmRPaTdXVjVtaHh4UDFnWTJlS2dLUXhLeDBmVHlOOWdfUy10V3ZnUEtqcFE4dXVZM3dER0JVaGpOa3JwNzQ4dUlwXzFjbHpMSTBISTNjUHRJSVFsdldHVWphZjNOZ21MSUJDZXc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 10:15",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success' - Middle East Eye",
-      "sources": [
-        "Middle East Eye"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNqamtTZFVCaU1zQkNaR1JMWHdOVXR2VktBN3E0OVRjSjQyZldZeWp2bWx3RDBzRk1BUEhSdENpTTJtandFMldiNmF2NlRfX3JzOHQwdTBKa2V3c1VNTXZoQUFyNURTb2laUU94blk1R0wtZTVKYU83a1BrekpxM3VFaVczZjRjOUxtU1ZVdDUtWE43WVFBdUswNW1kcjBpV05NMlI0ZjgxanJoTm02RG9ZT2Q1Q0poS3F3TEt3?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 10:07",
-      "actor": "Iran",
-      "action": "空袭",
-      "place": "Iran",
-      "result": "命中",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump Weighs New Iran Strikes As Another Oil Tanker Is Hit In Strait Of Hormuz - Tampa Free Press",
-      "sources": [
-        "Tampa Free Press"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlAtTXZyellza29tOE9KQnNYVHJKVnZ3TlhZR3RFN2NOVm5HR0NfSUQwQVJneThJdXNKREhhS0w3QzFSYkNTMU1zbEhKUWQ2cFlZTkVIelRDZ0h1QUVKTlRIUWY3WnZJZUhsSU1SVHp6YlVZRGl2NUdXWGV3bGhzYjdSYVV2YVV0aWpsOU1LU1NCZzVsT191enF5NFRJUS1YZERvdDl3?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 10:05",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump says ‘it was time’ for Netanyahu defeat, Eisenkot will be ‘a lot better’ on w... - World Israel News",
-      "sources": [
-        "World Israel News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmJjV2N1Smp0SHdhaXFsOEtzUUpVWTBBLTREWk91b2pZT1YybVNjVDRCTG9LazR3RWsybTZfWnJwRWhtS0tVemV4Q2J5R2pxYW5wd29MQzZ3WDNvSUxzUElxaXAzcGloWGN5YkYyUXE1NUJrV01jWmhLN29fVE5IRVFscFVJaVZPam41NEVaQ2daV3RUUkppazAyMGk0NFBQNS04Z9IBqgFBVV95cUxQejZOR29XaElUOXhNUmlmREtZMTNwb3ZaNHdMSXNOeHM5WDJkdkVaMld2c3JNMjRkb2dFSXVmV2FVRzYzUW9UMzYxeUc1dGtQNXdtcDE1NWgwRUJaczdzX0pqY29zaG16cGx6MUVMbDVpRmhjVmN3TTR3cGptNUZKWjNwU19hRXNhR0JlcmtnQmRGTzd3WVBxa0paQWtIc1IyVDBEY0NXNkZBQQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 09:49",
-      "actor": "Hamas",
-      "action": "通报",
-      "place": "Gaza",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Huckabee tells i24NEWS Hamas hasn’t given up ‘one bullet,’ says Gaza plan hinges on disarmament - i24NEWS",
-      "sources": [
-        "i24NEWS"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1hHSzBlNUNnQ3VoNWhpTUhpWmR0NUtPSllKSGFCT1d3RjV5akxSNzhpSW9xUlVsMldpSGdqbzh4aGNQclpxVlRZcnFkVDAwU1l0R3pkRkJld3hGTVczZnJXdDNUanplRDJTWjZta3JjN2RLZzdTTGNXRWdUT1dZX00xZkdmT1RpVlFybnhneEtNd3FoUS0tNVd0dHA0Vm1QazMwYmYyUVdKSHUxdm9sTW15WmxuQkZJQm9zdHpyNGZ5djA1Rm9Fb3piRGtweGt3?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 08:41",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israelis hold rival rallies for and against Eisenkot’s new government - Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWVCcTVaVXdyNlhaazYydnh1M1lIZXFINUhROHFOVDRGX3Y1clFScHBwYUdFUW1GVWkydXFDSEd2YkRSVTE2Zy1GYlhwS2tCUXV0dWQzYVdGeFFkVE9JYVFJUHVtOTZOOHhlbHpLZHNlcHoxZGQ3Vi1TUG1TeXJxQWstWUtqbHlKT3JoS1VwbVdrdUZCQjZBb1pwWkRvWWVpX2djWHNCbVdjSXF2VEI00gG0AUFVX3lxTE5VZWZnY1ZFYTBFcXl5cEhGMm9DdUlzNExNNkpWd3c0Z3pFcHc5dEZxT3pwY2ZpVk9xR0FxZ09USTVuRnF3emRGTnBXOVdseVBqVEtrQkNJSS1iamNySndxUUpTWjlXUG5kbTVRMm1TNUtnNUhmNnFGajJhV2x2dEhQS0hmVktUSldVN1F5a0lNazN4bHNsRVRmWU5FeW91dzhYNWZla0dwV1VpWGJrU3o1YU5WMA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 08:36",
-      "actor": "US",
-      "action": "通报",
-      "place": "Lebanon",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Draft US initiative proposes international effort to disarm Hezbollah, support Lebanon: Report - Anadolu Ajansı",
-      "sources": [
-        "Anadolu Ajansı"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkMycG9UT1JNS3QzYkk2VGV3M011Q1ZwZGQzdFFneXpsdlktbi1yS2d1Z3VzdFZRTG9FVkZoUWlfTEVhUGltcVpNbVRLb0daaFhobC1DandiWUZOTU81ZlFrQkhxM0NRc2xMaXFxMFZJdHBjWTlEemdER3FzVl9KWjVObWoxeDhLRUpVQ05PMVJWRGt1ZHQ0RkhuVFFFNjk1cUVxWldoaE43M0J5NERycjd1SVRJbkRHVlJLOWFNanRwNkNmM2ZfY1E2R25udw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 08:26",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hotel Groups Expand Across Asia Despite Higher Travel Costs From the US-Israel War on Iran - Wisevoter",
-      "sources": [
-        "Wisevoter"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZm52YU9ucGd3VzdwWlZVRXNFcnpuSHdLVlVJVDZobW44V2xNVTdtYW03bDJGX0tWUnNkZ0lBeHU5bEVCckFiZ1ZuX3lrb2NfbkNfQUl5SHFvSlFwOXZpNnFoQXpWVGg3YXh0OTUtRHlKNU1oQnpDV2Z4R3daZWxhdW40LUc4dG8?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 08:21",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran’s foreign minister makes first visit to Libya in 15 years - Iran International",
-      "sources": [
-        "Iran International"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTW1wem5xNlpsX1prNjd0c1c1eF92ZkJuRUZnRDJGMXBoeE5MTDdNSjVUdjVKOS1rQkpnNFQ4QTl0UGRzeDctWnRZS2ljTEV2MkE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 08:20",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Protests in Israel, Yemen Claims Operations, Iran Downs US Drone — Middle East News Roundup - Palestine Chronicle",
-      "sources": [
-        "Palestine Chronicle"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREdGSTJkdzd3aW5vdXB5eXRDMUtJR3gxVnBBWEJQNnZKdVJzcFRNUEpvQ0VLd2RzWi1LRGFOdVlRMWlJNFptRzZUMjI3Z2FEMVlMQVlzT1NHcmZpV3FETmZRYklFcGptVTJicnpBS3c1cGJlSzk1ZWhyQWd3ZnVtS2hnOFlhVHhNTE9aQlMxd3FZQk1PNU9rd2pWX1EzQXN4VzZMUS1OQldTUWh3cDFvOHZuUmhVYllWNGgtWHd2RFM?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 07:54",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "未明确",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest - Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlZidE9KajNrcEYzeGU0UVFucDJ4MWVNVzNZVXpDcGZPeDlkVVFnZzdtQ1BLeEdBaE5xQ1g3QWtyYUJURExUcEplZE84dWo0b2RBcWk3ak12cmFTbmkwX0dSWkxTa3NsY1hOcGJVNGFQQ0ZjTWZRNFJoTzd4SGp6Z1RJZnNRLUZORXFlMnFJUXVXaXh2S0ZsWHpXUU9OQjBFMzVSQ2J0QW92dm81YmIwTmY3b9IBuAFBVV95cUxPUnlZWU5hWFJUWTgydEtQYjhlSVdrSDg5TVhNYVExLVNaRzYyUjhPVVhuRl9YemNsVkZZcWZZU3BlNEpGcGNUT2dnWVFPeFZCWWxQcjI5TUFIMVlPaXA5RERYVDVwWWdlVzFlWFMxRE9BQ1ZCWmFoZlVQZldMQnpsMkpmYmhMLXZTclpodUxrVXhNNU5SQUhzbzVSenU5Q2tBNTlMRWdkNDhUbTc2NENPaGhsTEwzd0x0?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 07:49",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "What Netanyahu told Eisenkot about Iran - World Israel News",
-      "sources": [
-        "World Israel News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HU2ttX0xCTGhVRW5hLUxfNEV6LVZqTGNUQ0puN3B0ZC03aUFveXBNUnZtWmc2QURTbVl3V3lscnlYeXlHTlhRQnJqU2xGNThCWEFWcFloR1JOTzhRYml4WGNDUGhHWUxxZUVDUE1jY0h2SE1qb2k40gF8QVVfeXFMT2pocF83UW9QWTYwbjNSX1F0ZjI0V09mRDI3RmcwVFk5V0Q4QXRLOV85TWdtclV0elhCUU5BZ3E5TDh2V3V6eGRlcl9LU2xrT21Pemd1NU5nMmxINWg5Y3M3bVVyLXhtajJXYndHLUN1VXlzRkdaMmpLVmxMcA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 07:33",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "未明确",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "The End of Bibi Rule - DCReport.org",
-      "sources": [
-        "DCReport.org"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMGpOOUN6V2pHSGctRzVrT3pLbGRPN295emsyLWp3SWtWdG1TUDBXbkNCM2ppZ2JVMW5SWVZDaXZMWG5TbkZjaG9VZFFMbXQ0Uld4TXMwanZyZnJnekhvd2IxVmZCZXRV?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 07:19",
-      "actor": "Iran",
       "action": "空袭",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Live - Houthis claim Saudi pipeline attack, Iran extends strikes to UAE's Fujairah - Iran International",
+      "headline": "Trump Says Iran Strikes up to Israel; Hopes Saudis Join Abraham Accords Soon - Haaretz",
       "sources": [
-        "Iran International",
-        "Iran International"
+        "Haaretz"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qb2NPX3VidElzVlRuRXVqRE9nLTFYLXIwVjExYzZmRDBzdk5uczBBNU41N0xqb1VCckVFREo0U1EzZmIxeXFpYWFDblJuSmxFRVBienhJVTVLak8yY0E?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qb2NPX3VidElzVlRuRXVqRE9nLTFYLXIwVjExYzZmRDBzdk5uczBBNU41N0xqb1VCckVFREo0U1EzZmIxeXFpYWFDblJuSmxFRVBienhJVTVLak8yY0E?oc=5"
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 06:22",
-      "actor": "US",
+      "time": "2026-12-14 08:41",
+      "actor": "Israel",
       "action": "通报",
-      "place": "Iran",
-      "result": "设施受损",
+      "place": "Israel",
+      "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran Restores Half of Gas Capacity Damaged in US ’Israeli’ War - اسلام تايمز",
+      "headline": "Trump To Meet With New Israeli PM Gadi Eisenkot - iHeart",
+      "sources": [
+        "iHeart"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTRTeERTblVsZ2pnaEt1aUxpYm5MY09QMnd4cUpINU9uVmpWeXUyWm1lZGw3TWxyU05udkNfSkQ3MFR3c2xaWUZDUzlzVERWTEw1a0t1VlphMkVrc1psblJoUDRhazdUTVJJem56UGhWMDQzZXBkdWh1cjRWbU80SkJVVExmOWg5WHpRVHFkdjQzRjZn0gGcAUFVX3lxTE1wU0ZQT241UV9iTl9xbVVOaVZKTVMzMWQtdUh1b240aWtOLTd1RThpd1AycFN3SGRQV2VsV2Vydk1NanN2dUxWRHpPX29wdWY2SWEwaTBQZUpib0ZpRkRIYzRtUGxDOVotc1JnbElwcS04M1NiTHpwMlBJQWdUblVkUWVCQTJwazVHZmQzV09SdW4yelMxeHJ4ck56Uw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 08:10",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week - Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 08:10",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Lapid: Destruction In Gaza Does Not Bring Security To Israel - VINnews",
+      "sources": [
+        "VINnews"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanFDaDR3Vzlvd2dNdjBpM240UlJNdklmQ3FTYmRQLUZ3dmU0RWgySDFTdzFvcnhTM2tWT095aVhEUkhPdHVKSndQWW5LZGRDYldZOEpKOVNVeDR6ZHAzanVVQi1zTGtwMnhiTk82My0yeGxlelllZS1rdWZ1THRQX2Z3UzB2c0c4eXoxRE14YWlTM0Q2aXc?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 07:47",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - Ada Derana",
+      "sources": [
+        "Ada Derana"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zeUdraFBESVBYRFM3NHUxUzA3SzgwOHJtbTFhZzZybjZxQ0Y5M001QWQ3UTdlSWFPSnk3RXhHN2lFMy0xZkpZ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 06:04",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Saudi defence minister to press Trump for Iran de-escalation ahead of Eisenkot talks - شبكة تواصل الإخبارية",
+      "sources": [
+        "شبكة تواصل الإخبارية"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4td2NJTE9Ta1FoSkNWem9LMnlJaExRQ2NBYWwyeHZSNTJ6Nkl4V0o1YTVpUVhoU1U2MEZhVmlQVWV5OVl0T2lzS29ZZ0lZYVZSZV80?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 05:51",
+      "actor": "Israel",
+      "action": "发射",
+      "place": "Iran",
+      "result": "拦截",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Defense officials suspect drone shot down last week over Syria was fired by Iran - The Times of Israel",
+      "sources": [
+        "The Times of Israel"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEJsVUNrV2ZnbnN0VzdkVFhmMWRuTDB3V01sSEItR1hIRUh4RlJjVEt0RFJhLWJMRGxKOHdnVFRGdC03TDFMYzRmSWx3dm00T1laOWhybUYyNG1KR3lMQWJmTmtTNmE3SnlSRS01dUF0dGFUaHVvUUhOTXlDWjFYRDVEaWhiV251Tk9zX2RCUHliWk9uSGhLdEFRNjFibktNX0R2a01BSUpXMWRGT3FZMVdyMVVBZ9IBtgFBVV95cUxQbEJsVUNrV2ZnbnN0VzdkVFhmMWRuTDB3V01sSEItR1hIRUh4RlJjVEt0RFJhLWJMRGxKOHdnVFRGdC03TDFMYzRmSWx3dm00T1laOWhybUYyNG1KR3lMQWJmTmtTNmE3SnlSRS01dUF0dGFUaHVvUUhOTXlDWjFYRDVEaWhiV251Tk9zX2RCUHliWk9uSGhLdEFRNjFibktNX0R2a01BSUpXMWRGT3FZMVdyMVVBZw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 05:35",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran War and Beginning of a Power-Shift Domino Effect in Washington and Tel Aviv - اسلام تايمز",
       "sources": [
         "اسلام تايمز"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEF3ZzJzbTIxMnNleFg5N1ctVmNiVEh5bGFUUUM1bExZaFJ2QVQ1d1RNMDhLVDdVMElxUUZrUWtWN3p3c0RvZDFBWi0xS1JyRGswT3AzMEFCb0VkNVVNTGFFRmNRdEZQOHpfUjB6QnVTMTBPNVk3UzFveUxZYlVqZVFKR3NsLTVpb0FwaUZBaS1TQTEwX3dCbmhaWHVjNUlnY1U2Y1Z3?oc=5"
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGZuTXh4UHVoZ1FJQVhPaWFQdlRQVDV6Ry01MU5MQnJGMzFZdVJjLVR3ZVFoaTFSc1MteldGZ1BBNFp3TWhNWWlqLW1WRVprX0l3S0ktUHhhdV9KSXY2X1pERDhIRDJLMFUwLUtjTXhnd3FDWnY2MFJUX0VaVTNla0djRm1iTUxaRnFKMGxmSDVEY2VLbjBwazlnSjBWMFU1a2M3TUllZ2JaZjQ5dV8wSFdkMUFMd29xcDVEMFRKUQ?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 06:01",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Oil falls over 5pc after US House vote to curb Iran war, Netanyahu ouster - Herald.co.zw",
-      "sources": [
-        "Herald.co.zw"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0U4bldRTS1ObS1VOHZqdGZCdTZvQms4REhWaFZUVVZwX0NxVkRCOFotTjk4LUtMbmtxNlpENXdJWFhacm5TN3VkLWMyR0hXazhQRERTZlc3dEVVTnJ0Q2ItRHduSHhpSzhzMXZ6Y1pIMW92SHdXU0h4V1dvSEhJdC1CVXpyd1hBXzB4VVBRTHFVTUt6dnNNcVNoQjQyU25OTll2ZWFyTQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 05:40",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US and Israel killed Khamenei. His son now leads Iran - Townpress Newspaper",
-      "sources": [
-        "Townpress Newspaper"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnFNZDUyTWtyMmZabFNBcmt0WGtnTWZzNDdTVlh6bW45eXFuQTY3TG1nZzRfZUVDM1gxcXZnQ24xbzhoZnBiRU5yT25zMWRBME83ZHhPQWp2dm5BWlFCU0RsTEFLVG9MWmw3bHRCcmt0cmROOHBIb2Nyd3MzWE8zb1V0OA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 05:40",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "The New York Times. . Since Benjamin Netanyahu started his first term as Israel’s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful. Our chief Washington correspondent Peter Baker explains how Netanyahu’s push for war with Iran has shaped Israel’s relationship with the U.S. - Facebook",
-      "sources": [
-        "Facebook",
-        "Facebook"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 05:16",
+      "time": "2026-12-14 05:04",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel's New Government Faces Security Challenges with Lebanon, Syria, and Gaza - وردنا",
+      "headline": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida - PBS",
       "sources": [
-        "وردنا"
+        "PBS"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOC1tNUFQdjdCVTZvRTRGckRpejZ1YTFSeWNKTVo5dnJlRFJFU1ZPRFAxbDZjMnVsSFFua2E0VDdKVGJVcnF0eXl2aExzNlJTVE1MY1BnY0VLM3hlMHpvZHFOZWlHSG9PWHNKQU1BUmlwVkZNSjlEUUJSXzIzbDBDa1dkY1JVdWwzVC0xRnVTWTl5UUVvdjA5dHNpTmtBRkx1cGtPclFJYTh1YWpDZEVKM1pRSEE4QUxrNHpvbw?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGlJbHZ2Y1NhaFMwdXl3R0RtRUwtdGkzd2R5MW5DUlpZdjhGWmxXb3J6NGdQUnpXQzFrTGhEemR2a2xMY1pOMlMtTk9JZ0NtTzNCbE5ydlY3SG9zNVl4dlFaUHRnVThwTjNUNUJvbG02dWZSM2tGVmlNYlFVM2xPa2s3SnpLZmc2Z25OeHpyckpndGNvR0xyY2dmMm51ZlNjeE1OcU1SWUJTV1plZVVuM3NWX0pEdw?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 05:00",
+      "time": "2026-12-14 04:47",
       "actor": "Israel",
       "action": "通报",
-      "place": "Iran",
+      "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel’s new leader offers Trump openings on Gaza, Iran diplomacy | Gulf Times - Gulf Times",
+      "headline": "Trump to meet Israels new PM Eisenkot at Mar-a-Lago residence in Florida next week, reports Axios - The Tribune",
       "sources": [
-        "Gulf Times"
+        "The Tribune"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzZOZzhQZUUxbldHTkdLSDNCR2NmN1FUc01zRFJaU1VQWE9lajkwb0RuVXlOcFFncElkWm1na3pWWVM2UmV4Q1NOTHZxaXJ4MVZteFo4RWI5dXdQZkZSenowYkx6TkVzYWpWVHkyR2xzTzBjcnE5cEdYVV9nOGlFRFhqM0ZyeDNYRGhhd2VISUlraGQ0RkNwb295ODVDVW5WWndiSkVxM3lya1pCVVBmN21XNNIBuAFBVV95cUxPQ0xmLTR6S05VaU1MbkV6dU81LUNnZUhzWnl6eWNSaVBXR2FuTHhLc1N2eUQ2ZHBDZlhIenZETDNzd2tRVzZQY0YweHdRNzBGdTF5cHNrNjBqMTRFTWpWSWE3aUhQTTJ0eEsxd19XOWxCSk9qNjM3YUlueWU0RmtTWmVPMGMzcDZzckJkbTlCbzFwc09UVHdURGRDVHJGWE1RTmlMY096RF9rejcyQnh2RGhoaTlCV20t?oc=5"
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3lKR1FHcnRPYXIybVVkLWRpcHNKYkJUcUlSTTJMblUxaUFQQjJtc0lQUGR0dWZibEZwMlEyS2ZaVlh6Nkw0UWtPUnQyZ3RSVjgzdVA3Y1ZQSjQ3RFFjX0dpNXUxX2VOZ3RhQlR6bzdQYVZMSW5UZXJ3d3Q5SG9ybzNhdFpBUTJabVJjdHB1UTBYc3FKWk9DeC1XYzBpUUtzakh5a1lqQkVMYlFCMk95d0cza2hmdlJYeHM5dXl5dklSNVB0SEFXZFgxSTA4bVlteGpZTl8ySdIB1wFBVV95cUxNT3lKR1FHcnRPYXIybVVkLWRpcHNKYkJUcUlSTTJMblUxaUFQQjJtc0lQUGR0dWZibEZwMlEyS2ZaVlh6Nkw0UWtPUnQyZ3RSVjgzdVA3Y1ZQSjQ3RFFjX0dpNXUxX2VOZ3RhQlR6bzdQYVZMSW5UZXJ3d3Q5SG9ybzNhdFpBUTJabVJjdHB1UTBYc3FKWk9DeC1XYzBpUUtzakh5a1lqQkVMYlFCMk95d0cza2hmdlJYeHM5dXl5dklSNVB0SEFXZFgxSTA4bVlteGpZTl8ySQ?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 04:48",
-      "actor": "US",
+      "time": "2026-12-14 04:45",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump to meet Israel's new PM Eisenkot at Mar-a-Lago residence in Florida next week, reports Axios - ANI News",
+      "sources": [
+        "ANI News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUjNYMnR5eVE3SVlzb3d1czV1SndxeUJLa081NjlCRzNaUV91bXRaTGtRZ2lJek1pbWhQSmU0Yi1tbzcyNEt1VE1CSXRiVDVNYUVycGFwbHVFTnhLYnNCSnZVUHZlS0FnVUk5RG5malJjWTVHQUNya21zUU8tdWRuRi1SbU9SQzdSVFI5Wm41S0hPeWlLN3gtX2c1aGYyZllaNjlfSV95YW9mUnkxcFEzMGE3amNMbXota3hyenh3VnZzdkk2ck1uZ0VwX0JDZVNGakdGdlBsQms1RjlYRGYteE1rWmdOSWhneGRyNERB?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 03:05",
+      "actor": "Iran",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran’s Electronic Capture of US Drones: How War Is Becoming a Laboratory for Military Innovation - Howl.Link",
+      "headline": "Trump at war: The way forward in Iran - Washington Examiner",
       "sources": [
-        "Howl.Link"
+        "Washington Examiner"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVTW5PVG5IeEI2RnJ2VHE3WTdzTHhUcnRsU1JRM3hlT1dlR2dibTlEd0FoZE9OWk9tOTVZ?oc=5"
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDZTU0RQc2FXc2RaR2tXaXotYVdkSjlyZENYeklOMFU0NjFiTEdmRFJXWDQ4YXFZYjJZSnNqaDlfTEFiU2JJNU1SREJBMVY2RXNUYzBmMm02dDBPOFJqamRFUUxlTTd0dlFTY0RldWUtcmdXdjNad2Q3ZF9hN1BJSExwR0phenE1?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 04:20",
+      "time": "2026-12-14 03:00",
       "actor": "未明确",
       "action": "通报",
-      "place": "Gaza",
+      "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Eisenkot government: Huckabee sees no big shift on Gaza, Prosor heads to DC - Il Politico Web",
+      "headline": "World in crisis - The News Pakistan",
       "sources": [
-        "Il Politico Web"
+        "The News Pakistan"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1J5SW80QkdJQjhqZlZtbHpnVHU3UVVjcDdBZmRoZzduMmk3dFpWbjR6R19NX0ZrV1FPUnJHY2hwY051dVJrX2c5RTMxT0VDVDBqZFhzVHEwSmZ1bE5YUDVRZDdrUHA2cHZLaC03dW9HWmhWa3Vmb0RsVzZBREZWSEZ1Qy1NWmVGc1pr?oc=5"
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UR2pjNnFNWVQyWFJjOGxaTHpSTmJKTVFEVlpCZjgxT3lCQWRWcHR3c2JHNS1PSkZjc3hIZERsYl9PcmlvNGJKSDFLRWlwSExXYjVYNHdkR09sdkFWT2hRcHRn?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 04:18",
+      "time": "2026-12-14 02:29",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "‘Israel In Chaos’ As Netanyahu Removed From Office - MintPress News",
+      "headline": "Pro-Hezbollah protesters rally against Lebanon’s government for 13th day straight - The Times of Israel",
       "sources": [
-        "MintPress News"
+        "The Times of Israel"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQODJycDM4Q0FsRlRjTjJXR2p1N3cwaWpIcjRCd0RaOXBuUDJaNlVTRGJOekZIY2Y1UWJIUllxSDNtcTA3a0NFVWNCV3ZMSk5wNHpsX0VfR1BfNW9Ka0NEdkkzeDZtUkJkMTFhOEVwRHBaY1piZnhpWmpzR0JVOEE0YXhVRktTZU1jTHNLVmFqSQ?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjVtNTk0bVFVYWl4aTRPMXdQMFVyWWdpbnhoSTZHQ2V5S2V6TWx4a1RYaUpTSzQzazRXSWw1WVpjbEs2M2FjTkdrOHRyVEZ6eVN1QVMzanRtUzV1WGJaa1dqQzk3ejlxNDVvY3BYZjkzb1JZLUZOT0FhdF9xQktHRklZS045NEZMMXg1QS05cWhfQ3RKU1IzT1BKU3ZzNFdoNUJMRkh0RThfQkdzRUhoWNIBtgFBVV95cUxPZl9zeGVmTkw1U2kxZDlmaUt1NzBMczI4LVNxQmVFb3J3VHlZM2toZm1BOHBidlg4ZXJGa2t2YTNDZVBpVGlzWlk5Q01NdGtVLS1MTTdVOEo2SXlUcUd4S3R4Rjl6TnhmazhyamQxR1F1OWtvYkdUQU41TzlobFAwdXFSMjZUTEg3cXg0b0xuYzRPb016UE1jNVhJUHJpOVROcWh0MjdlbnBFYnNTUlRHdTk0Vklrdw?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 04:00",
-      "actor": "US",
+      "time": "2026-12-14 02:26",
+      "actor": "Iran",
       "action": "通报",
       "place": "Iran",
-      "result": "待确认",
+      "result": "命中",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "CENTCOM shares image of US fighter jet flying over Middle East - Iran International",
-      "sources": [
-        "Iran International"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DaWg0b1RFSGw1V0FldTJuakpqS2M5alprMWFsdWdONUZJNzNoV3JMcGVVTnI3THZOVjRBQnhCeGpDa3JPMUVtdl9FNGlKZlB5cXc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 03:46",
-      "actor": "Houthis",
-      "action": "发射",
-      "place": "未明确",
-      "result": "拦截",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
+      "headline": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz - The National",
       "sources": [
         "The National",
         "The National"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5"
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 03:21",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US? - Al Jazeera",
-      "sources": [
-        "Al Jazeera",
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVZfTldBb3B0YTBDTlF3SkRuNVpZR0x1czlvTVh2eGh6a29GNHZWQ3FZbUNodmZyWDhFdVMtUzdYYnVLWmxLTUtQaWdVZ1VENm9GQkIyeW1EeUFCYnFkZjJYdy1hNmFLcmxsaXZvWlJDaGhyYkYyZFdCcFdHV1lXSnpFZld4QmljeGtJcTdCT0h4eTNYcFdaZ3ZKVi02aTJjQUl1MFBpcEo5VFXSAbABQVVfeXFMTVV0cVQwbE1XcDVHOWp6RDJkZXRMa2VicmpCajZoeUVOUldQRTJUa2FpRmpET0tDQzBHSzFoanBLdDBLclJnRDJhT0VBa1JIS0pBVnJiQkxmRU8xR2xpQzRKcVdpc1VwR3BOaWt3TVhNc0tKUEh5SS0yVGR5RndST3l3MV9SUW9fQlpLNy1oeTc2MnVRSTN1dWhmRmxIcTM3TWtaS3ZPUXhMUUFYb0dvTVY?oc=5",
-        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVZfTldBb3B0YTBDTlF3SkRuNVpZR0x1czlvTVh2eGh6a29GNHZWQ3FZbUNodmZyWDhFdVMtUzdYYnVLWmxLTUtQaWdVZ1VENm9GQkIyeW1EeUFCYnFkZjJYdy1hNmFLcmxsaXZvWlJDaGhyYkYyZFdCcFdHV1lXSnpFZld4QmljeGtJcTdCT0h4eTNYcFdaZ3ZKVi02aTJjQUl1MFBpcEo5VFXSAbABQVVfeXFMTVV0cVQwbE1XcDVHOWp6RDJkZXRMa2VicmpCajZoeUVOUldQRTJUa2FpRmpET0tDQzBHSzFoanBLdDBLclJnRDJhT0VBa1JIS0pBVnJiQkxmRU8xR2xpQzRKcVdpc1VwR3BOaWt3TVhNc0tKUEh5SS0yVGR5RndST3l3MV9SUW9fQlpLNy1oeTc2MnVRSTN1dWhmRmxIcTM3TWtaS3ZPUXhMUUFYb0dvTVY?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 03:05",
+      "time": "2026-12-14 02:11",
       "actor": "Iran",
       "action": "通报",
       "place": "Iran",
-      "result": "待确认",
+      "result": "命中",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "What U.S. Elections Mean for the War on Iran: 5 Key Questions with Sina Toossi - Democracy for the Arab World Now",
+      "headline": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position - CBS News",
       "sources": [
-        "Democracy for the Arab World Now"
+        "CBS News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTEp2cWRaTVFfUzVUMHRubF9FeW5OT0F1a1RLN1lvUVdESDV5SVVMRGF1dmhKNzREd2h0QkZSWXZaM2pITm41Q3VaQnhXb1VaMXBTS3ZMZ09CS2FkaGUxeEw4QUFFZ1p2SWlJek0xN2FWR0E4LUhFdG10czhjZUhMQzVKRkFqcUw5NVJGQTBzTC01MU1lSHFTZHRHckpHcG8?oc=5"
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 03:05",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran supreme leader Ayatollah Mojtaba Khamenei decides not to assume post of Marja - New Age BD",
-      "sources": [
-        "New Age BD"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR2d6bGN6bV9xMlJfYlRMeHJpYzBxUURTM19Jbnc1REdSTGNpOUhlSnIwSnhOamlPbTk0SHcyT3NYdjlnODZHVWNaZTYtQllHOHo2dXZvUlJaN1plQktjdHJKYXVvblAtVzFfZFhDVC04RFB3WFpReF9qaHQxQ2NZLTVGVlNwQnlxUC02d1RFS3dZWWdOMlplOXM1Y29uQW5OZE14NWh1RDJSTVdCQjhONFZFMUVQNWRxTExoMmZadGd2R25DdDA4RjhPSQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 02:54",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "War, latest news. Eisenkot: ‘Meeting with Trump coming soon’. But Israel’s ambassador to the US resigns - Il Sole 24 ORE",
-      "sources": [
-        "Il Sole 24 ORE"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ2N6UWZiY0RhYXlmYzlTQW5BUlE0ckp2ODFsS0s3MDRUWU1kNEVXZDJFQmtSeWNsQnVkN0trZHl5UTRwYnB2d2szYktXeG5pczVhdm9kV3RiX1kxc01pdVZDdkxhcjQ3VnJxVHZ6RFBBWk9QUlFrRUVLTnhfUThzMldrb1MwQjFZN0ttZjNLVjhpQS1kakxFSXQ3TTR5eEZXWDBTZEd3S25NTkxSclJCQTQzZFRpamxfWnA4bUZVdE1RUXFUb291cEJXczdSbVFnYWtwWmZCZ0ZLRUtmZG1Bc1FCUGZuUVJmXzVsRg?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 02:51",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "The US's new plan on the Iraq-Iran border · Near East News - Yakın Doğu Haber",
-      "sources": [
-        "Yakın Doğu Haber"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hZUs3RWVyYlQzMFhaVU8yX2xsZFAyLXhEMUlKNExOMUFrYTBOZWxRemdJUFNXdW5ETVdlOWUyYXV1NjVJUUlDQnBHeVBtR3VkeHhLNDRxN1lvbzNfclFiNlRrdmFaRzFrdTl1X1VVY1dFRFMwOUNSY2liYw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 02:38",
-      "actor": "未明确",
+      "time": "2026-12-14 01:42",
+      "actor": "Hezbollah",
       "action": "通报",
       "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "WATCH: TWTW — ‘Karma’ - Consortium News",
+      "headline": "Shafaq News..Hezbollah supporters protest for 13th consecutive day - شفق نيوز",
       "sources": [
-        "Consortium News"
+        "شفق نيوز"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TQUVJOVhnLUR4eUt6V0ItXzZMYWQ4dVdWSzQ5dFZ5bm5ZX0dfUFBpRUhIeU4wUHF5WU9zZGxkQ2VfQjRYcjhBcjNEVFI5NnpVWG9yU1hEdnc1Q01ia2tlbWRDSmN1QQ?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjRyRUtCb19vX3psLUE3NkpkV0lFbzh3dVlsZ3ZPQXJsS3RQXzhSZGJYT25UbXBRQ2hITjFhbXpzTEkzZ3FFdHlLbDFaUHJvZEh2b2VoSFFNWlREWEw4dV9yTmY0T0dvVWpuSGNSQlJUZ0tpX3lkV3dfbTFwQ09aM1RnMFJUZXNsS3o1Y1c4ekQ?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 02:27",
-      "actor": "Iran",
+      "time": "2026-12-14 00:50",
+      "actor": "Israel",
       "action": "通报",
-      "place": "Tehran",
+      "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Tehran Looks to Post-Netanyahu Era - ASHARQ AL-AWSAT English",
+      "headline": "Israel's new foreign minister: We will continue the struggle against H… · Near East News - Yakın Doğu Haber",
       "sources": [
-        "ASHARQ AL-AWSAT English"
+        "Yakın Doğu Haber"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE93SFV5UVRQU3REMG04TENxYjVRaWxpRTJXeDcweXFiVGg0NUJhVUdSWENmRnBLbmQxUVVENms5NEl2NUdDc0E0bW4xY3BvMUY5bHg0WktFM2FTVFAza0d4U0JBV2pVQjVUZXRDZTBCUkZPSTk0WXhLMnlaTEk?oc=5"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZk1ndFQ0TV9hbXpiWDBSdDZicldMSDF0SjJsbmFqRFNja1lPZFQ4XzF0Qmp2d1pRcGVyLV95NTVidnI3YmpoMkZvN1RaN0loWTl1YjRrd0NVM2lmUktQdjZxal9kbC1XT1pGbFJvSmQ0eFJJcnJGYlkxQ2R1UDdYS0JVbmx1ZXE2bEx1Ql9lUGFkWWJqcjA2LW0wMVFISWNuMmc?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 02:21",
+      "time": "2026-12-14 00:36",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "South Lebanon 'truce' could collapse any moment: Israel military - The New Arab",
+      "sources": [
+        "The New Arab"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1JlVlZhVjB0YWNhc0xna004U0UwNDRncEJCa0hZMXhPQVgtWENMdEkwTW5IckNmYTZVbjFIdXNwR2ZjckFrb0pZV1NNa05NWHZicFlONHJTRjZVS0Q3bkdKc0FOYWdMLWxfZUdrWXk1Q1ZndXM2YjJIZVZ2RnFJOUlxSUhxbk1nTHVLaXlEbFY0Nm5k0gGaAUFVX3lxTE1yQVBod3kweEdoeWRFM05uVE1WLU5IZzFKMzUzSTYzRUdCUmh2Z0xsTUxmZnVvTnhKUHJjOHQ0eTV6cFVZOHpNQ3ZGaWVSZkc0VVBKWUZ6NmhLeExBeE5zUkZNU3V1dmo1SWFwOFo5eXFXaUt3YUtqYWs2YlBXNG9NMWdlUFJfekx4LUU5bWNZdkkwYUhGM2JHMEE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 00:33",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Jerusalem",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Jerusalem Daily: Israelis protest new government - Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUptLWc2RzBnZlZwT0gtVklfLXNkNEI4Vi1IbnJxUmhYZ1dUT1pnczFNZl9LMjlYbENLR1JQa3MwWXBFcWp2ZVpCSkZoLUNmaEV4RkFFUE1lb2xoWHA5NUkyRHZTTG1PVTlsOXB2VlViV05yeEE4ajl5Qk5zdzN0RlhqdnJwM0RWaHJscTZIWUhheWxqUnJFd3NFUXByUGNU0gGmAUFVX3lxTE1DWHQtRTRER0ZId3dXelhkS3gwUGItT20tUXJ2N3NmSWR3YUZkdzZaa3IzN2pvR2p0RTNsWm1MUTBrd1Q0WEZicXRhdzlwUGtMTThqeUVFMzNrRkltUXVia3BJR1RwTU53amdOZzh4SzhCM1VjRThUUklKTk84S05DVmlLU3BwaC1Ia2tKTFBWLTVtYng2bFhXX1hSLWpFX3JLeHhvWEE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-14 00:12",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "伤亡",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel’s Eisenkot honours son killed in Gaza, meets Netanyahu on first day in power - Freedom Online",
+      "headline": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza - Al Jazeera",
       "sources": [
-        "Freedom Online"
+        "Al Jazeera"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYklmSGhZcGFkdEdvVm5UR0s3N21zbkJ3ZG1YOU5CbUNNeHJhanJQWWNqX0JpTFEwWGVGS09LMC1qOU10dDJ1QTh5NTl4Zi02VnBvWk1lSHVqUkp3R1dUNTkwYWZsQjdQUlZpWXoyZDNSX1I0azlzR3RhNjJZZk5rWC1OOGtORGZBbWR6VWcxWml5NXR2U09IYmFlVXNkTVNNYmdpdTBYckUxaXpHNkdOdg?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0pzbkYwMlZsWmhqQnBMMER3RC02ei1jT282TGhHQlk5ZFVEMHR5dG95SGVqSU9TazJwc2pxSTZRMVQ2T2hESTZMN3BnV21mVENSN3RLTmtCOVhkUHh0elJ0RmJ2X0pscEVLMmlnNGI4ZWtoSVNVTkRTcFVDU1UtclhZM3B2cm9xTHFPX1E1bnhTRmVhem9kVmgyaFdPMmtzN0M3eDNCamJXWEhkZ3V2alJUVdIBuAFBVV95cUxPZmZGN0k2T25FVHdnVnRTaUpxeE5nTGI5ZVFtSGVuY2tBLWtUNkNMQXdaOW9vaU5KS051U2hzOHJUbkZvV21OMzZCNjl2aHhrZ0d3NHhQUmxWQVlIOWk4ZnFBWUUtQm1iZVZFR1Z3SmJiNE12VGoweVB5YV9yUGhLZ2FLWXVkSVVEMVF6d1hDaXNqMVBHa19jY1NtMDVnTE5zQWpkSy13WWFUazVmZnM5TEpIejd1QktN?oc=5"
       ]
     },
     {
-      "time": "2026-12-13 02:10",
-      "actor": "US",
+      "time": "2026-12-14 00:07",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "Jerusalem",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Remarks by incoming FM Yair Lapid at the Ministry of Foreign Affairs handover ceremony in Jerusalem - GOV.IL",
+      "sources": [
+        "GOV.IL"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSTNvTjVUYmktWS1nVDY3UDJ3eDF6MmpYUlM5MVRxUGVFdnBfNEZCaUp3c055UGlzSEQ5eGFpWnd2VVFudzZVLWNXb2dicHZRc3NMb1BoS1NQeHh3NFkyek83WTlSWW5sZ21XekNqcjJtN0lrSEY0dHVkWmU2Z3FVaXNZQnVJRHYyVG56ekNnZkpLZ0lla0tzNmd2cnVEOHd3N0FHV2pVRDFVcERSaHJrcmJPdV9fS1ZMSllxU21lcGpjZURFR21fNmtKZDItTjdKWXJ3QU1JWHN6TVh3VWpncDFpaVRwS2RrekQ4emFDWWJtemM?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-13 23:34",
+      "actor": "未明确",
       "action": "通报",
       "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump’s dangerous window. Why the threat of war has not passed - Middle East Monitor",
+      "headline": "Middle East conflict: Key updates for UAE residents this evening, December 13 - Gulf News",
       "sources": [
-        "Middle East Monitor"
+        "Gulf News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDhoX2ZrTkZGZHNBTVVyM1NWTHpyR1Y3ZmNxdnRRQUhKUG1NU21Na0V1XzlwMDVCWUpSQkZNYUluTVJoYVBVZnl5MUxJYlFmaEVzdGY4SHk3NnpKNHRVeDBaaXRMaG12ZkxZNlhMYmM2WVIzZ1dkMHVLbUtFWjFpNlpFY1l3ODkzMUNvbzZZY3lhU0s4U3ZzeGVCS2RLSzhrbTVJTUFxNNIBrAFBVV95cUxNZDZTSEFxNWZNcmdVaDRMRW16N01BcEJ0ZWxSOWs4R3BpWWNSRDlVUVlGMzhUdkRlMFhZM29IRmdtdGJaVjRKNGE0b0tXUVhzNElMakcxRUtiM0RIQ0ZLSjVtNmVHSUdFMXpUb0R2cG1uSkczbnJYa0ZHMkNndXhSbzVaSFROX3AtalFvdmxvSXphYi1rV3VrT2lMdDR1WmVYQmN1VHBmYTVPMExC?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 01:33",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US scholar Mearsheimer calls Israel's actions in Gaza 'crime of all crimes' - Anadolu Ajansı",
-      "sources": [
-        "Anadolu Ajansı",
-        "Anadolu Ajansı"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkgtODN2TEdmX0hXRC1xVDJnSk5ZR1UwLVBjM3pOYi1JMXhzWm1VSk5wcmJQcTd2WkRmdHdzVWowbFJ4dEZpQk9xSVJyTm1LWVl4cjNPVDFJTDhKajNxN1J4ZFdyc3JCeTA4MHo1eE1uQlplMFliLVA4TjF2b0VwdTh6MlFLaFlhMDQtVVhEWExfSjN6WXZFS1Z3VThyelF4V0I1bk85ZkVTanZUanNpX2w5aWlWcFg4?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkgtODN2TEdmX0hXRC1xVDJnSk5ZR1UwLVBjM3pOYi1JMXhzWm1VSk5wcmJQcTd2WkRmdHdzVWowbFJ4dEZpQk9xSVJyTm1LWVl4cjNPVDFJTDhKajNxN1J4ZFdyc3JCeTA4MHo1eE1uQlplMFliLVA4TjF2b0VwdTh6MlFLaFlhMDQtVVhEWExfSjN6WXZFS1Z3VThyelF4V0I1bk85ZkVTanZUanNpX2w5aWlWcFg4?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 01:19",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah Supporters Hold Fresh Anti-Govt Rally in Central Beirut - ASHARQ AL-AWSAT English",
-      "sources": [
-        "ASHARQ AL-AWSAT English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVRQkgyR19VY19EandVRmQ1Zk9WWkdUQ0xvVkk5ZTg2WFFHX2lYUERCM01tQ014TUZ1LU94blQ2cjBjeDFYaFZXR2NBWTFuQTc5RXFwRTNzN0pKYXJMNVFPeUNYeFdWNDdhQWVBV2RsVUlFcmwxdTM2ZHVfS1diT19CLVZ5Q2k0VGtacEdvYmhSMjV2a1poenFseWVFZm1lVmcyczVIRXFXUUlm?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 01:11",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Lebanon",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Evening recap: 12th day of Hezbollah mobilization in Lebanon; Joseph Aoun calls for unity around the army, while Geagea praises Salam’s resolve. - L'Orient Today",
-      "sources": [
-        "L'Orient Today"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNGJoZnJRWklzSUZqbTlFS1h6NHVqNmR6RzdKaWZNTll0T0tPSHdOM3RoNk03OEVDZ3dxOG5KLTNYVGNiZG9DTzcyZVg3MjR5Y0Zib016bVBFLXkyTldKN3V5cG9QcmtGTjFxNkVvS2F4SGRuY3MxakpDdmJiMGQxcmgwVWI2V1VMQ0s5R0VkVVdRWE9sUjBkQTM5VVZCRGVha29PelN2WUpGakJzcDZnQUU0OUc5cnVWWWFWRjdMcHZtcWtMQy1McjlCcnV1OFhIenhHa2hSN2tOcXVMSDN4MGpIUUhLdUlLQ2IyR1MxbjhIbjVEVWhrZDc1ZTczbmlYSUs5eHlTbUsxeEFva0NBWVg2VlV3aXRuQklOcg?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-13 01:11",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran’s Revolutionary Guards claim downing of US military drone south of Bushehr - Anadolu Ajansı",
-      "sources": [
-        "Anadolu Ajansı"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWwxOHNjd0FUZ0o0Q2FxQWFmZGs3VGtiLXJQa2xZRGVaVkV1WXlsWVk5OGZvd1JDX3BzNFpmV2tCMFFpU2ZLTFlYNG9zUVZaWDIzcngxcmdwLWdfYmN2dk5sSGg4YXFrMEhUSHlyNUsyWW5hOFhBc1U2SkNlbWk0d1JwVVV6SXNOb296SEs5YjJlb0JGOEg2X1ZsS3cyMFhYb0szNkMzZlFKYkQ0MmxiQ1BVVHpJZ3VkaDFndUxMQ1l3UQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFc5cGtJdzhEdEw0b0UtRkc4anBJd0xleXVpdWdXTk5SZ0FIMGRWSk12QjE5dHZFSnZPT1h2UkdpU0U1MnllMERHNHFyUk1iRXlxUEJrM01EYnluWUROcGc1X05TY3U2b3BIZFdFUFREWW1wNWstZmQzT3hqanY3UWxwQXo3NFI5RjlrRjVkdzlwRGctb1B1bF8ybWszeGJmRGt3ZnBRZHQzY3VvSnhvVUs4MURXQWlrV1ow0gHOAUFVX3lxTE9qem1sMG9CT21wYlFnR0dYVnd2N29ZZFJtdW91VTVoNzByYjI2OU9paUJtU3gyMWpzVTRRRDY5SEk5c2M1OGpjajZSZkR6aEdzNnFaV1dZTGJLai1kZ0FCT2M1S3M5YlZCaTNyaHFzd0FHMlJzRFN0OVMyM2JGRkhDWTNONUo3RTlGMXA4c3NqS1NZVENoVElwNEwzdm54dU11Ti1LVmpyYzhzakZiS3VUU3lhREgxeS1nY2E5OUFrdnhMQldydGZFZ3JLcDl3?oc=5"
       ]
     }
   ]
