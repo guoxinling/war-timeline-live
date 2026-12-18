@@ -1,48 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-18 01:34
+更新时间（北京时间）: 2026-12-18 11:45
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
+| 2026-12-18 09:19 | Israel | 通报 | Israel | 伤亡 | C | How many UN peacekeepers have been killed by Israeli fire in four decades? - Asia News Network |
+| 2026-12-18 09:18 | US | 通报 | Israel | 待确认 | C | Israel, US coordinate regional security ahead of Trump meeting - NewsBytes |
+| 2026-12-18 09:05 | US | 通报 | Iran | 待确认 | C | Israel, US discuss Iran threat, Gaza as Eisenkot prepares for Trump meeting - India Today |
+| 2026-12-18 08:51 | Israel | 通报 | Israel | 待确认 | C | Nuclear reactors and F-35s: the price Israel may pay for Saudi normalization - Ynetnews |
+| 2026-12-18 08:03 | US | 通报 | Iran | 待确认 | C | Israeli Defence Minister Liberman meets US CENTCOM chief Brad Cooper, discusses Iran, Gaza demilitarisation - ANI News |
+| 2026-12-18 06:34 | Israel | 通报 | 未明确 | 待确认 | C | IDF’s First Fatal Error Under Eisenkot Tests Key Trump Partner - Newsweek |
+| 2026-12-18 06:21 | Israel | 通报 | Israel | 待确认 | C | Israel Needs Allies, Not Permission to Defend Itself - Middle East Forum |
+| 2026-12-18 05:59 | US | 通报 | Iran | 待确认 | C | Iran says no negotiations ongoing with US, attacks Gulf tankers - The New Arab |
+| 2026-12-18 05:29 | US | 通报 | Iran | 待确认 | C | Liberman Meets Centcom Chief Cooper In First Talks On Iran Threat And Gaza Plan - VINnews |
+| 2026-12-18 05:00 | Israel | 通报 | Israel | 待确认 | C | The challenges awaiting Gadi Eisenkot, Israel’s new leader / Gulf Times - Gulf Times |
+| 2026-12-18 04:46 | Iran | 通报 | Iran | 待确认 | C | Eisenkot to Meet Trump Tuesday as Iran, Gaza Decisions Loom - Newsmax |
+| 2026-12-18 04:40 | Iran | 通报 | Iran | 命中 | C | Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day - Anadolu Ajansı |
+| 2026-12-18 04:36 | US | 通报 | Israel | 待确认 | C | Eisenkot holds first talks with CENTCOM chief in 'Israel' - Roya News English |
+| 2026-12-18 04:21 | 未明确 | 通报 | 未明确 | 待确认 | C | Anticipating the policies of Eisenkot and his government - Middle East Monitor |
+| 2026-12-18 04:13 | US | 通报 | Iran | 待确认 | C | CENTCOM Chief Meets With Israel's New Defense Minister, Who Previously Suggested Nuking Iran - Antiwar.com |
+| 2026-12-18 04:08 | Hezbollah | 通报 | Jerusalem | 伤亡 | C | Hezbollah ordered to pay NIS 115m to 23 victims of deadly Majdal Shams attack - The Jerusalem Post |
+| 2026-12-18 03:57 | US | 通报 | Iran | 待确认 | C | Israel's Lieberman discusses Iran and Gaza with US CENTCOM chief - Report.az |
+| 2026-12-18 03:38 | US | 通报 | Iran | 待确认 | C | Iran blockade, Hormuz rhetoric, US funding - TV7 Israel News |
+| 2026-12-18 03:38 | US | 空袭 | Iran | 待确认 | C | Eisenkot meets Huckabee ahead of US visit; Trump warns of new Iran strikes TV7 Israel News - 17 Dec. - TV7 Israel News |
+| 2026-12-18 03:37 | Israel | 通报 | 未明确 | 待确认 | C | Faces Of The IDF: Behind The Uniform - i24NEWS |
+| 2026-12-18 03:26 | US | 通报 | Israel | 待确认 | C | CENTCOM chief in Israel for first meetings with Eisenkot, Lieberman - Al-Monitor |
+| 2026-12-18 03:23 | Israel | 通报 | Iran | 待确认 | C | Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Al-Monitor |
+| 2026-12-18 03:20 | US | 通报 | Iran | 待确认 | C | Iranian Army brings down another US MQM-170 drone near Strait of Hormuz - خبرگزاری بین المللی قدس |
+| 2026-12-18 03:04 | Israel | 通报 | Israel | 待确认 | C | Eisenkot’s Revealing Blueprint for Israel’s Security - The Foundation for Defense of Democracies |
+| 2026-12-18 03:03 | US | 通报 | Iran | 待确认 | C | Israel's new defense minister and US military commander discuss 'Iran threat' - Arab News |
+| 2026-12-18 02:55 | Hezbollah | 通报 | Lebanon | 待确认 | C | Lebanon’s Moment of Truth: How to Confront Hezbollah’s Shift in Strategy - www.inss.org.il |
+| 2026-12-18 02:22 | Israel | 通报 | Israel | 待确认 | C | Bibi’s Last Stand, Gadi’s First Command: Can Israel’s New General-Turned-PM March Past Netanyahu’s Shadow? - News18 |
+| 2026-12-18 02:18 | US | 通报 | Iran | 待确认 | C | Liberman Meets CENTCOM Commander Brad Cooper on Iran Threat - JFeed |
+| 2026-12-18 02:14 | US | 通报 | Iran | 待确认 | C | Israeli prime minister, CENTCOM chief discuss regional security amid tensions with Iran - Anadolu Ajansı |
+| 2026-12-18 02:00 | US | 通报 | Israel | 待确认 | C | Liberman meets visiting CENTCOM chief Cooper - The Times of Israel |
+| 2026-12-18 01:52 | US | 通报 | Israel | 待确认 | C | Trump administration ends protected status for Lebanese nationals, citing weakened Hezbollah, US security c... - World Israel News |
+| 2026-12-18 01:42 | Israel | 通报 | Iran | 待确认 | C | Trump's Iran endgame could unlock Saudi normalization with Israel - Israel Hayom |
 | 2026-12-18 01:31 | US | 通报 | Iran | 待确认 | C | Iran Tops Agenda In Liberman’s First Talks With CENTCOM Chief - i24NEWS |
-| 2026-12-18 01:07 | Israel | 通报 | Iran | 待确认 | C | Is Trump’s Economic War Giving Iran Time to Go Nuclear? - The Times of Israel |
-| 2026-12-18 00:55 | US | 通报 | Iran | 待确认 | C | US ‘May Have Used Civilians As Human Shields’ in Iran War - Novara Media |
+| 2026-12-18 01:31 | US | 通报 | Iran | 待确认 | C | Lieberman and CENTCOM commander discuss Iran, Lebanon, and Trump's Gaza plan - وكالة سوا الإخبارية |
+| 2026-12-18 01:28 | Israel | 通报 | Israel | 待确认 | C | Stephen A. Presses Mehdi Hasan on Israel, Gaza & His Most Controversial Views｜Stephen A. Smith - finance.biggo.com |
+| 2026-12-18 01:26 | 未明确 | 通报 | Lebanon | 待确认 | C | France to circulate final Lebanon resolution on Thursday to UN - Al Arabiya English |
+| 2026-12-18 01:10 | Israel | 通报 | Israel | 待确认 | C | Analysis • Israel can – and must – get out of Syria now - Haaretz |
+| 2026-12-18 01:00 | Iran | 通报 | Iran | 待确认 | C | Trump and Eisenkot Set for High-Stakes Talks on Iran, Gaza and Turkey’s F-35 Ambitions - Pagenews.gr |
+| 2026-12-18 00:54 | US | 通报 | Iran | 待确认 | C | US ‘May Have Used Civilians As Human Shields’ in Iran War - Novara Media |
 | 2026-12-18 00:43 | Israel | 通报 | Israel | 待确认 | C | Hezbollah ordered to pay millions to victims of massacre in northern Israel - World Israel News |
-| 2026-12-18 00:36 | Iran | 通报 | Iran | 待确认 | C | Iraq uncovers vast drone stockpiles amid efforts to disarm Iran-backed militias - The Jerusalem Post |
-| 2026-12-18 00:16 | Israel | 通报 | Israel | 待确认 | C | Eisenkot's western and Arab cheerleaders want to save Israel's international image - Middle East Eye |
-| 2026-12-17 23:56 | Iran | 通报 | Iran | 待确认 | C | Oil prices swung through 2026 as war with Iran disrupted shipping - qz.com |
-| 2026-12-17 23:56 | Iran | 通报 | Iran | 待确认 | C | What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera |
-| 2026-12-17 23:47 | Iran | 通报 | Iran | 命中 | C | Sources: Iran hits at least eight oil tankers in a day, greatest daily number - The Jerusalem Post |
-| 2026-12-17 23:30 | Iran | 通报 | Iran | 待确认 | C | Iran keeps financing Hamas as it looks to Arab neighbors to pick up the tab - The Jerusalem Post |
-| 2026-12-17 23:15 | 未明确 | 通报 | 未明确 | 待确认 | C | Why El-Sayed Victory May Not Alter Washington’s Relationship With Egypt - The Media Line |
-| 2026-12-17 23:15 | US | 通报 | Iran | 待确认 | C | Iran Orders Armed Forces To Break US Naval Blockade, Threatens American Warships - The Media Line |
-| 2026-12-17 23:14 | Israel | 空袭 | Israel | 伤亡 | C | UN peacekeepers killed in Israeli strike: What is UNDOF, the UN mission in the Golan Heights? - L'Orient Today |
-| 2026-12-17 22:58 | 未明确 | 通报 | Lebanon | 待确认 | C | The phone line Lebanon cannot afford to lose - The New Arab |
-| 2026-12-17 22:57 | US | 通报 | Iran | 待确认 | C | 'Orders are Issued': Iran Is Ready to Declare War on the US Navy to Break the Blockade and Start Attacking Warships - National Security Journal |
-| 2026-12-17 22:33 | US | 通报 | Israel | 待确认 | C | Massie Raises Concerns Over US Support For Israel Amid Middle East Conflict / Watch - The Times of India |
-| 2026-12-17 22:31 | Israel | 通报 | Israel | 伤亡 | C | Israeli court orders Hezbollah to pay $66 million over deadly Majdal Shams attack - Ynetnews |
-| 2026-12-17 22:19 | Hezbollah | 通报 | Jerusalem | 待确认 | C | Justice for Majdal Shams: Make Hezbollah pay for the children it murdered - opinion - The Jerusalem Post |
-| 2026-12-17 21:55 | Israel | 通报 | Israel | 待确认 | C | Exclusive: Israeli soldiers using Xbox and Logitech gamepads to control drones and bulldozers - Middle East Eye |
-| 2026-12-17 21:51 | Israel | 通报 | Israel | 待确认 | C | Washington Can Help Turn Israel’s Military Gains into Durable Regional Security - RealClearWorld |
-| 2026-12-17 21:48 | Iran | 通报 | Iran | 待确认 | C | Eisenkot, Trump to meet on Dec. 22 with Gaza, Iran on agenda - Howl.Link |
-| 2026-12-17 21:43 | Israel | 通报 | Jerusalem | 待确认 | C | Can Gadi Eisenkot repair Israel's diplomatic ties with Europe, Arab world? - The Jerusalem Post |
-| 2026-12-17 21:37 | Israel | 空袭 | Israel | 待确认 | C | Strike on UN peacekeepers: Why are Israeli troops in Syria? - Al Jazeera |
-| 2026-12-17 21:21 | US | 通报 | Iran | 待确认 | C | 'Human Shields': Report Finds US Military Unlawfully Moved Troops to Civilian Areas During Iran War - Common Dreams |
-| 2026-12-17 21:00 | 未明确 | 通报 | Jerusalem | 待确认 | C | The tourniquet government: From stopping the bleeding to rebuilding the state - opinion - The Jerusalem Post |
-| 2026-12-17 20:42 | Israel | 通报 | Israel | 待确认 | C | ‘Streets on fire’: Political violence grips Israel for another night - Al Jazeera |
-| 2026-12-17 20:39 | 未明确 | 通报 | Jerusalem | 待确认 | C | Katz slams Avigdor Liberman for appointing Shaked to senior defense ministry role - The Jerusalem Post |
-| 2026-12-17 20:22 | 未明确 | 空袭 | Jerusalem | 待确认 | C | Senate stalls Trump’s NORTHCOM pick Patrick Frank over Kuwait drone strike - The Jerusalem Post |
-| 2026-12-17 20:21 | Iran | 通报 | Iran | 待确认 | C | Gulf States Hold Talks With Iran to Avoid Retaliation: 4 outlets compared - NewsCord |
-| 2026-12-17 20:15 | Iran | 通报 | Iran | 待确认 | C | ‘No Good Options’ for Iran War After President Trump’s Midterm Defeat - The Media Line |
-| 2026-12-17 20:00 | 未明确 | 通报 | 未明确 | 待确认 | C | Conflicts to Watch in 2027 - Council on Foreign Relations |
-| 2026-12-17 19:59 | US | 通报 | Iran | 待确认 | C | US 'broke law' hiding troops among Gulf civilians in Iran war - The New Arab |
-| 2026-12-17 19:38 | Israel | 通报 | Israel | 待确认 | C | Stephen A. Presses Mehdi Hasan on Israel, Gaza & His Most Controversial Views｜Stephen A. Smith - finance.biggo.com |
-| 2026-12-17 19:38 | Iran | 通报 | Iran | 待确认 | C | Three developments signal Trump's retreat from the Iran war as Hormuz turns into hell - Bankingnews |
-| 2026-12-17 19:32 | US | 通报 | Iran | 命中 | C | Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News - Breaking News, Latest News and Videos |
-| 2026-12-17 19:24 | US | 通报 | Iran | 待确认 | C | Iran identifies 185 US, Israeli nationals as suspects in cases linked to recent wars - Latest news from Azerbaijan |
-| 2026-12-17 19:14 | Iran | 通报 | Iran | 待确认 | C | GOP Rep. Turner: 'Not a lot of options' for Trump in Iran - ABC News - Breaking News, Latest News and Videos |
-| 2026-12-17 19:05 | US | 通报 | Iran | 待确认 | C | US House Rejects $1.15 Trillion Defense Bill for First Time in 65 Years Amid Iran War Funding Dispute - SSBCrack |
-| 2026-12-17 19:00 | Iran | 通报 | Iran | 待确认 | C | Iran debacle provides an opportunity to reclaim ‘America First’ foreign policy - Washington Examiner |
-| 2026-12-17 18:54 | US | 发射 | Iran | 待确认 | C | US military says it has 'defeated' Iran missile, drone attacks in Gulf - New Age BD |
