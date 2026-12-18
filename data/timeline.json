@@ -1,662 +1,648 @@
 {
-  "generatedAt": "2026-12-18 11:45",
+  "generatedAt": "2026-12-19 01:18",
   "entries": [
     {
-      "time": "2026-12-18 09:19",
+      "time": "2026-12-19 01:02",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "Lebanon",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "What's next for southern Lebanon after nearly 50 years of UN peacekeeping? - RFI",
+      "sources": [
+        "RFI"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajBYaHVyWUN3Zm0za2Q5NS1SNnB4d2VSODhxTkpLTGFwajk0eE0xdTF0QTExR0RlSkhyQm05cG1ILXhWY3JTV0RFTHNSMkdPbmpSejkzeWkzTEk1X2FsSUQwMUo3LWo4SmswOWlGT2w3MjQwZ1phRkZldHJTX01YeFh0eGxlM1c3akVpZG5SZlgyMm9OeXBDQ2RPMTdMZ3B5ZlJpclBOdmxVN2xQUnYxTGNueDZCaG9PaFBNZTh0NVU?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-19 00:36",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations - Anadolu Ajansı",
+      "sources": [
+        "Anadolu Ajansı"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 23:35",
+      "actor": "未明确",
+      "action": "空袭",
+      "place": "Gaza",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Another newborn freezes to death in Gaza; Congress overrides Trump veto of Epstein bill; U.S. strike on Caribbean boat kills three - Drop Site News",
+      "sources": [
+        "Drop Site News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTE5LN3JURFlzb2huRUcyR2tVbnM4YTVXWmJmRnllanFvWkkwb2xDRGNUOFpIOUNZVkk5aFk4enVoVUZWaEhxQzdLaDBsbDdQaVEyRjV2NmxLb0E5ZUN0ZHc5NlZxM0YwX3MtdU56X1Zpd0NKbjhKcjZRUFhvMjBoSjJ6SG9tRVR3aU9aY1ZscVVWaS1TRXc?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 23:15",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Qatar hopes for comprehensive deal to end US-Iran disputes, establish lasting peace: premier - Pakistan Today",
+      "sources": [
+        "Pakistan Today"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0RyMzZJcC1TcUh1S09tZjJ2VHVqZkM3YzZacjJDeUZRS1FfRW9GSS1kc3RlQU9CYlVqNC1wU1ZIdHpWdUMwWU1OR1BUQklQLXRpcGVUR1BRV0VIeDVidXJvV0twLTdUcWxFV19WMGVmVkRpeThIa29CRUhWc1h6RjdKX0pVczB6OWxpQWFPcGFxTS01RllHRDBqYnRncHZQQUxabllJbm5ibzJta281bU1aN19HY09nMHE3TFhtN1hFQUpFYTFPdGJaVmlHMzQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:40",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "Beirut",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Dreaming of Beirut - Democracy Journal",
+      "sources": [
+        "Democracy Journal"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwUkxjVUt1UV91a01uVmpBVXpMSlRHZEJNZlRpSHVBN0t5cFRQb0dCeDYzR2pRN1dmMUlqNzlCRkR2d3BnZk9aRnFqclNyQlJlcUI5WlNuNG53OEVDbmk3OWtmOUE3d01GaFdkbg?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:22",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Lieberman and CENTCOM Chief Discuss Iran, Lebanon and Gaza: 6 outlets compared - NewsCord",
+      "sources": [
+        "NewsCord",
+        "NewsCord"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWFlieHVNMUNCMnpHR2cwb1hfVkNxWlpySE9xcU44cWZDTHdEMlNYRjRZWU4wN09QeHB2bzZjZlllSHllbkF3YUVrVnZjZkt1ZW9WX3g4NS1oUVZ2YllMNGJfTHdNcF91RmtzczJGVm9zUWtFbUtvTklpV2xFM1BNZkdnVVl2OWItdURvd2RiN1RQaU1ZNjZWMHBHUEFFdjllcWloNXgyZTlxbG1KYzRSWlFBam1sakhWTzJKLW5aa3pZUjdKczI4blJSZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWFlieHVNMUNCMnpHR2cwb1hfVkNxWlpySE9xcU44cWZDTHdEMlNYRjRZWU4wN09QeHB2bzZjZlllSHllbkF3YUVrVnZjZkt1ZW9WX3g4NS1oUVZ2YllMNGJfTHdNcF91RmtzczJGVm9zUWtFbUtvTklpV2xFM1BNZkdnVVl2OWItdURvd2RiN1RQaU1ZNjZWMHBHUEFFdjllcWloNXgyZTlxbG1KYzRSWlFBam1sakhWTzJKLW5aa3pZUjdKczI4blJSZw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:21",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Economic war ‘more dangerous, more complex’ than military conflict: Iranian president - Muslim Network TV",
+      "sources": [
+        "Muslim Network TV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1F4Q3gyNnFhNVExVXBreF9sRTF4YjN0RlFhMmJGT3hRR2g4SVFSektDVlFmYkw4YlItWjBmWkphS3Q1V3VPeTZIcXFuMHZHZkNMZ1pYaXdnUDhfaWFQU2hzOHVSaFZiWWZXcDZUUnVCdXlWSm12bEJMTXoyVjB2SVhZMUZaV2VFYl9WRmxqTUNHUjdic3VKajRVYWFpWFdpa3dDM1RXc2JFNzFPeU10bA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:18",
       "actor": "Israel",
       "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:11",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Netanyahu Ousted, Eisenkot Takes Over as Israeli Prime Minister - THISDAYLIVE",
+      "sources": [
+        "THISDAYLIVE"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjdkaUJSMy1hT19SbUJ6M05YQkVzLUNEUkFoS29NcndCYnBHWk0zb3k1ZWNfQWlDWGtjb1BfSEtDUFpiTHhtQ1Z6ZGJ5UTFtUVlsUlFLamtfZjBzbDFQazJ2Ni1jUnhPa3JFRHlIZkdrOFJCZVpnajExT0s3VHpyRXpETlpWcW1NanFjUEl1Yk96SGRnVVlaWng2UFBzcE04aG4zYw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:08",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Ahead of Trump meeting, Eisenkot seeks closer US coordination on Iran, Lebanon - Al-Monitor",
+      "sources": [
+        "Al-Monitor"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVBoc0xDVWM4RmtPLW9fQjhqYk41YkdZaS02cFNNYW1EX1NwdGc0cWFUdGNQbHgwclQ2WktKRm5iSlVzTTVEUzdSRzlvNHVPejEzZVZXaEo0ZEkxMktPSG1wV2c2X2xXaGNNZDRZUEliR2RJZDRjbmhrT29pUEdPVGRzcVJRbnFtN200QUZPT3FiZGdaaDhaMGM0TVhQdkVPN3lhZXB1NFFrdXNpUlJnUERDYlVlQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:05",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "After UN site strike in Syria, Zamir restricts artillery shelling to ‘confirmed enemy’ targets on all fronts - The Times of Israel",
+      "sources": [
+        "The Times of Israel"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUmstdFhaMl92VFVfNXN2eENLN0Y1Nlh2TkF5TGJVQ3NZQjRvb1c0WEVJaXl2YUY3X25wbW1OU0JjeTB2Mndoc09OelVNcDNGdG9MREctdld3Yml1a05kQ296U3FSX2xScWNYcTRiZllOcEhkRmhfeDNIelplMTdmd3QzNHYxUjcxLUpGcW9hWUFCX0djWkp5dHU2czZwd0NXYTVNQzZvZlF4azZ5T0dEd0pLZ1Z3dEUxLWUxNkpaVDZEeVV5ZEVlamgwa1HSAdIBQVVfeXFMUEs2c1ZrX2xEclBxX1d6d2h6UFYwZHpKZW9nb1lNUjhCdnp6c0NtcTIyWl93VHpkVlNSRE9hZU5fSm5oX1ktQXlvUEtaVWdvRElySGY3STk5OWJnblVGRG84VWl3akNTT1lxbEhUdkVxY0YxM3NDUlpvdl9XQWNVdGNlWk5TZlQzUWRQLUtPckktQjN5Nk40Q3E4dmdwbTFaOUNYRDkzSTNMYzNLbFM2X3JveTBuRjNlWTdTOXJIcGRWQ0hYd3hKMzJmVmJNX284WndR?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 21:58",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Gaza War, Iran, West Bank: 5 Major Issues Eisenkot Must Tackle As Israel’s New Prime Minister - LEADERSHIP Newspapers",
+      "sources": [
+        "LEADERSHIP Newspapers"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFoyQ09fQmFDc2NtNHo4TWNnLS1tRXRHNVF0SzlsWENIY3ptN2g4Z2RHR2J0Mk92NjZPRnBYaEFpODZhSk1jdlAzTTdIQ1JqcFNBVHlZN290Q2dQVmp1YU5nbXZBdnI4VmVRdkJ6UXY3alh0enVETFRuQVB0RklTRlQ2SHNBRTZqQzYxMlpoZVhzZW12QjZTWGowNjd1dnRBQ3pGUUR6blBVZTBHWUZOOGxR?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 21:42",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Why Iran is demanding compensation from five Arab countries over Iran war - Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 21:30",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel, Ghana can manage differences through dialogue – Ambassador Roey Gilad - MyJoyOnline",
+      "sources": [
+        "MyJoyOnline"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWt5WHVIajF3ak5SbmN3cWpIek5ENV96dU4yYUlyYVRFZkJEN2tBdVZYZHVETGdhQUttNkVQWEJoSVpYTXJiX3drZXk1TjdnZkV4S1dQS1FpTkh1R1Z1YkF4NmhVR1Fsc1BiN0N0alRGcjlrTmJLeVJFN3N2Y0FVVlRRNDVuQ1dSTEpJWFBTM09fVHNSYTduYk1Vcno5MTBSOG93SEdR?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 20:23",
+      "actor": "Iran",
+      "action": "空袭",
+      "place": "Iran",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news - WKMG",
+      "sources": [
+        "WKMG"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMTJ0cGpZa2huOFZTVDM1ODJOUnhEZUV1UXNLbm5pV0lWV3VFaGdTcU1xenlLaGZnRTU2VXRPdzhqSW1uUl9iLUJ5T3Q1N0FTdnV1UnhxS1h3RkxUM2ZOODZad2MzNWNqcTBVVTVSWDI4bkx4NHdCV0JWTE5wMUFwSlFGNGEtRHI1YWtKY19sR2c5TWJtTGJ1bzk3SnNiRDJUbVRIcVZRY0NTWDM0Rmc2ZW5zVjBtWWlpSV9IT0VlZGpUd2Y0MmRVcS1RcVpRei1wN29WQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 20:10",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "Lebanon",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon - Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2hvVUM1Z1lMZnAyd19NSElFV19FRjFISHlVRFRndncwM180WVBsdkFLZmx0MXBwTzZPOExDS2J6RHNQaFp3SUFJUEVGSDFnYkNXOFZOQllRWk55NE1TR1g3c1A0a1JYMEF6RlRVbFhyMW9hLVhsN0szQzlCcW90bnVIcDNNZ0k4RnZWbTFqbkVHcTM2ZGpKNnNRVWVVTXJQeUpTUHFsN1V0aDdG0gGyAUFVX3lxTE9oLUFsMVhQLUZud1kwako5bFFzYnJZTC1CZWoyNG5yNEhHSEpDU0I1RktaRGNLckpTTHpiRFhvbkdndEFWUWNjWDZpTzdVMVA2TTF6Y3BCazRubF92em5xTkVfUURobFp6dmhYY3htMGhpSUJLS3BjclViV3p5TEdiQlhObF9STG1QcWZ6b1VDNHlYWVdSLW96RzRrZzJUVE1YVGJhTGFSckJtM2p3MVZvQkE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 19:53",
+      "actor": "Israel",
+      "action": "空袭",
       "place": "Israel",
       "result": "伤亡",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "How many UN peacekeepers have been killed by Israeli fire in four decades? - Asia News Network",
+      "headline": "Israel under fire after deadly strike on UN peacekeepers in Syria: What happened? - Firstpost",
       "sources": [
-        "Asia News Network"
+        "Firstpost"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkxnMG9Qc1dYbFJ1eHptaXZzWkRrTkR4ZjNDc1hfQXZ0NVFGVkhDR2dQbHN0c3F1ZTRNbDRPVjNJY0JfeUFlS2RtQlNnejNFQ0JXbi1uRk93ZTBFWjhNOUd5SU14cGpieVVvZGpxTE8za05GX1VVT0J2X0tiNjYtYmtjX2Nmd3ZqWVRGN2pqUTNVRkpEdm1wcENjbFN6VXJn?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRkJxa0RxODhEdVVoZzBuaEJEbnotNElGWjNNVlJqTlV2UjMtLUNWMXZadURqS2xGYkFkZHJzeVdmZXFFa2NJOURrdGUxcHlYbnRudXZ1VjF1RkJHMDJlUjNnc1NQZjljaE95ZmU0YXdLYlNoUlBrUWNsUmlHRlZDYjFPQ3JnYlQtRHlEV2h0TmlQWDNHUVp5STJEcFZsMG5SMVZ1akY2SG5xUm40ZW5YUGE1UVpGNjJKeXN3StIBwgFBVV95cUxQYU5oTGxnUURIQnJpT1gtODV0UzdSbUZmT0dVOXp4YktROW5fRVdBcXFOb3F0MXBxUXZERms3Ym9OY21ZMmR0ZDYxZGxxVXZuYXZQQUJUNElkWmFSOE1WMThfc3dtZy1YbEVCZ29fUEkwSDYxc1FDVlBuR25paW94aEJQUmdtTGQyd1NCMWVpc2d5Rl85QXBINTVJXzRhYWNaYnIxcmJSZHBvZDgwak1ZNDhIdjM3QTVuWExWUWVTUzNRZw?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 09:18",
-      "actor": "US",
+      "time": "2026-12-18 19:41",
+      "actor": "Israel",
       "action": "通报",
-      "place": "Israel",
+      "place": "Tehran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel, US coordinate regional security ahead of Trump meeting - NewsBytes",
+      "headline": "Israel Rejects Iran Talks, Declares Tehran No Partner for Peace - Modern Ghana",
       "sources": [
-        "NewsBytes"
+        "Modern Ghana"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdUQ3WUg5dzlYdDFJNkdZZWlnWEh2MVJ0MktqQXZHeVRaMG1RVkVQaV9wZ0JDWk1vcmx4OW11MklONmhDV0JUYUdZUVlYeGl1cE9RbHNQYjk1MG13Z3N0NkhGRklWUGhmcERxLThRVG5pYmpocmlnSTRRQUxuSHdLMURxa25vQUxwQW9MMWg4ZngxZ0taSHBEVlMwb0hjQ0dKRDcxX2tETzBNZw?oc=5"
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamtvdTA1RUtfRS1CSEZEVFZYNHBSYzd2ak5jSXZaeTZDUS1YU1hHTm9sTWI2V0J3UlRPbjJXb3ZOQUFkWUlTeElZWlRWVG5YNlpZY3BsT1IwcE5qTmdSQ2RjNVpLVHc4dWtmbUxqSHI1MnB4WHhZYk5OTGhWdUV0cmluTW9TSGg1SWctRmhiaWlVTEQ3bERiWlVFQdIBmgFBVV95cUxNQW1UcVBTdGZ4bDZKY2RHTVdJZXVST0NJQUYxNHppZWE2OXBMc0M1Y29sQ2dIaU1kSHlxSUpualppR1hKaE83TEhyYXRVQlU0cl9PbW13VmZVQlZYNWk4LUloM2M1T2Jpa0NwQmkxUy1RcXJiUGhXYm5UelU5SGhRQy1DUC00V2Z2UmdTdnB4aGhNWFVIZk84Uld3?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 09:05",
-      "actor": "US",
+      "time": "2026-12-18 19:31",
+      "actor": "Iran",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel, US discuss Iran threat, Gaza as Eisenkot prepares for Trump meeting - India Today",
+      "headline": "Trump Warns China, Russia Against Involvement in Iran War - EnergyNow.com",
       "sources": [
-        "India Today",
-        "India Today"
+        "EnergyNow.com"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzktOGJJX25GRmlkS1RuYlBndUJMdzdxRFB1Q1IxT1VMd2NHRjNpZXNxRlRSQlVEUlFwbm9kS05PSi1lY1ROaXp2X0pCbkZaRmtMeG5iQ1BjZGxYMGU1aUFPdms3bTVYbjRMLW9GMU5VNDQzd2xCVmlsejhadVRROFVZZlU0MGIxNlFHZDRoMDRMbTFvdG5NR1NnQmR5Q1g1NFh1NFdrb1Yta2I5d3FOcjZWUE9NcEpCTjVUcUkxOHhJc00wTXZ5X3k2LVbSAdIBQVVfeXFMTVQxWmljQ3hubVF3RmFDZXJfQnhfZVVlcEZuSGJxYUtIck9JUm93aV9YNm1vVmZMTFBfUkNiNTE5dVoyTjFGYm1UZ2xXX0VIQjIwQVFmMUNwYnU5SUNmVmd3OUV5MktNQkxWa21uZ1pHN3pYWGhaTWxJeW5iSU9WMFNxbVhDamNzeXhMU2pHbC1XUDZlZC1VUGVsSGRKcEdZdDRUUlVkSTR3N1M2b0pSOW05bG40eGRONnlYaEgxMV8yNVhVRjR5UnFMdkdOeGdtam5B?oc=5",
-        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzktOGJJX25GRmlkS1RuYlBndUJMdzdxRFB1Q1IxT1VMd2NHRjNpZXNxRlRSQlVEUlFwbm9kS05PSi1lY1ROaXp2X0pCbkZaRmtMeG5iQ1BjZGxYMGU1aUFPdms3bTVYbjRMLW9GMU5VNDQzd2xCVmlsejhadVRROFVZZlU0MGIxNlFHZDRoMDRMbTFvdG5NR1NnQmR5Q1g1NFh1NFdrb1Yta2I5d3FOcjZWUE9NcEpCTjVUcUkxOHhJc00wTXZ5X3k2LVbSAdIBQVVfeXFMTVQxWmljQ3hubVF3RmFDZXJfQnhfZVVlcEZuSGJxYUtIck9JUm93aV9YNm1vVmZMTFBfUkNiNTE5dVoyTjFGYm1UZ2xXX0VIQjIwQVFmMUNwYnU5SUNmVmd3OUV5MktNQkxWa21uZ1pHN3pYWGhaTWxJeW5iSU9WMFNxbVhDamNzeXhMU2pHbC1XUDZlZC1VUGVsSGRKcEdZdDRUUlVkSTR3N1M2b0pSOW05bG40eGRONnlYaEgxMV8yNVhVRjR5UnFMdkdOeGdtam5B?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVZwd3g5MVF5U0Myc2tTamFTOW1mNjBGdm5PZWdsaXc0Ym5IbktKYmlNUlo3WmJiOUVRYlJiYjJSSkFtWk1WTDFDd09MQjZjZEoxVWczelBjQ2NCMkE1NjFUck9pRXYzLWVfa0FrLTM4QmlGek1PNGNQZjZ6RlF0aEdUOC1PaDBGSDlJZ0RiYnM?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 08:51",
+      "time": "2026-12-18 18:53",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Nuclear reactors and F-35s: the price Israel may pay for Saudi normalization - Ynetnews",
+      "headline": "Eisenkot-Trump Meeting to Discuss Military Aid and Israeli Arms Deals - شبكة يافا الإخبارية",
       "sources": [
-        "Ynetnews"
+        "شبكة يافا الإخبارية"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVMUN4ZXVtQ1dTYl9NY01NMTY0cmpOaGNhSEZhajFyVS1rQ1h5UE1ud0Z5NWpsR21wVEpEXzU0dGhSNEYwbnlVYmZOTVZnLXZzTS0zQ05HcjVFbGI0SUswMHZqSF8tUHVJMDFnQURtRQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00Nk5hVGJTRFI2T3NDS05FMS1ZZFV4RVMxMmVlM1pvaVZJWjZvQVdfdGUyMzJWRnhURXN1Ql9QZWRXX0JjeU9wVjFxSnV6TnhI?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 08:03",
+      "time": "2026-12-18 18:38",
       "actor": "US",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israeli Defence Minister Liberman meets US CENTCOM chief Brad Cooper, discusses Iran, Gaza demilitarisation - ANI News",
+      "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
       "sources": [
-        "ANI News",
-        "ANI News"
+        "Al Jazeera"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWdLMHZUTmEwRkktVFA4VmN0T2xBRE9EZ0VtWlVtbkhhX0U3VTVSQldGU3NnS2FFOVpkUkI4dllDWFFudnZrejZhN1EtQnpfZm5WOG9PbUFQX0ViUGVWOE9oSDR1amZGUmZLb3U1V0lhNGNOYmhPenJSek1QUTYxeHZoVkNFTkVSeHRSSlZlMDNhZFdVUEZGbDJJNWVGMGFIeWVwVWpyWENmaHFYVFFhREJnZms2VGRsN0ZFb3RFbUhIWlRjZm0xeHliTERpektxVzMyRjc0TzRnUGh2RzBUTGZBWXRtZy1mSzFJYjFOMzB3S0JaaUZOWnpR?oc=5",
-        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWdLMHZUTmEwRkktVFA4VmN0T2xBRE9EZ0VtWlVtbkhhX0U3VTVSQldGU3NnS2FFOVpkUkI4dllDWFFudnZrejZhN1EtQnpfZm5WOG9PbUFQX0ViUGVWOE9oSDR1amZGUmZLb3U1V0lhNGNOYmhPenJSek1QUTYxeHZoVkNFTkVSeHRSSlZlMDNhZFdVUEZGbDJJNWVGMGFIeWVwVWpyWENmaHFYVFFhREJnZms2VGRsN0ZFb3RFbUhIWlRjZm0xeHliTERpektxVzMyRjc0TzRnUGh2RzBUTGZBWXRtZy1mSzFJYjFOMzB3S0JaaUZOWnpR?oc=5"
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRmlSeDFVUWg1OG9mcTIxQ2NOeTFDS05EdlprdUgybnhX?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 06:34",
-      "actor": "Israel",
+      "time": "2026-12-18 18:31",
+      "actor": "US",
       "action": "通报",
       "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "IDF’s First Fatal Error Under Eisenkot Tests Key Trump Partner - Newsweek",
+      "headline": "Pezeshkian says economic war ‘more dangerous, more complex’ than military conflict - Yeni Safak English",
       "sources": [
-        "Newsweek"
+        "Yeni Safak English"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjR0bXgySjhILWtKd3V6M1ZqbE9PRV9INncwalhkZmU3MzJQT19vUG1QSTRxT0VYU0R5T3JpLW5tbEFVTDFSWnpqUWk1d1FvNG9FQ01yd2d4c2NqLTVKOEJ5QmQ1cC1sd25uSDBBQWR1WVFyZlVmd0MyNXQyZy1OaVV2dEpVMXd0a1luc1l0NXBlQjl4T0FuRXFqQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmxWdUt0QnBqa2Jla3FfVFZYYTExNU12SnRKRmZaM3F6VFJuT2w3NDcweUF2T1lPT3RTc3FaZlBQeFBFTU1PN0lfa0NsYTlKRExtcl9WLXV3ZDl3b05RT0lwZ0NmVC11dWE5dTczQXpMd3FhREhoSEtFSDZHQmJrOWZXVVJNWmJnWHVjUmU3NGhhVEVqWnBZdlo1d3YtNjJyZ3NGYXdyYnM1bS1ZTDdDbnlQa0NVTW1XLWc?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 06:21",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel Needs Allies, Not Permission to Defend Itself - Middle East Forum",
-      "sources": [
-        "Middle East Forum"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkNPYy1jNW8ybDhzVklwWXNYUTdUa1pvWkhRMjN0MU55c0FMV19PeHRXdUV3ckNySXVmemg0MWhwc3pYR1VIT3Via0NqNThKNUdiM09VaUkzS0pOdkI0MVhJZ2Q2RzJzTGpaenI1T2l6cmEwT0RsaVRiU3A5Zk5pZ1VPWUY5cV90MWs5MWt2MA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 05:59",
+      "time": "2026-12-18 18:19",
       "actor": "US",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran says no negotiations ongoing with US, attacks Gulf tankers - The New Arab",
+      "headline": "Israel's Liberman, CENTCOM chief Cooper discuss Iran and Gaza plan - Yeni Safak English",
       "sources": [
-        "The New Arab"
+        "Yeni Safak English",
+        "Yeni Safak English"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3BwV2swRzJRbmVVZWhLZ3lnX05OREFoTDFfY3htQjhxUVQxVFMwWkR3aE9NMU84NW03QXJ3ejZhbEtYR2plU3k5d1hCaHpqRkhQNzZlQ0wzMDdXZEtzbVU5blg3MmZBNU5YdU5JZGI3WmNOcG1RM2JhTlN2ZlhUYVNiLW5JVjV6aDliY0UzNNIBlAFBVV95cUxQQ0oxczg5dmhfTVZDMl9oV3M4LXNUM1lPemRkWlFDYXZtc3p6Mm56eWxKVFVKWTJxc1RTX1huNk1yV2U1d21uNEJQRTFNVTVCLTVVNXpYWlQ0NmdQWVphMUZtWVBUY0dTNDBDX3BLNUVkdmpoWW92MGt5dW96LUdKYlR0ejhLazU2MmEtSHFKV3hfUXRi?oc=5"
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTNPR1N6WVZpRjc0aDBxekhXUjNOZW1USlJuSEp0YzhtS2tCeWx2RlJ3TVZ2VURvXzR5aTFfT2J4NW9rNFlUVFZ6OFRkX1pNVzhNT1F2Ump5WnE3dE1nbFF6Rnp2UHlFdHZhYjFBanluSFlhdFZqUzlSVWstSjFxX1l6Y3RoSXhjeUZZdkNmWWZhQ3FDMG1SRVh2NVlmaEdjcXFFeC1n?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTNPR1N6WVZpRjc0aDBxekhXUjNOZW1USlJuSEp0YzhtS2tCeWx2RlJ3TVZ2VURvXzR5aTFfT2J4NW9rNFlUVFZ6OFRkX1pNVzhNT1F2Ump5WnE3dE1nbFF6Rnp2UHlFdHZhYjFBanluSFlhdFZqUzlSVWstSjFxX1l6Y3RoSXhjeUZZdkNmWWZhQ3FDMG1SRVh2NVlmaEdjcXFFeC1n?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 05:29",
+      "time": "2026-12-18 17:59",
+      "actor": "US",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Eisenkot to seek extension of US military aid to Israel in meeting with Trump: Report - Anadolu Ajansı",
+      "sources": [
+        "Anadolu Ajansı"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ2VJamV0QW03aGU3b3F0YU1mSkxYRkFZLVQ2a0hmNWZvZFJtdGdKOXVLS1pQbzV0bTJ2V2RqdHNfdHVGeEZPMUFBeGx5V1F5bHJ6SUh1OHJVamxXcEdKdGNmQ3NUZlFRTExBeUNpYmJURDN4Qkl2S2ZRdkFUTXMzMkhuRU80UzU4cmNIMG4zT1ZtVWtGQjhhMG1CbE5Na2lyWFY1MS04aW9XMDVGakc4aTJ2dXgwd196ZGgwYkVENEQxcVk?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 17:42",
       "actor": "US",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Liberman Meets Centcom Chief Cooper In First Talks On Iran Threat And Gaza Plan - VINnews",
+      "headline": "CENTCOM Says Hormuz Lanes Clear Despite Iran Claims; Israelis Protest Eisenkot Government - CBN.com",
       "sources": [
-        "VINnews"
+        "CBN.com"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYS1DZUYtNmtPdTJtM0tSN051dzRqT2V4RXdLRC16cm0tLUtWNDFCdzZkc29LenVOQWo0QkdVVG1rRjNjaGJIbFFTbUp2dVlhdFE0aDF6Y2o4OUhabFJUOGZOeUh2N3lEZllDQks4TVk1LWNYSmRUODhobGFRcHpaNkdrZlcxSFNZZ1NISE91MUZsN3JYcmRZd1ZlRUo4U0FuS1EybXBqOHhtZ2otQXZDbQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOXzZ3RDNYUXotd0xqVTZkTlRUM3ZvTmpBaFpDbVNZNnpjUDhGVnQyeGZLamF6YnpnTk5yN2o4LUtlRzVaU1Nka3NaSWNTTkRJc0ZtYmhKN2ozWkJjWmFzT2Q0LVF3U1FFdDV3dnkwN2VNd085cDFyMTVMMk00ek9MSXA3Zk9YSzRQU3M1Qk9nTFAzVGN3OUMxVjVSekFMOUN2d1NGcjRXeXA?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 05:00",
+      "time": "2026-12-18 17:23",
+      "actor": "US",
+      "action": "通报",
+      "place": "Lebanon",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Tensions rise in Lebanon as US plans push on Hezbollah - Tomorrow's Affairs",
+      "sources": [
+        "Tomorrow's Affairs"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmpsbVY3ODNVRlhhSTYtcmZGUkt6OE8zR0VvWEFwYjI0Y0xYTmtTenJpWXotNVlpajNDYnY1LXNjRXJ3NkZJZDhacVpPcTZUSW1XVml3UlhsbmVTTF9zMnFfd2FFd3dsSzdSN251X3ZQOC0zcm02R052UWlucVh3YklHem54LWY3ZFhj?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 17:01",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "The challenges awaiting Gadi Eisenkot, Israel’s new leader | Gulf Times - Gulf Times",
+      "headline": "Israel needs allies, not permission to defend itself - World Israel News",
       "sources": [
-        "Gulf Times"
+        "World Israel News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaktRenJJRTV3SjRhN2JSM3c3bXY3bUdEX2tlN1FQNV9MaENleXRzYUU1Mm9ZUU9fbnZxU0hQOHROVlUxUTZNaTZzZUlCeUtBSHp5NTY1Tkp1M1ZGZ2I0MkFadS04OTUxaVdTdml6Y3FJbzJ5SUJjNS1Rekk5UVVaelU0bjEwem1NVEZ5cU1UOGFKMlpJazd2RFNyV29qSi1uSm5YSHEwTDhaUdIBrwFBVV95cUxNQ3dPaU1CQVc4YjJaVWpfenJKMGZpeG9jZ3UyVjVYTDdnTkhtVEZWZEo2bmRGQ3phUHdtMjNUWW9CcGNNYy03dkZTWU16ZWFyUTc0V1ROUnBaVTRYYnZZcWxHUElnczNTbncyZzA3Z3JuNU5JeG1MMDJqZXNWNXozQU54RDE2VDJlZEZOdng1Z0toaXhFN3hTaEpBZHlBX1kyMFFQbmdVb0Y5TzJ2ckUw?oc=5"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUktWRkpoWlMyRnVGWmNBTEUtV1Nma2FvelhnaV80UWlGNnhHMkNKRHh4V1FNQmh3RkFkbnBLWFpkeXh6YUtEVW5QUzYwSWdicGZaNU5oRUJ4UlZEdG5sNEhaSDRwWG9TM3dudWxHTlNwQVY3LXU2NzI0VUUxV2VtTnZRWHdkcFXSAYwBQVVfeXFMUGJhdmlKVk5rdkhTM3pjZFlWTXRRYU40V3FrOXJJQldqYlZPZ1BkZUhqNTJIb0pXSWdPMV9CXzRfajdKUDJYbDEtWW1pbnhmak91c3REMF8wblZQQU5Rbk4tSDRneVZCUnktWXQ4aUZZZTJGVk8wZURtaUxCcUExSnFVbDVXX3pfeGl0SDM?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 04:46",
-      "actor": "Iran",
+      "time": "2026-12-18 17:01",
+      "actor": "US",
       "action": "通报",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Eisenkot to Meet Trump Tuesday as Iran, Gaza Decisions Loom - Newsmax",
+      "headline": "CENTCOM chief meets Israel’s new leadership amid Iranian threat - World Israel News",
       "sources": [
-        "Newsmax"
+        "World Israel News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWFpNGd4WVZzc0l4eElmYmloeTNYQWxScTY3bEEyQV9rWURXRmRNNGJseFViMU9BMVpMZWZIY1o0V3NUNWQ5NG4wU25QY3lCNFNLbDA5eVNRVUlCcmwxVXROOEwxVG1CSnNINmZFTWZMVzlib3VpSUIxc2stUFBCSFlIUWh0UzNXT1hr?oc=5"
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkNIUDZ1OXpDZXdlLThIWEZGeEtqR001a2JEREV1MzJXOWRSbVJYR0g0RkFlc3JuUDVNbklzQVpWMUFNZVlTcE5kYzdobzExMEFzXzRsZU1mQXIyd2ZjbTFSbll3UEdnX0o0SFYxWTlXZWEwUXROek83YWU0bHVFT2NJamtKbXdsUnFhakRiNVg1ZkNsYXfSAZsBQVVfeXFMTzJoVGZoSFBQWG5jeWd5b1BPeV9RcTFyQWV2aGZwTVlqRXJpd2xUUVZjT2tnRGdQd3BBaEliN2RqZENxVlJ4TmpCT0o4Q0hFamNCWFJ0bXQ5WE5Lc0J3Skd4OVMwQTZhSk4xSDh2REN6R0RpRjFvbXRDQi1OS3V3V1Ixa0JWQWdiYTVzSXVUbExhS1Y5UlJzXzQ1cFE?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 04:40",
-      "actor": "Iran",
+      "time": "2026-12-18 16:48",
+      "actor": "Houthis",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan - The National",
+      "sources": [
+        "The National"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 16:36",
+      "actor": "US",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US CENTCOM chief meets Israel’s new PM Eisenkot - samaa tv",
+      "sources": [
+        "samaa tv"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFpTVlVVQTRKMjFncGsxOVVKR3M4ZVpDYTA4LVViUTdKY2tTQ3VWYXp1M0xPVFNPdTA2d19UY3dqSzRvWWVCZVNNUGtOdDlBcEhYeHFwY055TE1WbmgyRHkyM1JmMXJsUXZ5bjBVOFFsY2pFM3BiZDQ3clc2aVpHcTJLZmI?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 16:27",
+      "actor": "US",
+      "action": "通报",
+      "place": "Lebanon",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Lebanon in turmoil as regional conflicts threaten global stability - ArabAmericanNews",
+      "sources": [
+        "ArabAmericanNews"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdTJHbVVSb09aU2FLTGFBT3cyYUNpVDh4MldKczgxUGhHX0lCZWhVaWNIVzRrUnJ5R2xJMmxCZTlwVGsxYXNKd2tXNmVQRzNFUkxqQlMxM2E2djY5c01Xc2I3TUhHRVFaYUxGbFZGWUd5eE85bnFLQjhabE1pdE14LVhpTG8tTUdjdUQzNzNKQm9QMk1GTHdkODlaV1RUTWdrUV9iMWhvQm9Zc3l2b3RldGEyUHR1Z2JKZFl1RVdxVDc3WDRrYVh2V21OLUVqblVLMmFKdUtqNU9TOUc5ZTln?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 16:10",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "After quiet night, Israeli air force strikes 4 villages in occupied area - L'Orient Today",
+      "sources": [
+        "L'Orient Today"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmt3SWRlS0UyQUl1dmQySmhnUmVveWUweDJCaFBBVDBVbVVWclNSVlpLU1hGaDRIYkR5VVp4MlJqaW53Z2VpRzRUMHNpZkJJLTlxNUw0QnE0MFdkYWE5SUxkOGVJT2xhSkZJYXRFZ0FlNWEwMnZZRElZZ0J3LU1nYThuWXRBTXQ0SmpDWGRRellmeFNqQ0pTZW5INDZaYWJ6MFBqN2xiZVBKeEVlcGR2TjQyZzh1bzFUTnI5SUtFcEhDdw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 16:02",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says - Al Jazeera",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVU51alNMTEM1MUVCQ2doMjZrVFFLeFVXZExzVXpONU0ybW9XQ0ROMXExRnU3bDNUUlNHZFYzZkEyVURGZ1o5aEV4Sl9MVnlfSXFKWmxoT3RRSng3ZS00VGJFekYwTVJpeWcxY19ZUHhRaDNTNk54LXVnVG94S2cwNXpyY182bGVRdmRaOGtRTmFVWlNYbTRQcVphX3paM0MxSHJGakRyWThDNExiSzZCMWlrby14aWPSAbwBQVVfeXFMTXpOUHpRZFJQdmNuN0F6bHZ5T2lIWjctMDdRbnlhVmhjVk1DdTNPNS1hVk5mWmR1dzRMYUJBd0FtYmo0LXpTV01ma0M5UzZIYzN0Z0dNTjNYTXdpdXh4cE5qUE91Mm1Ed280ekxncVhFaWJzM0Rjdl82OGRaNTNXejFidVY4SXRzQkxhU3J5QjNHcG1seHlwWU1abmVkdC1kYmFKZEVnald0VTVnd0NQUDZIblRqTnBLVEppUzk?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 15:53",
+      "actor": "US",
+      "action": "通报",
+      "place": "未明确",
+      "result": "设施受损",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Araghchi Says Negotiating Conditions Will Become Tougher; 90 US Aircraft Destroyed During the War - نورنیوز",
+      "sources": [
+        "نورنیوز"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2RNbE5PeTVKREI4NExhMF9vbnNZTGxZRkFPVnl1VW9IT0pRSlk0U2tBZ2cxb3JkZEk3MldOYlBXVWNIaWVzVnJEWEJxQk1sYXY2ZjFJVVVOOVBmaklCQ21tSWpaRXptU0VkYlNqZU81UFhHQlptV05ZSm5zQUxWSzVBNEVFempvbVFZZFI3ZWhxNlFjaTVFYXhVT3FVNHg3OW1mSldabUp0VU5JbU5kbHVlMVlXRWNkSE5nNGcxcDlCRXdOMENj?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 15:51",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 15:38",
+      "actor": "Israel",
       "action": "通报",
       "place": "Iran",
       "result": "命中",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran says 4 oil tankers struck mines near Strait of Hormuz in a single day - Anadolu Ajansı",
+      "headline": "The Iran-Israel-USA conflict and its impact on global capital markets - GhanaWeb",
       "sources": [
-        "Anadolu Ajansı"
+        "GhanaWeb"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUJnODlGem9BQUl3VWtxeXZOWWh5bG02V0lFSGZ5R1pJekJhY0VxRFo0Y2dKeVlxU1Q0T0FsR002NTZCdDZSNW9hbGZsak1sTFE1NlliLWxZRWctY1FuSG5lS09FX2toQndVMVNWNFRtYzJFWGtCLU9acUk3dUw3cnNfanE1X3FEd2dtb3AzVzh1ZV90NEhkOE92VFVSMzNPLUpGQldsQkpLbU4tOWNURVdnSlFXd3p3LUx1QVlqVFlKTm9JdVAxTGd5d1lXWVM5?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 04:36",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Eisenkot holds first talks with CENTCOM chief in 'Israel' - Roya News English",
-      "sources": [
-        "Roya News English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEQmR6cnBDRVdEcnQyRmdMcFFGeUFfMXVDOVNJVEJDcV95UGpkTkVwM0FjT1MzWUdEdGotWVdLR0d6V1JfMjhWcw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 04:21",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "未明确",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Anticipating the policies of Eisenkot and his government - Middle East Monitor",
-      "sources": [
-        "Middle East Monitor"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3ZFV3VScmpPSjZESUNfaFVUVU1USDlxOU1OOVBkd3VPbkVzMmpEbDU4WnZIWWVTWEh1OEVUNG9CUE43RHcycUFQTDZkZ0dqSlVRVWNjcUlIMnhRN2t6OEk5RnhqMTdLcXlqMWJTMVI3cG45Snp2dkJwRmRjam0yeUJVQWh0NXE1NnNCMGplOUoyN0FBeG54LTZNQjJwWVpvMEHSAacBQVVfeXFMTzJHaHRadHg5MnZMRHdOOTI0Ni1hRDlVelczQmpEYVRkMjJRaWs5al9rRnpMdG9sYjdvNnVKQTBES0lSTS1MRU95VlltRGU2bk1HcnFlOHRBakkyMkhTSXVQekRZSEM5MnFNX01qclJwM0NLdVFITlVfS20xTm1sb0hlZnh1c0lob1JNTVNBcHBJRV9WY1dPUUxjdVBPUlZFb1UwTzg1dnc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 04:13",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "CENTCOM Chief Meets With Israel's New Defense Minister, Who Previously Suggested Nuking Iran - Antiwar.com",
-      "sources": [
-        "Antiwar.com",
-        "Antiwar.com"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGI3VWJPZ1NqamxnTEM0d0c2UnZlODRmejBsMjU3bzFDdUhGcEtNZGQ1THpmR1VScjliY3NwZ01rQmdBVUFqT0MzRC1zWS10TmdOVk9FZTF4aU9jNVpLNFA2YzZWd0V1RVVNZTFZSTc1cXpodWlmTGJLREFRNUdXRUxCVnBPd3VvdWxuNWxhZ3BHcXpOSTVFMlp5NEtUaEFQcE5JcDh6NFRtQWU3M0ZBWHN6TWgxX3dUNkcxd3dGQjF2NE9KQVE?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGI3VWJPZ1NqamxnTEM0d0c2UnZlODRmejBsMjU3bzFDdUhGcEtNZGQ1THpmR1VScjliY3NwZ01rQmdBVUFqT0MzRC1zWS10TmdOVk9FZTF4aU9jNVpLNFA2YzZWd0V1RVVNZTFZSTc1cXpodWlmTGJLREFRNUdXRUxCVnBPd3VvdWxuNWxhZ3BHcXpOSTVFMlp5NEtUaEFQcE5JcDh6NFRtQWU3M0ZBWHN6TWgxX3dUNkcxd3dGQjF2NE9KQVE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 04:08",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Jerusalem",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah ordered to pay NIS 115m to 23 victims of deadly Majdal Shams attack - The Jerusalem Post",
-      "sources": [
-        "The Jerusalem Post"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lT18yMXpxUmRxcUdQRWxMckE1Q0d4MnJIQ2RKcU1IODVQZHFONXhxS0x2YXFRckQtS1l4Slc3WHZGNHRJeHdqMmJ6U2xpVXVBM2ZhZWhTRTc3OFZ4?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:57",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel's Lieberman discusses Iran and Gaza with US CENTCOM chief - Report.az",
-      "sources": [
-        "Report.az"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRk1LZlJtOEdmdFMxLVdvRWZGaWZ6RHNoQVRnQVlBNHUxV2NJbVRSbVhiRnpBZVdTZTY2a3RaZDF4cndwOWpCaXRNWnlRZm1heU1WLTRBTGJVUGx3UWRwWi0tSGM0V0JZVF9CU3dhRWc0QzhtYnI2UEZoWHZDQnNVcTEtX3B1LWVldDNfTmdZQlJ1Slk2azNMcTlvQkt4YmQ4VURv?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:38",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran blockade, Hormuz rhetoric, US funding - TV7 Israel News",
-      "sources": [
-        "TV7 Israel News",
-        "TV7 Israel News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IMzI2dlpobmJfWGhuSzkwMjN1a01UYUtzcjlJU2pCWEM3TTZnU2xWZHJYa2c5RWo0Ylh0QWFUeGlqZWZ2T3N0amNIcEJEcUNQZm9PdEc4VDFYUmYwenNsY2NUUnpEODc2Nk1kR2lkWjRoRG5BSzhF?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IMzI2dlpobmJfWGhuSzkwMjN1a01UYUtzcjlJU2pCWEM3TTZnU2xWZHJYa2c5RWo0Ylh0QWFUeGlqZWZ2T3N0amNIcEJEcUNQZm9PdEc4VDFYUmYwenNsY2NUUnpEODc2Nk1kR2lkWjRoRG5BSzhF?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:38",
+      "time": "2026-12-18 15:30",
       "actor": "US",
       "action": "空袭",
       "place": "Iran",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Eisenkot meets Huckabee ahead of US visit; Trump warns of new Iran strikes TV7 Israel News - 17 Dec. - TV7 Israel News",
+      "headline": "Pentagon Seeks Israel Reset as Iran Strikes Eight Tankers Ahead of Trump–Eisenkot Summit - Pagenews.gr",
       "sources": [
-        "TV7 Israel News"
+        "Pagenews.gr"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE05aEFNTS1mb1pxNVpSU1J5REZ6LXQ5dnBISlJRd1FXWHVYNDJzd051VVFQTlUwdUFKN3FYY0RLVkhPS3BHOUFTTF96U24tTUJVNEZmVWVpSG55OFRPZHJmOXM2WlprZUI0aUlMcG11dHU0bm45bVFB?oc=5"
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS1h3WUVpRjlZQ0tpcVdleUV2WHdxamp2clBaRHVfM19FUVRjYTBEc2NvSklDWFdfMnZfRWoxWUM0R3FjNEZkQnRLY1hUcW5HWGVwZ0lQekZJaWxMUmpDeTBMaXlUVi1IeUhFWUJmWG1JTXRJVXBGV09XRFowNG9WQzZqem9jUWoyU1NRYzU2Y1gzMTF4bDhlUEh1OVA3eHdKUWpiZ3k3S2Utd1pUWmUtLTlWSHltYkJEVU8tcWlqZ1c4SjhqUXEyS05tTlpiMTIxMGVvSHh3cw?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 03:37",
-      "actor": "Israel",
+      "time": "2026-12-18 15:14",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Gulf states hold direct talks with Iran as US deal stalls - Aaj English TV",
+      "sources": [
+        "Aaj English TV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icHJrTXhKWldGSjVBSmk3ZWRXNm43Q1BIS3ZtMU5Vdk96YkFLNjVET1poaHd2b3l1Qkoxell1a0hybEdkNUU4amVaVE1mUdIBU0FVX3lxTFAwZS1JUEd5RjlyS1pMWE16OXI0LXowY3hPaEI1d3huNFRTUHpQOXB1NjQ5OWJvOHU4Ni1PTFVNb2FrUnhrY1Y1aEtzU0FPanNpeW1J?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-18 15:04",
+      "actor": "未明确",
       "action": "通报",
       "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Faces Of The IDF: Behind The Uniform - i24NEWS",
+      "headline": "The War That Cannot Finish: Washington’s Strategic Bind in West Asia - CounterPunch.org",
       "sources": [
-        "i24NEWS"
+        "CounterPunch.org"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDlNUzVhUGQwRDNEUXVHVjgwZDJyNGRNU2xzZlFuNTc1SGxBTXhWYXZtQTc2SHoxbi1IcEp5cW5mSWthMHVFN0JXMlRBYk80OFdiNjBQU3B5dEVneWhsZ184WGhhbm40UkVOb1BsTGRHM284cWd5OXczZUk4bTEtMDMxY1pHak4xLU5jVDlQWQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGNXbi1kbk9JZEhiUHljN3E5bllJUmZSWWVPd2ppX1RmRGlUSEIyWXJncklGNXV2UGJYME0yM2N6R0xLcHEtQV9PaXBTX0tVWG1SSWZoczIyZ3VyYVVSQkdnRENselFTNzB0djBWUVBCMnR1cnlJVUNUVEFTYksyNVpFbWVUc3ZfVHBhNnd2TjFFV1Z0MWVlWWphR09ESnhKamlWRXJsUTN3QVE?oc=5"
       ]
     },
     {
-      "time": "2026-12-18 03:26",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "CENTCOM chief in Israel for first meetings with Eisenkot, Lieberman - Al-Monitor",
-      "sources": [
-        "Al-Monitor",
-        "Al-Monitor"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelM2cmZfWW9vTVhPQ2N6TzRCTjd2WTFHd2duNzVnYy1ieDVTMEVVcjZEeEJleXhKYThzQ284NHRhdmlTZzVkbjVVU0NTOHhab21MVF9pVTNVT1k0U3VrTmlWVC1iMjI3S2Y3dTVzOWhwT3JVWl9HMkktY1Q0WnRfV29SMVVDV0JnSUk2QWdTaS1IQWRZS2ZBai1hdkZNeWN5?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelM2cmZfWW9vTVhPQ2N6TzRCTjd2WTFHd2duNzVnYy1ieDVTMEVVcjZEeEJleXhKYThzQ284NHRhdmlTZzVkbjVVU0NTOHhab21MVF9pVTNVT1k0U3VrTmlWVC1iMjI3S2Y3dTVzOWhwT3JVWl9HMkktY1Q0WnRfV29SMVVDV0JnSUk2QWdTaS1IQWRZS2ZBai1hdkZNeWN5?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:23",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Al-Monitor",
-      "sources": [
-        "Al-Monitor"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0JjekF1cUMzQldmcjFFTi1ydmhFNjVEd1M5T21SOHBQMmd4UV9MN0FTYzhLYzJXZGtuTExUNHhNcWZ6U1cyeE15YWRJVTg3VjNRdFJ6clZ4alVzMEtTdEZheUpDTDlTRXA1R1FFLXJraDZHZjk5RWk2OVFjc0RlVHd4Wld2LTFOdnhfUE85NUt6MXdjTlh6MHRLLXpoaDQyc2NuQTl2M1lJcUkxS2VYVmZrTmU?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:20",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iranian Army brings down another US MQM-170 drone near Strait of Hormuz - خبرگزاری بین المللی قدس",
-      "sources": [
-        "خبرگزاری بین المللی قدس"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wS3ljc3Q1Q2hvTlNyRV9UTHVkT2E5V2JkdTRmcktQaU5nWkY3OV8xVVZ4R2FiSEwzMmZ3cHlKODV4QQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:04",
+      "time": "2026-12-18 15:03",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Eisenkot’s Revealing Blueprint for Israel’s Security - The Foundation for Defense of Democracies",
+      "headline": "Eisenkot voted in as Israel’s 15th prime minister, ousting Netanyahu - Jewish Herald-Voice",
       "sources": [
-        "The Foundation for Defense of Democracies"
+        "Jewish Herald-Voice"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEJIRC1GQXByUkhZaTlpMy1NSnROYVdUYnpsVzlCMUNHYjB4djI4QzEwcXB6Q0VUX2VIT2tnT3h4dkgzdmI1ZWRkSmZfRXhQVHFpazJLUEZpdWFHS1Q5WG9KcmZ6TTRmT0xYbXk4X2hnSGF4NDlfX29JVG5mTFMxWENQbUhUd28?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 03:03",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel's new defense minister and US military commander discuss 'Iran threat' - Arab News",
-      "sources": [
-        "Arab News",
-        "Arab News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFJRNlNKS2RQcjJWLV9DM0s3aHZhWlBkRnQ3d2ZsM0JWdmtUWlRvMUctOVB3Q2pJMEhQS0pKOF95azdsMHcyMXRmSzBpRmtLNHNWTkFrOTlMSVVQMnBPeHRweV92MXdMME1OUmNsZzNmS1ZoTmFMSTQ1M0V0YVEzMGlmb3ZOMDl1cVNfX2hxOTB0Sjkxd1NJUmhQU1RKaklUNlhrVUgyZEl2eWlhRkdqelZYMFpEZTJVdW1r?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFJRNlNKS2RQcjJWLV9DM0s3aHZhWlBkRnQ3d2ZsM0JWdmtUWlRvMUctOVB3Q2pJMEhQS0pKOF95azdsMHcyMXRmSzBpRmtLNHNWTkFrOTlMSVVQMnBPeHRweV92MXdMME1OUmNsZzNmS1ZoTmFMSTQ1M0V0YVEzMGlmb3ZOMDl1cVNfX2hxOTB0Sjkxd1NJUmhQU1RKaklUNlhrVUgyZEl2eWlhRkdqelZYMFpEZTJVdW1r?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 02:55",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Lebanon",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Lebanon’s Moment of Truth: How to Confront Hezbollah’s Shift in Strategy - www.inss.org.il",
-      "sources": [
-        "www.inss.org.il"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SQnpYYTUxZDhzeUVkbE9HT2F2MEQ4akNGaWtobl9GX29iRGFzOUs1R29kTjM0UG1ZZ094ZHg3M0JZV3RNT2NQM1Y2V1B5YlZMOGFyd2pfSjg3amdEWlhQOWRSUUw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 02:22",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Bibi’s Last Stand, Gadi’s First Command: Can Israel’s New General-Turned-PM March Past Netanyahu’s Shadow? - News18",
-      "sources": [
-        "News18"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDQ2ZzRuNHFmMXE5TS1SMnNZWllqV1Q2dG5MUGxFdEtNLW9tUVV5aFFweWc1ZWMyNVN3bFQ0WjlTckE0bEFBUHpTUTFLMVYyLTQxWkg4ak1HblFNVlUwMUgzSE5mQi1JNGFiNHdyOV85VE5fTm1FMDMxWVlHdWhZRUZTVHBJSFZIQnpNcUNwUldycmN1LWFIclowV2dXU3lwS3ozN0NtTGplUFd2dE9fSkRMbU9TV2RVWmlRUGJhSHR4cjExYWxlcTFhLVFZNWs?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 02:18",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Liberman Meets CENTCOM Commander Brad Cooper on Iran Threat - JFeed",
-      "sources": [
-        "JFeed"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcl81X2ZYeVc2dEtpTVFZOGtiU1BlRmY3Tm5XclFnRW16aHlYUkpnOEdBZjJZODhQdnlTcUdCdWpRSUE1Ym5OR1pGc3otbkNYYmh0b0NNeEVXcTdRSElLZkpsTVh0MXlsd1FGekUzWGtLdHZxa0Rka0VvMVJNaFQ0Uy1Obw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 02:14",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israeli prime minister, CENTCOM chief discuss regional security amid tensions with Iran - Anadolu Ajansı",
-      "sources": [
-        "Anadolu Ajansı",
-        "Anadolu Ajansı"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0Zzc1NJeGdlUDFJclJfem5XTV9pSkYya0VUVEFvX2dPWk1UUzhYdmhBYlZLalJyRFU2VmxrQ2xwNlVNLWV6UEE0UGduVnBKclhRNUg3R3pDY1VTeWxPcXQyb3ZkTHM0UFJUaGpGZ2tsRTNacFdVRFNKdDhFTlR5aGE3TDlIVnRqWXl2SWM3Nkt2WVU5RnROdy1Ua1F5WUFIMVdWMUJ1TUw3amN0QlN5X2JoanUzb3FGOU1fcTRTYndISUU?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0Zzc1NJeGdlUDFJclJfem5XTV9pSkYya0VUVEFvX2dPWk1UUzhYdmhBYlZLalJyRFU2VmxrQ2xwNlVNLWV6UEE0UGduVnBKclhRNUg3R3pDY1VTeWxPcXQyb3ZkTHM0UFJUaGpGZ2tsRTNacFdVRFNKdDhFTlR5aGE3TDlIVnRqWXl2SWM3Nkt2WVU5RnROdy1Ua1F5WUFIMVdWMUJ1TUw3amN0QlN5X2JoanUzb3FGOU1fcTRTYndISUU?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 02:00",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Liberman meets visiting CENTCOM chief Cooper - The Times of Israel",
-      "sources": [
-        "The Times of Israel"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3pJUS1xSDhkLTlfUGR5QzlnZU5Tall5ajFWZHVmNWMydGcta1BaMnY2TWowM3RVM3pKdFVTRmNEcWZURFlsS0kzMVhWNTlpWGc0WEhqbW9obmswZ1JYaWk4cFM0NzN5NWpCMnMweWZ5MlI5SHY5clpiZEo4NGswRWlsNldxSWJ1blJ0R3N5S05MZ1Vq?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:52",
-      "actor": "US",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump administration ends protected status for Lebanese nationals, citing weakened Hezbollah, US security c... - World Israel News",
-      "sources": [
-        "World Israel News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdmZYTV91bWV6Zm00ZGlXYzIyRGZfb2pVLUdjR1VlTFpnbk5nUVVpTEVSTHBGZHJ1cmxuekVxdXVtcW92UmY3UFpLUTROQ2ZnM0VicUxlaW16ZEFkckhRdnlTYVBtT09PVHg0RVpidnNTWXNsVkpjNW54U0hUb0RiX2EtUWxhRVdYRmdhaGxma1JGU3piNG93cXU1X0d3dTJfTk9fWUtjSzdpS25ZMGhSNG1JUXVRcWg0c1k1cFIyaWYySDJZM0J6dGttNFBMa0FPUXpUOEFjU2TSAd4BQVVfeXFMTUhuakZQaUVLVm81NUthdFpFWG9HX0JGcFprcE1HbHlZdGlZWmRFQlFray1iY3RSODRENlB6eUc5TU03YzJNWUt6eFJhWE5DNzNQNzlzc0dXLWpMT25UczZHRFhBZHJiZHFiRGljalVDYlRFcDF4YmxSRFVZcnV2OHhfbDlwZ3hhbG01b2M5WmNFU0dLNV83NUlHUU9TTjlVLUJ0a01UNjFub2hiNGxYVlJaYjNER0daV1h1aXVzdjFTU0diajhzVG1HZk5VekpUcHR5dEpDRzJ5dWRDM1FR?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:42",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump's Iran endgame could unlock Saudi normalization with Israel - Israel Hayom",
-      "sources": [
-        "Israel Hayom",
-        "Israel Hayom"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1RCaEJQaE9Gd0oxOV94TWJJSS1wZ1ItQi1XRkJnT0JCZWxxSTFZME4wemNWa0s0eFFLRU9DU1lzZDdiVXhTTkZRcG5tdXBmMjBERDhDdFQ2SVZ2QWI0Yjk1dnVOZzhtSnktT3FyVEt1Mlk4R05Ra042UzQxTHZzTUhHQTg0Y3FhZWp1NENXdS1Oc3ZwNXFyQ2Y0ZHlvSHpQcVVfMXUzQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1RCaEJQaE9Gd0oxOV94TWJJSS1wZ1ItQi1XRkJnT0JCZWxxSTFZME4wemNWa0s0eFFLRU9DU1lzZDdiVXhTTkZRcG5tdXBmMjBERDhDdFQ2SVZ2QWI0Yjk1dnVOZzhtSnktT3FyVEt1Mlk4R05Ra042UzQxTHZzTUhHQTg0Y3FhZWp1NENXdS1Oc3ZwNXFyQ2Y0ZHlvSHpQcVVfMXUzQQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:31",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Iran Tops Agenda In Liberman’s First Talks With CENTCOM Chief - i24NEWS",
-      "sources": [
-        "i24NEWS",
-        "i24NEWS"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVBVU2xNMnpWWE5hZ2l4UVJocnJ2dEZmN0lPOFJVYmxDZ3kwdS1UYndwa1JLWUI3aEdoMGJENVZPcE12ajVEajlmWHFfN1o4WURmcXJrRFZBd2RVUlJiYkE5QXE0N0tYajlwMDZ2SGlTZzFmNlVZbE9KbHpFZ2MzalpnVVRUcFFQbVFQWmo5S0pZRlVvanNNb0NyUXNmYXQ2X3lOZW1jdGtNTDg3UE12bzQ4QXd6UlZtTE5Hc2FoTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVBVU2xNMnpWWE5hZ2l4UVJocnJ2dEZmN0lPOFJVYmxDZ3kwdS1UYndwa1JLWUI3aEdoMGJENVZPcE12ajVEajlmWHFfN1o4WURmcXJrRFZBd2RVUlJiYkE5QXE0N0tYajlwMDZ2SGlTZzFmNlVZbE9KbHpFZ2MzalpnVVRUcFFQbVFQWmo5S0pZRlVvanNNb0NyUXNmYXQ2X3lOZW1jdGtNTDg3UE12bzQ4QXd6UlZtTE5Hc2FoTQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:31",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Lieberman and CENTCOM commander discuss Iran, Lebanon, and Trump's Gaza plan - وكالة سوا الإخبارية",
-      "sources": [
-        "وكالة سوا الإخبارية"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXJQc2hQcS15VXQyemNOUlp1VkpfUjg2M0dlMWUyZEtUZS1DbmsyWHN1SFFMNTBNNlo4TS05b2VzMUkwZWtNdlM1UFBiVlFOQnBCaC0tSUtRN2VnWTBfRWJrR3BnXzYxcmU0Mm8tWjBEOXFqTXY2MWdYSGprS2lyajVkRC05M21OVEpzMG42dUxJWTNKMDFvNFlqUUJ5cXZWZDk3WGVhRUVHTldhNHhBbGx4SlV1V21UTWdfdFhR?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:28",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Stephen A. Presses Mehdi Hasan on Israel, Gaza & His Most Controversial Views｜Stephen A. Smith - finance.biggo.com",
-      "sources": [
-        "finance.biggo.com"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmNnpJN2tXTTZnYjlkT1EyT0VrSldEODJLVmpPZW5oMUZvQ3ZFUkRtdlpZRWpvd0FJU1NWZE1qYWR5YTBGVXBzX0ZCTW1WVEJ5Y2ZQY2NmY0FLbnZpVTMw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:26",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "Lebanon",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "France to circulate final Lebanon resolution on Thursday to UN - Al Arabiya English",
-      "sources": [
-        "Al Arabiya English"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUzE2RkxGc2xlR1VFbFBiTlNRNmNybnhPQUtkWWxwaTBQVEtCRTd5aUNlSU02TU9LcFp5ZnU0UU1pTUo4Zjd2bWlPbE84X3dtOGl6RFhyWmQwX0pHdGEzNHFMRFBiQktTUFV0aTEySlhHV2FwUEZ1WHp3ZXRqNndMVzhRelRGY3IycTFDY3pyQ2RrRno2Y3NseDdUV0R3LTBraUI0TDdYdkdyRVU3LVo2LTlDZ0N0cFVxbDNTbNIBwgFBVV95cUxPOGpOamJ5Nnh3d1Qtc2tLT01IUTU0MjhEcHA0RkRZSWt2eGN5T2l6ZWZWbGZJUTRNUnhmMU1ndDJqM2xEUVJtNlRYUlV5U0Y3Sm1SX3hmSGRSLVplMHJrUkM2SFNfT2tQa1lOdHotWFkxUXhFeHV2MTZIZWJvWVhDc0I3OTJsUDhjTEJaZ3AzbUQwTzR1SGl2U2lMc2ktZld6OENQdWROVkFHSkV6Q2pBNEJ3aUdYS1VIeE1aeEIxSVlMZw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:10",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Analysis • Israel can – and must – get out of Syria now - Haaretz",
-      "sources": [
-        "Haaretz"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUklQamFZeER0dS1ocE1zZlo5M0MtckVtQnlETW5pSzVLQ1hseS1yQlFENXd5VHptS0VublF1bTRKem9XWXhGZS13UkowNlV6ZVNQcUJwVkRJNkUzTWdlYmJ0WkduMHU5b2lDRW04UkpnYmc5YUFLTy1mZHpGRDh0QmtqdWRZRV8yNUFMYzNwdFdJLXNCSEVnVjl6M24ySFozRWVvTUV1d2dEc0hCSzl1UnZYcnozMVRVQU9sWm1LN1NUUXNISFNOWGRGMko3Ull5QWVVUjJodHBZRm1DRVpuMHBJdHFyMkNRZ3BnbVh1MzFiWFFWQjJKVzhYdm1Idw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 01:00",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump and Eisenkot Set for High-Stakes Talks on Iran, Gaza and Turkey’s F-35 Ambitions - Pagenews.gr",
-      "sources": [
-        "Pagenews.gr"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN3lkZmlTSHU1TWY3bjJpa2hsNVVodGcyZUpmeWJuYnVMS1VzRjRJUmEzQkVUVnU5UEVNWGJITGNyOXlNSk1aMEx0eEI5cHJqcWgtVmRfRXd6dnVrQkZFTjNHRXU5bEZtZ0RHcE9ZM01FaHFOUTlLTWxSMWJlSlZKdnN4T1lvemFOQVpBdGJ4SmdsS29zY21PUEZSMTNWcnpveHVEVU5XLWhWVGtZYUs4Tzl0ZU9DUzdqbWFaeTRnZF9YOUVyUU1BOU9NLUlsVDdaR3c?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 00:54",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US ‘May Have Used Civilians As Human Shields’ in Iran War - Novara Media",
-      "sources": [
-        "Novara Media"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHU5X1ZMUUtZRnlHWTVCcDBhVXFKVUJjSmhkNnp4b0JaOElkNjR1eHc0ZHJnOVlDVlRZR19OR0FZcUE1VDVCc2V2NmxRT2UxRUwwXzFlZi1IOENaSlVfLWVweHhJbENnaWRjanVGb2hhZjZNNmhSZXNkV210ekpUaGJPaU9UZEhUS1ZHNjBsVGJUQUhYNUE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-18 00:43",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah ordered to pay millions to victims of massacre in northern Israel - World Israel News",
-      "sources": [
-        "World Israel News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGoxVjN2cWdJallnLVFfLUhwek93VVdKanNkZy1zbUZ4WUhwMmNPVUdGc3hlMHdDeXF4VjNEdGlDVnExeFpwWllwMnJNVHI1TzE1VFI4OGFPazA0VFJXZkFuXzBXVzhJS3hLWW5YT1owNFBtTGxVbVIwMUZUeXRNUWYxXzBmVjBTakxnWVdWcmtuNEFiNGM5WEZ3U0ZnY3daZmRPLVktQdIBrAFBVV95cUxPa1c3RjByVTlGalNRc0d4TnMzUWVmQ3lPcVQwdDFTS2FTQTRiZHBDdkoydlA2eDRrdDQyczBrRFM4eFprMGlEemRyMlZNXzM1S2l0THJqcDJkU2luTTBtRTBQM2JrS1NEODNfaG05OVBqbV9fcktCWTJJdFJrTHRXWXliVmkwVDdGaExQYnA1djM1XzV5LVhnYWQ1U3V3SURpQUxKYm9EWEFjMnU4?oc=5"
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQllwWWdFc1JlM0RyalBVdkFOaGI4X0NpUmg3NnRqdUVwblpqNmc2OEY3ZVdDVWNNQ2RsZmxvN01mV25XZS02a19nRjcydHRiN09CbDdOdUdKUnlxZjFDZjdyeTVpa3dfeFJFZjFEY3pSWmJtcHlFalphaVMyVzMwYndvZXNLY0laM2ZxS3Q3RXAyMERvNUdMOENsV1pjcU5FZmc?oc=5"
       ]
     }
   ]
