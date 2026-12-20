@@ -1,48 +1,50 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-20 00:27
+更新时间（北京时间）: 2026-12-20 11:26
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-12-20 00:04 | Israel | 空袭 | Israel | 待确认 | C | Israeli strike kills two in southern Lebanon - The New Arab |
-| 2026-12-19 23:56 | Israel | 空袭 | Israel | 伤亡 | C | Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera |
-| 2026-12-19 23:55 | US | 通报 | Iran | 待确认 | C | Iran warns US troops will face greater risks if conflict resumes - Anadolu Ajansı |
-| 2026-12-19 23:47 | Iran | 通报 | Iran | 待确认 | C | Disarming Kata’ib Hezbollah in Iraq: A Prelude to a Ground Offensive Against Iran? / Opinion / 360LiveNews - Howl.link |
-| 2026-12-19 23:42 | 未明确 | 通报 | Lebanon | 待确认 | C | The flames in Lebanon cannot be extinguished with petrol - The News |
-| 2026-12-19 23:30 | Israel | 通报 | Iran | 待确认 | C | Trump, Israel's new premier to discuss Iran, Gaza, regional conflicts: Report - A News |
-| 2026-12-19 23:29 | Israel | 空袭 | Israel | 待确认 | C | IDF strikes two Hezbollah terrorists in southern Lebanon - Israel National News |
-| 2026-12-19 23:26 | US | 通报 | Iran | 待确认 | C | EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters |
-| 2026-12-19 23:25 | Hamas | 通报 | Gaza | 待确认 | C | Gaza: Hamas accuses Eisenkot of ‘blatant disregard’ for the ceasefire in the Strip - Il Sole 24 ORE |
-| 2026-12-19 22:48 | Israel | 空袭 | Israel | 待确认 | C | Israeli strike kills 2 in Gaza as army reinforces troops in West Bank, and other Mideast news - Huron Daily Tribune |
-| 2026-12-19 22:34 | Israel | 通报 | Israel | 伤亡 | C | Shafaq News..Israeli army: Two Hezbollah members killed in Southern Lebanon - شفق نيوز |
-| 2026-12-19 22:03 | US | 通报 | Israel | 命中 | C | Trump White House accused of ‘bypassing Congress’ on Israel arms sale - Al Jazeera |
-| 2026-12-19 21:58 | US | 通报 | Israel | 待确认 | C | How much aid has US given Israel? A breakdown of nearly $175 billion so far - The Financial Express |
-| 2026-12-19 21:57 | Israel | 空袭 | Lebanon | 伤亡 | C | IDF says it killed two Hezbollah members in south Lebanon drone strike - Haaretz |
-| 2026-12-19 21:37 | Israel | 空袭 | Israel | 待确认 | C | Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news - reflector.com |
-| 2026-12-19 21:32 | Iran | 通报 | Iran | 待确认 | C | Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? - Al Jazeera |
-| 2026-12-19 21:30 | Israel | 空袭 | Israel | 伤亡 | C | Bodies of two people killed in Israeli strike recovered in southern Lebanon - Saudi Gazette |
-| 2026-12-19 21:16 | Israel | 空袭 | Israel | 伤亡 | C | IDF says it killed two Hezbollah operatives in south Lebanon strike - The Times of Israel |
-| 2026-12-19 21:15 | Iran | 空袭 | Iran | 待确认 | C | Trump to reportedly sound out Eisenkot on Iran strikes in first meeting - Türkiye Today |
-| 2026-12-19 21:09 | Israel | 空袭 | Israel | 待确认 | C | Bodies of 2 people recovered after Israeli strike in southern Lebanon - Anadolu Ajansı |
-| 2026-12-19 20:56 | Israel | 空袭 | Israel | 伤亡 | C | IDF says two Hezbollah operatives killed in yesterday’s strike in southern Lebanon - The Times of Israel |
-| 2026-12-19 20:48 | 未明确 | 通报 | Jerusalem | 待确认 | C | Donald Trump pushed for earlier Gadi Eisenkot meeting, PM sought more time to prepare - The Jerusalem Post |
-| 2026-12-19 20:44 | US | 通报 | Iran | 待确认 | C | Trouble For Trump? US Senate To Probe How He Took America To War With Iran, Says Report - Times Now |
-| 2026-12-19 20:36 | Israel | 空袭 | Israel | 待确认 | C | Israeli strike kills two in southern Lebanon: state media - Arab News |
-| 2026-12-19 20:35 | US | 通报 | Iran | 待确认 | C | Incoming US Senate Foreign Relations Committee chair vows to investigate how Trump drew US into Iran war - 联合早报 |
-| 2026-12-19 20:11 | US | 通报 | Iran | 待确认 | C | US Military “Hiding Among the Clutter”: How Media Was Played in the Fog of War Against Iran - Countercurrents |
-| 2026-12-19 20:03 | Israel | 空袭 | Israel | 待确认 | C | Israel kills several members of Gaza family in strike: hospital - Dawn |
-| 2026-12-19 19:42 | US | 通报 | Iran | 待确认 | C | US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight - Firstpost |
-| 2026-12-19 19:32 | 未明确 | 通报 | 未明确 | 待确认 | C | Trump looks to chart post-Bibi course in first meeting with Eisenkot - Axios |
-| 2026-12-19 19:07 | US | 通报 | Israel | 待确认 | C | Proposed $7bn US weapons deal for Israel: What we know - Al Jazeera |
-| 2026-12-19 19:06 | Iran | 通报 | Iran | 待确认 | C | Iran demands compensation from five Arab countries for damages caused by the conflict. - Vietnam.vn |
-| 2026-12-19 19:06 | US | 通报 | Iran | 待确认 | C | US Senate will probe how Trump took US to war in Iran, senior lawmaker says - The Straits Times |
-| 2026-12-19 18:56 | Iran | 空袭 | Iran | 待确认 | C | Iran Says Even a Nuclear Strike Cannot Destroy Pickaxe Mountain - Tempo.co English |
-| 2026-12-19 18:52 | Israel | 空袭 | Israel | 待确认 | C | Israel kills several members of Gaza family in strike: hospital - Middle East Eye |
-| 2026-12-19 18:31 | Iran | 通报 | Iran | 待确认 | C | What U.S. Elections Mean for the War on Iran: 5 Key Questions with Sina Toossi - Democracy for the Arab World Now |
-| 2026-12-19 18:22 | Israel | 通报 | Israel | 待确认 | C | Trump administration advances nearly $7B in arms sales to Israel - Euronews |
-| 2026-12-19 17:40 | Iran | 通报 | Iran | 待确认 | C | What to know about Mojtaba Khamenei, Iran's next supreme leader - ABC News - Breaking News, Latest News and Videos |
-| 2026-12-19 17:29 | US | 通报 | Iran | 待确认 | C | How much is the war with Iran costing the US? - ABC News - Breaking News, Latest News and Videos |
-| 2026-12-19 17:23 | Israel | 通报 | Iran | 待确认 | C | Iran condemns Israeli attack on UN peacekeepers - Daily Times |
-| 2026-12-19 17:08 | Israel | 通报 | Israel | 待确认 | C | Israeli troops to remain in Gaza for ‘very long time’: Eisenkot - The Siasat Daily |
+| 2026-12-20 10:39 | Israel | 通报 | Iran | 待确认 | C | Incoming Senate committee chair sets his sights on Iran war - Israel National News |
+| 2026-12-20 08:58 | Israel | 通报 | Israel | 待确认 | C | Trump Moves Ahead With Nearly $7 Billion in Weapons for Israel Despite Democratic Opposition - Belaaz News - Howl.link |
+| 2026-12-20 08:16 | 未明确 | 通报 | Tel Aviv | 待确认 | C | Watch: Why thousands of protesters have taken to streets of Tel Aviv - BBC |
+| 2026-12-20 07:57 | US | 通报 | Iran | 待确认 | C | Iran claims the US is arming dissidents. Is it true? - Al Jazeera |
+| 2026-12-20 07:03 | US | 通报 | Israel | 待确认 | C | US approves $6 billion arms sale to Israel - Blueprint Newspapers |
+| 2026-12-20 06:58 | Israel | 通报 | Israel | 待确认 | C | Motsai Shabbos Updates From Israel - 5 Towns Central |
+| 2026-12-20 06:57 | Israel | 通报 | Israel | 待确认 | C | Trump administration moves to send Israel nearly $7 billion in arms - Howl.link |
+| 2026-12-20 06:50 | Iran | 通报 | Iran | 待确认 | C | Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks - Iran International |
+| 2026-12-20 06:25 | Israel | 通报 | Iran | 待确认 | C | Israel’s new PM Gadi Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump summit - New York Post |
+| 2026-12-20 06:20 | Israel | 撤离 | Israel | 待确认 | C | Nidaa Al-Watan Reports Eisenkot Backs Israeli Withdrawal From Southern Lebanon Alongside Hezbollah Disarmament - NewsCord |
+| 2026-12-20 05:42 | Israel | 空袭 | Iran | 待确认 | C | Trump to discuss renewed strikes on Iran with Israel's new prime minister – Axios - RBC-Ukraine |
+| 2026-12-20 05:37 | Israel | 空袭 | Israel | 待确认 | C | Israeli drone strike kills two in south Lebanon as UN votes to wind down peacekeeping force - Social News XYZ |
+| 2026-12-20 05:25 | Israel | 空袭 | Israel | 待确认 | C | Israeli Strike Kills Two in Southern Lebanon - ASHARQ AL-AWSAT English |
+| 2026-12-20 05:18 | Israel | 通报 | Israel | 待确认 | C | Israel’s new prime minister promises change after toppling Netanyahu - VernonReporter |
+| 2026-12-20 05:01 | Israel | 通报 | Iran | 待确认 | C | Israel seeks to increase coordination with Washington on the Iran issu… · Near East News - Yakın Doğu Haber |
+| 2026-12-20 04:52 | Israel | 通报 | Iran | 待确认 | C | Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom |
+| 2026-12-20 04:51 | Israel | 通报 | Israel | 待确认 | C | Trump administration takes steps: Will it sell weapons worth almost seven billion dollars to Israel? - vijesti.me |
+| 2026-12-20 04:40 | US | 通报 | Iran | 待确认 | C | No fundamental shift expected in US-Israel war on Iran after elections - Iran Daily |
+| 2026-12-20 04:29 | Israel | 通报 | Iran | 待确认 | C | Trump, Israel’s New PM To Discuss Iran, Regional Conflicts In First Meeting: Report - WE News English |
+| 2026-12-20 04:20 | Iran | 通报 | Tehran | 待确认 | C | 🇮🇷🇺🇸 Can Trump still end the war with Iran simply by declaring victory and going home? After speaking with Professor Mohammad Marandi, I'm increasingly doubtful Tehran would let him. According to Marandi, even lifting the blockade wouldn't be enough. Ir - X |
+| 2026-12-20 04:16 | Israel | 通报 | Iran | 待确认 | C | Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser - Anadolu Ajansı |
+| 2026-12-20 04:11 | US | 通报 | Iran | 待确认 | C | Iran warns US troops face greater risks in new conflict / Middle East News - Yeni Safak English |
+| 2026-12-20 04:09 | Iran | 通报 | Iran | 待确认 | C | ‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest - The Daily Caller |
+| 2026-12-20 04:06 | Israel | 通报 | Iran | 待确认 | C | Israel to reconsider toppling Iranian regime, adviser says / America News - Yeni Safak English |
+| 2026-12-20 04:03 | Israel | 通报 | Jerusalem | 待确认 | C | IDF plans Merkava ‘mothership’ for attack drones and robots - The Jerusalem Post |
+| 2026-12-20 03:35 | Israel | 通报 | Israel | 待确认 | C | Israel: We will reoccupy Gaza if necessary · Near East News - Yakın Doğu Haber |
+| 2026-12-20 03:19 | Israel | 空袭 | Israel | 待确认 | C | Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank - Pittsburgh Post-Gazette |
+| 2026-12-20 03:17 | US | 通报 | Israel | 待确认 | C | US Advances $7 Billion Arms Package for Israel Ahead of President Trump’s Meeting With Eisenkot - The Media Line |
+| 2026-12-20 03:10 | 未明确 | 通报 | Lebanon | 待确认 | C | France praises resolution on UN force in Lebanon - Arab News PK |
+| 2026-12-20 03:04 | US | 通报 | Iran | 待确认 | C | Iran warns US troops will face greater risks if conflict resumes - Middle East Monitor |
+| 2026-12-20 02:52 | Israel | 通报 | Israel | 待确认 | C | In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report - The Times of Israel |
+| 2026-12-20 02:44 | Iran | 通报 | Iran | 待确认 | C | Turkish Foreign Minister Hakan Fidan says the foreign ministers of eight countries discussed the war in Ukraine, negotiations with Iran and developments in Gaza at a meeting in Berlin.
+
+See more… - Facebook |
+| 2026-12-20 01:44 | Iran | 通报 | Iran | 待确认 | C | Trump Meets Eisenkot on Iran, Gaza, Syria & Lebanon - Daily Beirut |
+| 2026-12-20 01:40 | Israel | 空袭 | Israel | 待确认 | C | Israeli strikes kill 3 in Gaza as army reinforces troops in West Bank, and other Mideast news - NewsCord |
+| 2026-12-20 01:39 | Israel | 空袭 | Israel | 伤亡 | C | Two killed in Israeli strike in southern Lebanon, first deadly attack in more than six weeks - L'Orient Today |
+| 2026-12-20 01:36 | Israel | 空袭 | Israel | 待确认 | C | IDF strikes two Hezbollah terrorists in southern Lebanon / Arutz Sheva / Israel National News coverage analysed - NewsCord |
+| 2026-12-20 01:36 | Israel | 空袭 | Israel | 伤亡 | C | Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - NewsCord |
+| 2026-12-20 01:31 | Israel | 通报 | Israel | 伤亡 | C | Evening recap: Israel says it killed two Hezbollah members; first flight scheduled at Qleiaat Airport on Dec. 23 - L'Orient-Le Jour |
+| 2026-12-20 00:38 | Israel | 通报 | Israel | 待确认 | C | Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters |
+| 2026-12-20 00:12 | Israel | 空袭 | Israel | 伤亡 | C | Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera |
