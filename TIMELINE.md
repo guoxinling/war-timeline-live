@@ -1,50 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-20 11:26
+更新时间（北京时间）: 2026-12-21 00:44
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-12-20 10:39 | Israel | 通报 | Iran | 待确认 | C | Incoming Senate committee chair sets his sights on Iran war - Israel National News |
-| 2026-12-20 08:58 | Israel | 通报 | Israel | 待确认 | C | Trump Moves Ahead With Nearly $7 Billion in Weapons for Israel Despite Democratic Opposition - Belaaz News - Howl.link |
-| 2026-12-20 08:16 | 未明确 | 通报 | Tel Aviv | 待确认 | C | Watch: Why thousands of protesters have taken to streets of Tel Aviv - BBC |
-| 2026-12-20 07:57 | US | 通报 | Iran | 待确认 | C | Iran claims the US is arming dissidents. Is it true? - Al Jazeera |
-| 2026-12-20 07:03 | US | 通报 | Israel | 待确认 | C | US approves $6 billion arms sale to Israel - Blueprint Newspapers |
-| 2026-12-20 06:58 | Israel | 通报 | Israel | 待确认 | C | Motsai Shabbos Updates From Israel - 5 Towns Central |
-| 2026-12-20 06:57 | Israel | 通报 | Israel | 待确认 | C | Trump administration moves to send Israel nearly $7 billion in arms - Howl.link |
-| 2026-12-20 06:50 | Iran | 通报 | Iran | 待确认 | C | Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump talks - Iran International |
-| 2026-12-20 06:25 | Israel | 通报 | Iran | 待确认 | C | Israel’s new PM Gadi Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump summit - New York Post |
-| 2026-12-20 06:20 | Israel | 撤离 | Israel | 待确认 | C | Nidaa Al-Watan Reports Eisenkot Backs Israeli Withdrawal From Southern Lebanon Alongside Hezbollah Disarmament - NewsCord |
-| 2026-12-20 05:42 | Israel | 空袭 | Iran | 待确认 | C | Trump to discuss renewed strikes on Iran with Israel's new prime minister – Axios - RBC-Ukraine |
-| 2026-12-20 05:37 | Israel | 空袭 | Israel | 待确认 | C | Israeli drone strike kills two in south Lebanon as UN votes to wind down peacekeeping force - Social News XYZ |
-| 2026-12-20 05:25 | Israel | 空袭 | Israel | 待确认 | C | Israeli Strike Kills Two in Southern Lebanon - ASHARQ AL-AWSAT English |
-| 2026-12-20 05:18 | Israel | 通报 | Israel | 待确认 | C | Israel’s new prime minister promises change after toppling Netanyahu - VernonReporter |
-| 2026-12-20 05:01 | Israel | 通报 | Iran | 待确认 | C | Israel seeks to increase coordination with Washington on the Iran issu… · Near East News - Yakın Doğu Haber |
-| 2026-12-20 04:52 | Israel | 通报 | Iran | 待确认 | C | Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom |
-| 2026-12-20 04:51 | Israel | 通报 | Israel | 待确认 | C | Trump administration takes steps: Will it sell weapons worth almost seven billion dollars to Israel? - vijesti.me |
-| 2026-12-20 04:40 | US | 通报 | Iran | 待确认 | C | No fundamental shift expected in US-Israel war on Iran after elections - Iran Daily |
-| 2026-12-20 04:29 | Israel | 通报 | Iran | 待确认 | C | Trump, Israel’s New PM To Discuss Iran, Regional Conflicts In First Meeting: Report - WE News English |
-| 2026-12-20 04:20 | Iran | 通报 | Tehran | 待确认 | C | 🇮🇷🇺🇸 Can Trump still end the war with Iran simply by declaring victory and going home? After speaking with Professor Mohammad Marandi, I'm increasingly doubtful Tehran would let him. According to Marandi, even lifting the blockade wouldn't be enough. Ir - X |
-| 2026-12-20 04:16 | Israel | 通报 | Iran | 待确认 | C | Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser - Anadolu Ajansı |
-| 2026-12-20 04:11 | US | 通报 | Iran | 待确认 | C | Iran warns US troops face greater risks in new conflict / Middle East News - Yeni Safak English |
-| 2026-12-20 04:09 | Iran | 通报 | Iran | 待确认 | C | ‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest - The Daily Caller |
-| 2026-12-20 04:06 | Israel | 通报 | Iran | 待确认 | C | Israel to reconsider toppling Iranian regime, adviser says / America News - Yeni Safak English |
-| 2026-12-20 04:03 | Israel | 通报 | Jerusalem | 待确认 | C | IDF plans Merkava ‘mothership’ for attack drones and robots - The Jerusalem Post |
-| 2026-12-20 03:35 | Israel | 通报 | Israel | 待确认 | C | Israel: We will reoccupy Gaza if necessary · Near East News - Yakın Doğu Haber |
-| 2026-12-20 03:19 | Israel | 空袭 | Israel | 待确认 | C | Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank - Pittsburgh Post-Gazette |
-| 2026-12-20 03:17 | US | 通报 | Israel | 待确认 | C | US Advances $7 Billion Arms Package for Israel Ahead of President Trump’s Meeting With Eisenkot - The Media Line |
-| 2026-12-20 03:10 | 未明确 | 通报 | Lebanon | 待确认 | C | France praises resolution on UN force in Lebanon - Arab News PK |
-| 2026-12-20 03:04 | US | 通报 | Iran | 待确认 | C | Iran warns US troops will face greater risks if conflict resumes - Middle East Monitor |
-| 2026-12-20 02:52 | Israel | 通报 | Israel | 待确认 | C | In meeting with Eisenkot, Trump hoping to draft ‘playbook’ on Middle East — report - The Times of Israel |
-| 2026-12-20 02:44 | Iran | 通报 | Iran | 待确认 | C | Turkish Foreign Minister Hakan Fidan says the foreign ministers of eight countries discussed the war in Ukraine, negotiations with Iran and developments in Gaza at a meeting in Berlin.
-
-See more… - Facebook |
-| 2026-12-20 01:44 | Iran | 通报 | Iran | 待确认 | C | Trump Meets Eisenkot on Iran, Gaza, Syria & Lebanon - Daily Beirut |
-| 2026-12-20 01:40 | Israel | 空袭 | Israel | 待确认 | C | Israeli strikes kill 3 in Gaza as army reinforces troops in West Bank, and other Mideast news - NewsCord |
-| 2026-12-20 01:39 | Israel | 空袭 | Israel | 伤亡 | C | Two killed in Israeli strike in southern Lebanon, first deadly attack in more than six weeks - L'Orient Today |
-| 2026-12-20 01:36 | Israel | 空袭 | Israel | 待确认 | C | IDF strikes two Hezbollah terrorists in southern Lebanon / Arutz Sheva / Israel National News coverage analysed - NewsCord |
-| 2026-12-20 01:36 | Israel | 空袭 | Israel | 伤亡 | C | Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - NewsCord |
-| 2026-12-20 01:31 | Israel | 通报 | Israel | 伤亡 | C | Evening recap: Israel says it killed two Hezbollah members; first flight scheduled at Qleiaat Airport on Dec. 23 - L'Orient-Le Jour |
-| 2026-12-20 00:38 | Israel | 通报 | Israel | 待确认 | C | Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters |
-| 2026-12-20 00:12 | Israel | 空袭 | Israel | 伤亡 | C | Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera |
+| 2026-12-21 00:20 | 未明确 | 通报 | 未明确 | 待确认 | C | Jordan executes 9, including 3 convicted in church attack, and other Mideast news - WHEC.com |
+| 2026-12-21 00:20 | Hezbollah | 通报 | 未明确 | 待确认 | C | Gunfire Kills Two After Hezbollah Rally, Security Officials Say: 8 outlets compared - NewsCord |
+| 2026-12-20 23:51 | Hezbollah | 通报 | Beirut | 伤亡 | C | Two killed as gunmen open fire on Hezbollah supporters after mass Beirut rally - The National |
+| 2026-12-20 23:40 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah stages largest anti-govt rally yet in Beirut - Oman Observer |
+| 2026-12-20 23:32 | US | 通报 | Iran | 待确认 | C | UPDATES: US War on Iran, Day 297 — Israel Kills 4 UN Peacekeepers in Syria - EA WorldView |
+| 2026-12-20 23:27 | Hezbollah | 通报 | Beirut | 伤亡 | C | Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Yahoo |
+| 2026-12-20 23:00 | Iran | 通报 | Tehran | 待确认 | C | Explosion near Tehran kills two in suspected assassination - Al Jazeera |
+| 2026-12-20 23:00 | 未明确 | 通报 | Jerusalem | 待确认 | C | Palestinian leadership and the EU: Humiliating lies and a historic opportunity squandered - opinion - The Jerusalem Post |
+| 2026-12-20 22:55 | Israel | 通报 | Israel | 待确认 | C | After arms deal with 'Israel', Germany urges action on Gaza, West Bank - Howl.link |
+| 2026-12-20 22:50 | Iran | 通报 | Iran | 待确认 | C | Trump and Eisenkot: The agenda for their first official meeting, covering Iran, Gaza, and Saudi Arabia - صوت الإمارات |
+| 2026-12-20 22:47 | Hezbollah | 通报 | Lebanon | 待确认 | C | Weakened but not finished? Lebanon grapples with Hezbollah’s future - NewsCord |
+| 2026-12-20 22:45 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah backers set for show of force in major Beirut rally, amid mounting tensions - NewsCord |
+| 2026-12-20 22:45 | Iran | 通报 | Iran | 待确认 | C | Report: Iran escalates attacks on commercial ships as talks stall - NewsCord |
+| 2026-12-20 22:38 | Houthis | 发射 | 未明确 | 待确认 | C | Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile - Middle East Eye |
+| 2026-12-20 22:37 | Hezbollah | 通报 | Lebanon | 待确认 | C | Hezbollah rallies near government HQ as Lebanon power struggle intensifies - Al Jazeera |
+| 2026-12-20 22:24 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah Protest in Beirut: Thousands Rally Against Lebanon's Government - Around Prague |
+| 2026-12-20 22:15 | Israel | 通报 | Israel | 待确认 | C | Israel Becomes Flashpoint At Turning Point USA’s AmericaFest - VINnews |
+| 2026-12-20 22:09 | Iran | 通报 | Iran | 待确认 | C | Renewed Iran war would threaten region, world: Turkish FM - Türkiye Today |
+| 2026-12-20 22:00 | US | 通报 | Lebanon | 待确认 | C | Shafaq News..Hezbollah chief warns of Lebanon’s “ruin,” demands US envoy’s expulsion - شفق نيوز |
+| 2026-12-20 21:59 | Hezbollah | 通报 | Beirut | 待确认 | C | Thousands of Hezbollah supporters protest outside government HQ in Beirut - Middle East Monitor |
+| 2026-12-20 21:55 | US | 通报 | Iran | 待确认 | C | Hormuz Strait Reopened by 80% Amidst US-Iran Tensions, Rubio Says - وردنا |
+| 2026-12-20 21:30 | Iran | 通报 | Iran | 待确认 | C | Trump’s War on Iran Has Been a Predictable Fiasco - Jacobin |
+| 2026-12-20 20:59 | US | 通报 | Iran | 待确认 | C | Iran ready to use force to lift US naval blockade – commander - RT International |
+| 2026-12-20 20:58 | Iran | 通报 | Iran | 待确认 | C | Live - Iran eyes alternative export routes as parliament confirms new oil minister - Iran International |
+| 2026-12-20 20:52 | Israel | 空袭 | Israel | 待确认 | C | Israeli drone strike kills two Hezbollah operatives in southern Lebanon - JFeed |
+| 2026-12-20 20:52 | 未明确 | 通报 | Gaza | 待确认 | C | Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats - Al Jazeera |
+| 2026-12-20 20:52 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah stages largest anti-government rally yet in Beirut - Tri-City Herald |
+| 2026-12-20 20:44 | Hezbollah | 通报 | 未明确 | 待确认 | C | Hezbollah rallies in opposition to Lebanese disarmament plans - South China Morning Post |
+| 2026-12-20 20:23 | Iran | 通报 | Iran | 待确认 | C | Trump and Eisenkot: Will UNRWA Be the Price of War with Iran? - Countercurrents |
+| 2026-12-20 20:11 | Israel | 空袭 | 未明确 | 待确认 | C | IDF Strikes in the Bekaa Valley: Hezbollah’s Ongoing Efforts to Restore Its Military Capabilities - Alma Research and Education Center |
+| 2026-12-20 20:10 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah supporters rally under the slogan "In Defence of Existence" in Beirut - The Lufkin Daily News |
+| 2026-12-20 20:05 | Israel | 通报 | Iran | 待确认 | C | Eisenkot Shifts Israel Iran Strategy Toward Uranium - Peradaban.id |
+| 2026-12-20 19:59 | 未明确 | 通报 | 未明确 | 待确认 | C | Rubio says important for Trump, Eisenkot to meet quickly because ... - NewsCord |
+| 2026-12-20 19:43 | US | 通报 | 未明确 | 待确认 | C | Year Ender 2026: From US to Hormuz, how Middle East crisis spiralled through the year - News9live |
+| 2026-12-20 19:39 | Israel | 空袭 | Israel | 待确认 | C | An Israeli strike targets the area around Nabatieh in southern Lebanon, amid ongoing escalation - صوت الإمارات |
+| 2026-12-20 19:34 | US | 通报 | Iran | 设施受损 | C | As tensions escalate in the Strait of Hormuz, US and Iran both fire at ships - ABC News - Breaking News, Latest News and Videos |
+| 2026-12-20 19:34 | US | 通报 | Iran | 命中 | C | Rubio says US struck Iran fearing it would retaliate for Israeli attack - ABC News - Breaking News, Latest News and Videos |
+| 2026-12-20 19:26 | Hezbollah | 通报 | Lebanon | 待确认 | C | Weakened but not finished? Lebanon grapples with Hezbollah’s future - Al Jazeera |
+| 2026-12-20 19:11 | Israel | 空袭 | Israel | 待确认 | C | Israeli strike kills two in southern Lebanon - Naharnet |
+| 2026-12-20 19:11 | US | 通报 | Iran | 待确认 | C | Iran regime weaker, more radical after US-Israel assassination campaign: Analysts - ABC News - Breaking News, Latest News and Videos |
