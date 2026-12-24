@@ -1,40 +1,48 @@
 # 战争实况 Timeline（US / Israel / Iran / Hezbollah）
 
-更新时间（北京时间）: 2026-12-24 12:42
+更新时间（北京时间）: 2026-12-25 02:13
 
 可信度说明: A 多源交叉（官方+独立媒体） | B 单方官方声明 | C 现场初报待核实
 
 | 时间(北京时间) | 行动方 | 动作 | 地点 | 结果 | 可信度 | 事件摘要 |
 |---|---|---|---|---|---|---|
-| 2026-12-24 11:51 | US | 通报 | Iran | 待确认 | C | US To Reduce Middle East Forces After Iran War? CENTCOM Chief Delivers Major Message To Israel - The Times of India |
-| 2026-12-24 10:21 | US | 通报 | Iran | 待确认 | C | Are the US and Israel adjusting their strategies in the conflict with Iran? - Vietnam.vn |
-| 2026-12-24 09:16 | US | 通报 | Iran | 待确认 | C | Report: US blockade brings Iran's oil exports to a near standstill - Israel National News |
-| 2026-12-24 09:12 | Israel | 通报 | Iran | 待确认 | C | Trump meets Israel’s Eisenkot at Mar-a-Lago on Iran and Gaza - Daily Voice Of Asia |
-| 2026-12-24 08:32 | US | 通报 | Iran | 待确认 | C | US–Iran War: Myth and Reality; Crisis of Sustainability Amidst Fluid World Order - India Narrative |
-| 2026-12-24 07:53 | Iran | 通报 | Iran | 待确认 | C | Live - Multiple oil tankers attacked off Iraq as threats to shipping spread across the region - Iran International |
-| 2026-12-24 07:46 | Iran | 空袭 | Iran | 待确认 | C | Day 281 / Trump backs Iran strikes as Houthis target Saudi Arabia - Roya News English |
-| 2026-12-24 06:53 | Hezbollah | 通报 | Beirut | 待确认 | C | Hezbollah supporters block Beirut roads as protests ramp up - Gulf News |
-| 2026-12-24 06:14 | Israel | 通报 | Israel | 待确认 | C | Spain boycotts 2027 Eurovision contest over Israel's presence - CBC |
-| 2026-12-24 05:59 | 未明确 | 通报 | 未明确 | 待确认 | C | "Foreign conspiracy theories": Laura Loomer accuses Tucker Carlson of targeting Pete Hegseth and Marco Rubio ahead of the 2028 elections - primetimer.com |
-| 2026-12-24 05:46 | 未明确 | 通报 | Gaza | 待确认 | C | International force to deploy to Gaza by February: Board of Peace official - Al Jazeera |
-| 2026-12-24 05:43 | Israel | 通报 | Iran | 待确认 | C | Trump warns Iran to behave or face renewed military action - Israel National News |
-| 2026-12-24 05:27 | Iran | 通报 | Iran | 待确认 | C | Regime change in Iran is off the table, but that’s not all: Inside the Trump-Eisenkot meeting - Ynetnews |
-| 2026-12-24 04:32 | US | 通报 | Iran | 待确认 | C | US warplane disables Panama-flagged cargo ship Ken G in Gulf of Oman over Iran blockade - Social News XYZ |
-| 2026-12-24 04:16 | US | 通报 | 未明确 | 命中 | C | ‘Toyflation’ hits Christmas gift prices in US - Al Jazeera |
-| 2026-12-24 04:16 | Israel | 通报 | Iran | 命中 | C | Trump says no immediate plan to hit Iran after Israel talks - Luxembourg Times |
-| 2026-12-24 04:14 | Israel | 空袭 | Israel | 命中 | C | Israeli Airstrikes Hit the Bekaa , Southern Lebanon, Targeting Hezbollah Sites - Yemen Online |
-| 2026-12-24 04:03 | Iran | 通报 | Iran | 待确认 | C | U.S. attacks on Iranian figures could foreshadow next stage of war - Washington Times |
-| 2026-12-24 03:16 | Israel | 通报 | Israel | 待确认 | C | Israel Warns Lebanon Against Hezbollah Takeover, Report Says - JFeed |
-| 2026-12-24 03:13 | 未明确 | 通报 | 未明确 | 待确认 | C | Spain will boycott Eurovision for the second year in a row - Jewish Telegraphic Agency |
-| 2026-12-24 03:08 | US | 通报 | 未明确 | 待确认 | C | Eisenkot-Trump Meeting: US Reportedly Plans Mideast Drawdown - JFeed |
-| 2026-12-24 03:06 | Houthis | 通报 | 未明确 | 待确认 | C | USA reportedly deploys a 3rd aircraft carrier to West Asia; Houthis claim control of Bab-al-Mandab - DD News |
-| 2026-12-24 02:48 | Iran | 通报 | Iran | 待确认 | C | Unfinished wars, uncertain peace: Iran, Gaza and Ukraine face another turbulent year - Firstpost |
-| 2026-12-24 02:41 | US | 通报 | Iran | 待确认 | C | Pete Hegseth Summoned to Testify in Front of Congress Over Pentagon's 'Failures' Amid Iran War - RadarOnline |
-| 2026-12-24 02:06 | Israel | 空袭 | Iran | 待确认 | C | After First Meeting With Eisenkot, Trump Says No Immediate Plans to Strike Iran as Israeli PM Warns of Nuclear Breakout Risk - Algemeiner.com |
-| 2026-12-24 02:03 | Israel | 空袭 | Israel | 待确认 | C | ‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle |
-| 2026-12-24 01:33 | Israel | 空袭 | Iran | 待确认 | C | Eisenkot Meets Trump at Mar-a-Lago: Iran Strike Rumors & U.S. Aid Leverage - TV7 Israel News |
-| 2026-12-24 01:06 | US | 通报 | Israel | 待确认 | C | Amb. Michael Oren to TML: US Backing for Israel’s Ultimatum to Hamas a Key Takeaway From Trump-Eisenkot Meeting - The Media Line |
-| 2026-12-24 01:05 | Israel | 通报 | Iran | 待确认 | C | Israel’s New PM Rules Out Iran Regime Change, Insists Hamas Must Disarm - Kyiv Post |
-| 2026-12-24 00:59 | Israel | 通报 | Israel | 待确认 | C | Turning Point USA conference fosters discussion on foreign policy and Israel - The College Fix |
-| 2026-12-24 00:56 | Israel | 空袭 | Iran | 待确认 | C | Middle East conflict update for UAE residents: Trump, Iran, tanker attacks and Israel strikes - Gulf News |
-| 2026-12-24 00:47 | Israel | 通报 | Israel | 待确认 | C | Israel Threatens Military Action if Hezbollah Seizes State Institutions, Lebanese Official Says: how 8 outlets framed it - NewsCord |
+| 2026-12-25 01:25 | US | 通报 | Israel | 待确认 | C | How to Create a Stronger US-Israel Defense Partnership - The National Interest |
+| 2026-12-25 01:11 | 未明确 | 通报 | Jerusalem | 待确认 | C | Benjamin Netanyahu calls for mass anti-gov't protest amid ongoing feud with Gadi Eisenkot - The Jerusalem Post |
+| 2026-12-25 01:05 | US | 空袭 | 未明确 | 命中 | C | Two Turks rescued from Turkish-owned cargo ship hit by US strike: Reports - Türkiye Today |
+| 2026-12-25 01:04 | Israel | 通报 | Israel | 待确认 | C | Walking a Tightrope in Washington: Israel, Democrats, AIPAC & Gadi Eisenkot - TV7 Israel News |
+| 2026-12-25 01:00 | 未明确 | 通报 | 未明确 | 待确认 | C | Craig Murray: The Minab & Lamerd Atrocities - Consortium News |
+| 2026-12-24 23:42 | US | 通报 | Tehran | 待确认 | C | Iran Might Be Planning to Do the Unthinkable: Widen the War to Europe, Undersea Cables and US Data Centers, an Analyst in Tehran Says - National Security Journal |
+| 2026-12-24 23:41 | US | 通报 | Iran | 待确认 | C | Iran hides protest death toll, exploits US-Israel war to silence dissent, UN say - The Jerusalem Post |
+| 2026-12-24 23:27 | Iran | 通报 | Iran | 待确认 | C | Trump says ‘no immediate plan’ for Iran action after Eisenkot talks - Qatar Tribune |
+| 2026-12-24 23:19 | 未明确 | 通报 | Beirut | 命中 | C | Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news - WTOP News |
+| 2026-12-24 23:08 | Iran | 空袭 | Iran | 待确认 | C | Inside Netanyahu's final hours as PM: The last-minute order for a strike on Iran - The Jerusalem Post |
+| 2026-12-24 22:25 | Israel | 空袭 | Iran | 待确认 | C | Benjamin Netanyahu ordered IDF to prepare Iran strike a day before leaving office - The Jerusalem Post |
+| 2026-12-24 22:24 | Israel | 通报 | Israel | 待确认 | C | Israel orders seizure of 53 cryptocurrency wallets holding over $6M - Middle East Monitor |
+| 2026-12-24 22:22 | Iran | 通报 | Iran | 待确认 | C | 2026 Yearender: Iran: The geopolitics of survival - World - Al-Ahram Weekly - Ahram Online |
+| 2026-12-24 22:20 | US | 通报 | Iran | 待确认 | C | Iran’s IRGC Says It Downed 60th US MQ-9 Drone Near Jask: 11 outlets compared - NewsCord |
+| 2026-12-24 22:12 | Iran | 通报 | Iran | 待确认 | C | Trump Warns Iran: Act Rationally or Face Consequences - وردنا |
+| 2026-12-24 21:20 | Israel | 通报 | 未明确 | 待确认 | C | Five fronts, too few soldiers and pressure from Trump: The IDF's challenges in 2027 - Ynetnews |
+| 2026-12-24 20:58 | Iran | 通报 | Iran | 待确认 | C | Donald Trump Dropped a Big Clue the Iran War Might Be Heading Into a Cool Down Moment (For Now) - National Security Journal |
+| 2026-12-24 20:28 | US | 通报 | Iran | 待确认 | C | Expert: Eisenkot's push to reset US ties faces tests from Iran to Gaza - CGTN |
+| 2026-12-24 20:28 | 未明确 | 通报 | 未明确 | 待确认 | C | Stand up for peace this Christmas - Stop the War |
+| 2026-12-24 20:26 | Israel | 通报 | Jerusalem | 待确认 | C | 'Forget about Netanyahu': The message to Israel behind Trump's warm welcome for Eisenkot - The Jerusalem Post |
+| 2026-12-24 19:48 | 未明确 | 通报 | Lebanon | 待确认 | C | Lebanon - Debt Crisis, Economy, Politics - Britannica |
+| 2026-12-24 19:15 | Iran | 通报 | Iran | 待确认 | C | Asia Hopes Democrats Can Provide Relief From Trump’s Iran War, Tariffs: Russell - EnergyNow.com |
+| 2026-12-24 19:14 | Israel | 空袭 | Iran | 待确认 | C | Iran conflict widens as Israel strikes Lebanon after Hezbollah attacks - DD News |
+| 2026-12-24 19:10 | US | 通报 | Iran | 待确认 | C | Trump Says US Navy Acting ‘Like Pirates’ to Carry Out Naval Blockade of Iranian Ports - EnergyNow.com |
+| 2026-12-24 19:05 | US | 通报 | Iran | 待确认 | C | Explainer: US Congress backed an Iran war powers resolution. Now what? - DD News |
+| 2026-12-24 19:02 | US | 通报 | Iran | 待确认 | C | Events in the world: Fifa World Cup, Iran-US war, natural disasters and some events wey happun for 2026 - BBC |
+| 2026-12-24 19:02 | Iran | 通报 | Iran | 待确认 | C | No immediate plan for further military action in Iran, says Trump - Times of Suriname |
+| 2026-12-24 19:00 | Israel | 通报 | Iran | 待确认 | C | Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran? - South China Morning Post |
+| 2026-12-24 18:54 | US | 通报 | 未明确 | 待确认 | C | US not veering into a new, endless war, Pentagon says - DD News |
+| 2026-12-24 18:53 | 未明确 | 发射 | 未明确 | 待确认 | C | Fire near Dubai airport under control after drone attack, flights suspended - DD News |
+| 2026-12-24 18:49 | US | 通报 | Iran | 待确认 | C | Sharp escalation in US-Iran Conflict, Oil Markets and Shipping under pressure - DD News |
+| 2026-12-24 18:49 | Iran | 空袭 | Iran | 待确认 | C | Hezbollah Pauses Protests, Iran Downs Drone, Yemen Strikes Saudi Targets – Middle East News Roundup - Palestine Chronicle |
+| 2026-12-24 18:44 | Israel | 通报 | Iran | 待确认 | C | Israel’s new leader offers Trump openings on Gaza, Iran diplomacy - DD News |
+| 2026-12-24 18:43 | Israel | 通报 | Israel | 待确认 | C | At UN, Netanyahu defends Israel as delegates walk out - DD News |
+| 2026-12-24 18:34 | US | 通报 | Iran | 待确认 | C | US, Iran separately talk with mediators in latest bid to end war - DD News |
+| 2026-12-24 18:03 | 未明确 | 通报 | 未明确 | 待确认 | C | The guns may fall silent, but why could 2027 still be a year of war? - Dailyhunt |
+| 2026-12-24 17:55 | 未明确 | 通报 | Gaza | 命中 | C | Attacks hit Gaza and Saudi Arabia as Christmas celebrations start, and other Mideast news - Bozeman Daily Chronicle |
+| 2026-12-24 17:51 | US | 通报 | Iran | 待确认 | C | US presses Iraq to shut down Iranian oil smuggling - WSJ - Iran International |
+| 2026-12-24 17:39 | Israel | 通报 | Israel | 待确认 | C | Spain Pulls Out of Eurovision a Second Year Over Israel’s Presence - The Eastern Herald |
+| 2026-12-24 17:39 | 未明确 | 通报 | 未明确 | 待确认 | C | Drone warfare in the 21st century - Britannica |
