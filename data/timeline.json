@@ -1,138 +1,578 @@
 {
-  "generatedAt": "2026-12-28 12:31",
+  "generatedAt": "2026-12-29 05:55",
   "entries": [
     {
-      "time": "2026-12-28 12:20",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says - Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDE3QnZsVU1feUdILWJmUi1tS04wQzBpLTlCSFUwRDVhZ3RZYmR0c0ViNS1GZXBacGpYSWpBRmJHeHdMWjFVa3hPX2pvRHBOa18xb0g3d0o5ZTg4c190dXZUVWdaQTFBS1JKSnM5cTMybzZTRFpWbVA0bFRrVXNjWF9MYkw0OERTWEtZeG03cEZzNFZJUVpXWjZPVG9EZEUyckY3a1Y3RzNMd3dRMVRJMGtlWW1HbFg1SG5XY0pYYw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 12:08",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel Kills Hezbollah Military Chief in Strike Near Beirut - The SOFX Report",
-      "sources": [
-        "The SOFX Report"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNck9qajltTkdlWlI5Mk53OF9yb2hXV1pHZjFMUHdjT1ZNcUM2aXVVSktWR3A5azZpRXpnUDZPMC00TVdKUTEyMHVsM0ZaMFpkRnljbnJyeVFDdldyWTZiS3BkTGZkdGYzQVQ1UmhMNkVDN3J6ZldkWWhVblZWRXF1cXQ3SkRjTUFQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 12:01",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Analysis • The key to dismantling Hezbollah lies in Beirut, not more Israeli assassinations - Haaretz",
-      "sources": [
-        "Haaretz"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbGJKNEktRUtkOU5LdGo4MW5VTFlzb3prUml2dnFHVS1ocWtCR0JGcGZhUU10TF92ZE5zYWtuTm9pZzVFUHBTQ2NsNS10RmxRNkp6WEptT1hFdkRCazlHVWpFRXZZNzNxNU9MNzZDTHBrRVViWXZFUUdIMXpCUWloMlNwM1VhMmtjbk1FbjJuUnVOUWRUY0xjX3hZLTl0UWJpSjVpN3Rod2pYWkcxN1FEcEtWYklub09sWlU0Nk5OVFZoWHpBbXNVUVdxSHhheDZXUG8tNzQwUU56cVUyekc0M0lMRkhsRmRHR19SZnB0aDAzZmpqemdzcUZnRGpCSUo3NzJ5b0lEMUZFTzZnZGZNSGE3ei12YjhYTHJ1bkF3MUFQbUdIdHpJ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 11:52",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Lebanon Condemns Israeli Strikes as Hezbollah Pauses Beirut Airport Blockade - Around Prague",
-      "sources": [
-        "Around Prague"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbko0b1pKUExhOW9FQzRYc2VvRXNXOEtVNW43NUxoeXNIaFZjckV3VWF3RDBvUWpwNmw5d2RnUUpuSFhVdFhLTU1KZkVmZU1kMWhIaEMzczlVakFpeHdVZTk1aDhlVVNraDltWjUwQy10RmJfamNQVWZIRm1FZzFPdW9veThzMEdCcFUxbHRmOFFoZjR6VXJfQkd4WUd5ZE9oU1lVeTJBYjNReDRSX0xBTWtjRmo?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 11:37",
-      "actor": "Israel",
-      "action": "发射",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "sources": [
-        "Reuters",
-        "The Standard (HK)"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM3ZaZEFqSGFQQVRVVm9mbGVRbmdfZVFNQS14M2FQMkxMUlM1SEFSbVhiYU1sMjhhYjg5YW9Fc0wtQ1UyNGxBR0RXcTJuWkp4c3RFTkFmdnRQbHFmZG5FSnZnd0FoVk1STnd1NlZNTjRRUDhHTkFrbjdQQnF1SjJQVWlia2hjQVFPR0FadUtqdEhEdWtQY0JCYTRlbklncUJwVmNScmFwWHJSdy1KZU90c1h5RjBocllUbzJXVVBOcE94YTFEMmtLQWVTWlplZlp3bnFmRkVDR1VKb2hvOHc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 11:26",
+      "time": "2026-12-29 05:53",
       "actor": "Israel",
       "action": "空袭",
       "place": "Israel",
       "result": "伤亡",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Hundreds mourn Hezbollah commander killed in Israeli strike - Reuters",
+      "headline": "Funeral Held for Hezbollah Commander Killed in Israeli Strike - BBC",
       "sources": [
-        "Reuters"
+        "BBC"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkRha2d2YkdLTXpaMnl1MHVDQzBldGNPNVF5Z0hrTWRPOGlFODhyRzZSZDFaLWIwVU5tRk91dGxDYzRLemFKNGtOYUZvYndLYW1ZYjJLNmlyUGRYNkJNUThZemR4Vms?oc=5"
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRExkMHQ4M1htTUtxTUIyb2FGb0haaGJfTWNCLWpoOGlzRWNDeUdKSDU1bTYwRC1lYWwwZTM3aTQ5bWxjNnhsMTNmcGxQTG9mYnZyVmFjc3g1QWpySmlaNHV2TVNZU0dTVWxDN2s3ZkM1WVNGbEtEbk9NdUx1Vk83cnd6OW54eFc4di02cDNodmJJZzYydFZhVXJoS3hROE5QSFgwdnprQkR0RWd2aEE?oc=5"
       ]
     },
     {
-      "time": "2026-12-28 11:16",
-      "actor": "Hezbollah",
+      "time": "2026-12-29 05:32",
+      "actor": "US",
       "action": "通报",
-      "place": "Beirut",
+      "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says - Yahoo News Singapore",
+      "headline": "US Attacks On Cuba Must Be Condemned, Time To End AUKUS - Mirage News",
       "sources": [
-        "Yahoo News Singapore"
+        "Mirage News"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHU5dXE2UlYxNEhhN1VvVlp4bkVvaHVHcUFlcXpsdHJJUHZoZENtUVlhMnlqVElUMG04TERWeG9OdTI0a2lvWi1WZTBqZnlmajhGSWFUc2dsd3g4MU9ZMTF3b3BVZG4xTGxkSS1wci1qc2NEMnh3dl9URzlKMzdtWVl6elVWdw?oc=5"
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWNNTjdKbFl3ZU1Uc1duMUEweF83OEozVnhIRmRYSU1NUE1fZjc3SDg0dENZNHIyVk1ucV8wbFBLeWtCOVRDNWt3Tm5NT3VQMkxkOGQ3eTFaUjZlNWpPNkZuZ3Frem5vVEhRUTdkYkF5cWlka2pPZlBscXVHWm4zYzdaNnRDa1k?oc=5"
       ]
     },
     {
-      "time": "2026-12-28 11:14",
+      "time": "2026-12-29 05:31",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Lebanon must not be held hostage by Hezbollah or Israel - The National",
+      "headline": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen - Ynetnews",
+      "sources": [
+        "Ynetnews"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6UHc1X053MTRYNWVfclAzR1I0M2k1YmZ6ZDBYOXpJSkxONFVsS1ZTZnE2bEZFS2ZtczFjel9FRzlaMUg3MkdHMEJ6OVRaMWtONklnMDN3?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 04:15",
+      "actor": "Hezbollah",
+      "action": "空袭",
+      "place": "Lebanon",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Eisenkot’s dual strategy in Lebanon: Strike Hezbollah, advance diplomacy - Al-Monitor",
+      "sources": [
+        "Al-Monitor"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUN2OXVFWnhqNUxaUTdfZjRrYnRUbG5sQ3RYdThTMVNwMFduR3ZzejFmeGl1UTNKWmN3TVVlMHczWFppNlNMSHJlandiVjgwX3JNTXpGV0RPdFdFS1YyOUNiUkJHd1FGMUFJWF84ZkpwX1R1cmhTVXdVVHk5T2tyTmlidGw2UlFRVEJESGxEenJGVTdXRE5oNDdLWjRXeUdDZHhBcGZYQWlYVGJ2dXNLMw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 04:09",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Explainer: What's behind Israel's latest strikes in Lebanon and Gaza? - Xinhua",
+      "sources": [
+        "Xinhua",
+        "Xinhua"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PNGtPUkI5Um1ZQkYzUl9OMkdfYnFRQk1nR2NKdHNncDUtM2V5ZmJOejFiRXpOTmxtbi0zZjVqOUtWOF83dklFZ0JIT2tWc2dPaUlpbFYwbzNpYi14WXVyZzY0cGRlbVV5VU5NUFNIaVdTbG5xTVBNRWZJYW4?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PNGtPUkI5Um1ZQkYzUl9OMkdfYnFRQk1nR2NKdHNncDUtM2V5ZmJOejFiRXpOTmxtbi0zZjVqOUtWOF83dklFZ0JIT2tWc2dPaUlpbFYwbzNpYi14WXVyZzY0cGRlbVV5VU5NUFNIaVdTbG5xTVBNRWZJYW4?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 03:57",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump's overseas military interventions - Region - World - Ahram Online",
+      "sources": [
+        "Ahram Online"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtRVFLS3A0cmhHWlVvNlg5WTlmbTZPVmtfcU5fM1haTnRVSE02QjQ0X1g1S25XMUIydHl0Sy1KaTRWUXVqYUVmQUwxWmVXLWxKOXd0TGZsNDI?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 03:44",
+      "actor": "未明确",
+      "action": "空袭",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Here's what to know about U.S. military strikes on Cuba - The Tribune-Democrat",
+      "sources": [
+        "The Tribune-Democrat",
+        "The Tribune-Democrat"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRnZ2MkhJZF9Vd3kwWktfVmY5WkpKT2EwdkxPeTJETVVSc0p5cnViNWtOZ0xCd2kzTUxJeWtRMGVodThKZi1RdjJVUTIxNUIxUVJpTEFweWRsR2djdVFhclNtUzlMcURlZm5BZmhrOWZORUhoX3lYS2hXQjZ2NkZmY0hDTFhMNjlWbGhXOUx4Mi1semxFZGNBcDk4WVdLN2pFWU9DUlhRWHQ0OGlmTUxKSVRjOWlwNzE0NXNHZzhnbmhXR21FMkpLZERB?oc=5",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHpsQTlqTmdOa3FUd3VzOGRGZTJjaWFrclg1OGhKS056UjJLT3prZ0xJemFpTzZSNjJuNXZFbm9DN2E0RnQ3Yzd0cW8wcVNtSXlZTlNPbktxalRhTkJQNGIyRHZpYW9CWklSb0I2dm12TlY0cE1vY29EdEdWUnYxcVZCX05jNTRWS1Y5RV9HZXhMc2FtOTlyUzJnal82bWMwa0diM2JieVAtbm5FUEdaeWM2OXpXUWpGM0pZTUdwZWthVUZ4LWhyelE2WDJJQjBpVEpNTnJETWtvSjZG?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 03:37",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel Killed Hezbollah’s Chief of Staff, Now Lebanon Must Decide Who Controls the Guns - Middle East Forum",
+      "sources": [
+        "Middle East Forum"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2JudHh4dkd4R3FNcVc4SS0yVFllenk4bUUzakF4SmFoLWZVZ21NTkVQZ1VuUUM1bGkwSDRJdjl3anBGdzlLUzdQaWlCeEY5M0dmQkRPM3F3dzg4UW1iZFNPMFNCRjZKQXdVdVI5TzBaQ194U1B2N1U4Q25OZkVuSWNaTjlrRGdPbUwyazNKTUVOdVRLR0o4blBmOE1tSFVCVDdaVzhseWNaWXNVc1ZQR2xKT3QzNWxiSGxPSA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 03:16",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran says US message on talks is not a formal letter - Gulf News",
+      "sources": [
+        "Gulf News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0NXUnRpb2FobDVncXBOWjlKV19lazBfQlhGTF9kWHVIYVJUUHVzbEdsZnpYZDd4RXJIMFB5Z2xScXJyaml3SThkYUg0eFhrR2xpVHJ5cWZXcmJmdEF2eFBlLWljR0UxWWRfRC1LWWJSTGlLelpMUjhkUnNCRDhnMmxBX2psTzNpUGJTRTZoQ01BZVJHMFFYQXdkM1LSAa8BQVVfeXFMT0J1elhwM01CT0NEX3hmQWY5aTlXTTcybEpiWGE0ZHdLNzJyRGpUaDVFMmlmTlpxXzdfRks2ZTdVcmRnczNTNGdjZUJILVhJMHpxd0RIU0ttMGdudUwxTXVwdkM3WnpKa2dxd2YxSi1ua0NZdVVRUm1meW1WSHp2bFZTTEMwcTd4Z2ZCZURheFNTT1hWT29yVXhaMkplZUVwbkViVGdiWnNhRVZHOTVWaw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 03:10",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Funeral held in Beirut for Hezbollah commander Bilal Abu Issa after Israeli strike - The Business Standard",
+      "sources": [
+        "The Business Standard"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkNNWVlraEZrdElHbHdGVDYyLUVNa29CUjlNUTVqVDYwaVk5cGxrYXQtNUY5czhKd2swTkZGb3FSQTAwRGlsQjhfb0diT2NSb3BJUThOdHBqZ19uUjhjNGZXRzRjSXBQMGpJaThOUGRNN1M4SGxPdWxLYVhsaW9hZnFvLU9jZFpfMHlNd3NZWkhhNll5TXhnYVJWMWxCTXNUTFZCZWxQSFVzNHhmOEt0SDVDNUk?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 02:54",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Questions remain after Lebanese Army denies Israeli claims over its strikes on Strike on Nabi Sheet - L'Orient Today",
+      "sources": [
+        "L'Orient Today",
+        "L'Orient Today"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRVpjWWY4OGpiREVnTnJkUVNwdkdqRHg4bkwyUHBaSlI4SGhZRF9PMFJPN3lVcWZJaVA2SU5tQ1VZTGlnRS1vSFUzbEY2cVVxcURZQTFMbVB1bFd6aXFNUW5yaXB6bm9SWkxCU0h3enZPbDVDWDh0TFBTcV9hQS0zYWR4SU1CUFAwampVMUxjNWpNUmJfTUg4X2JJVFFnNURseDF6SGNfS1VXVW1DTVlhRDlJcXNkWHRkSm9DTFpEYUNxcndWQjFnYkhvSDJCdmM1ci1PNTNWUVRzQUJJV0c0U0lPb0t5Tkk?oc=5",
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFM5Zk14YzY4TTV6b1d1UHExYV9TOFQzSHNCRVlpVldEcUZGVnRLVkJueFNGS3dhZXBlRVUwQVpBaDhpWTQ0bU13aWV2UndReVo3eF92SW5FQzR5NVpWNUt5Mm9vTEJ3NmlvektvRC1jb28wdUVjT3FUOTBCd0UtbF9KYnRTZWVyNHo0QjZwNFZvbmJsWUI4VGZkOUlpZnJpclYzcUFMVnkxeFgzZDg1dDFBSEJDSDNCMzJ3MHZ1Y3prb2c3T1RfWnlxbVlnb3JIeGRxWWx0anVFUQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 02:02",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "命中",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Cuban envoy suggests US struck Havana to offset alleged setbacks in Iran - Israel National News",
+      "sources": [
+        "Israel National News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPRWh0WmpOUnd5cFJVdW5odW5hX1pWeThpZmliSzF6ZzZmQlZSSm4tWE1CM1NaZ3FpdnFoZ1AtNF9ObnR2VDdYT2dBRHV1NHV2cS1td1h0M2xWQQ?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 01:46",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel Bombs Eastern Lebanon After Assassinating Hezbollah Commander Near Beirut - Democracy Now!",
+      "sources": [
+        "Democracy Now!"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcGN5MDZfNWVIVlJGb1dkNVM1SVpvVW1vbkp4Y2h6ODY4Z1dweHBpLUd4MHNZLWp6MmFGUDc4UVpSVVlDODBOSlMtTUhCRFNsRllHbzZMNFk0TGRzaTVOX19rbXhzeEw2NktlR1ZLaTAyWEFXdmRFVUNkdmJ6MXR3dnZvY2RtOTRDeGR5bTQ3XzZwb2N3MDI2ZGtlbjJkN3JZNkUtNTJRc29vSVVXVndEUUJsN19TQlZ3b1pUdENLU3dqSEpuZ2k3bzJn?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 01:36",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Iran live updates: Hezbollah confirms death of its chief of staff in Israeli strike - Yahoo",
+      "sources": [
+        "Yahoo"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 01:36",
+      "actor": "Hezbollah",
+      "action": "空袭",
+      "place": "未明确",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Trump says he ‘likes’ strike that killed Hezbollah chief - The Jewish Chronicle",
+      "sources": [
+        "The Jewish Chronicle"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUExnTjdVM3BicV9oa2NzY3BrZVBuQWo0WUNMMVlfT2ZycEp6bTlWTldNNl9Fck9hcENOVTlSdXNObjZZbjFCM3NWS2E3T3BQYklsM2xEaHJpdFVOdG5UOGdjZHBwaUtqajVoNEN0V1oyQ0FuU01wUDlUQW9OWjMzV0tYR3FFako3T3E1bXlfYUluT3QzVUZ0Zkt3?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 01:14",
+      "actor": "Israel",
+      "action": "发射",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Why Israel launched new strikes on Hezbollah targets in Lebanon - DW.com",
+      "sources": [
+        "DW.com"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVRKWHFQN0xnZGpfNkQyT3BNOTdtQmh0RDMxMkU2anlJTWN6MnhaYW51M1VaaTE0RzhEeDBfaTZfZDZ4UG9ab2o5WG5vRU5jREhzMEVObm5jR3hsek55VWREYjZDcEFfUllzQU1RVUtmd0dyazI5cFV6YmVsTC1wdjhUdGx4WUJWd0tDSjhFMXItT3dEZnpwRFBVN0lkWUhBRVE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:58",
+      "actor": "Iran",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Classified U.S. Air Force Study Exposes Major Iran War Failures - Warns Forces Far From Ready to Face China - Military Watch Magazine",
+      "sources": [
+        "Military Watch Magazine"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHdFVmk5MktOSS1iZEFUUjNLUnByMzFtWF9xekFRYTZXRG5ydlVZWnRKREZIdWlGalJFNTNYNjFPdXRaMC1kS1RweUV2ZmowZFg2WUh2VDR6SUtKVG5qOXlGSnZkLV9YalVmMWZ4eERRLTFfQ1dUVjNmU3pxSkFNZkJEcEQ1Umx5anVxUmNWeTZFanJ3TEhYYm83bXRKOWdmek5YMjdn?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:51",
+      "actor": "US",
+      "action": "空袭",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "From Africa to Latin America, Trump has ordered US military strikes in 9 countries since returning to office - Business Insider Africa",
+      "sources": [
+        "Business Insider Africa"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSE56c29xaDB4WVpHQWcwLVR5azJlXzhxZlBQOUthVERmd1JLTEZSWjZXYURTMkFqRTJ2VVZZZlNnWDNJbUhxWkN6ZWdXTmdnbDFwcUgzZTJGZm41NGJQT2tXMW9SUU1DUHBNSHMxM2hhUTI1STZWeG81TWY0SVBqMmdrZXk3N0s2MGc3RVBpUXlSZ3FtalpPdzdIOERZQ1BNeWVmNUhvbGNsOUJSdVRKYlZfQ2dIRzA0ODdJb2EyVXc3OTNxQWs2RHBwUVNSdUcwMGRIaA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:51",
+      "actor": "Hezbollah",
+      "action": "通报",
+      "place": "Beirut",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Beirut prepares for renewed Hezbollah protests after turbulent weekend - The National",
       "sources": [
         "The National"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2J6a0g3NW8zSG9WcVpyNnpubVhWMkpudUV4eHFVejZRRE0xN2pDelUzVldpZ1IySTZuc0taSW1YY1gxNFVUVHFwN3dQWFgyNlJ5d1RjVFNQcVlMMmV6RFQ3VnJRT1lYNjVwUjlnemtNOHRfX29kVlYtRmxYRkdOc3huVlJnbFZhQjZBX0dzN05vWVdGQXhKRg?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjlwNElaa0o2SmpqWUFEMENtMnE4ZS01OWdfQzAxRDBOS09MYlN6aXNXQURTOGFvcU5tVmp5Z2VNbXdJNVRJMjlPcTA2UGE2QXNXd183RXBkaWowZGU5ZWpRRC11YnpzaUFfSEJOdzRnQk1EYnE2VFJOd3JwSzdHOEFldE5rUk5HWWEzcVEtSFZVWlRXNUE5VWs0SmNvR2Q5Sng3S3VKLW8zblFvWWx0NlIyM1ZLRDF1enR5R3I4UGk2Zw?oc=5"
       ]
     },
     {
-      "time": "2026-12-28 11:13",
+      "time": "2026-12-29 00:51",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Lebanon army, Hezbollah say factory fire caused Beirut blasts, Israel denies strike - Yahoo",
+      "sources": [
+        "Yahoo"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGFNV0JuZ3Zjb0RJZ25hUlJMT0RZU3d1WFZfY1JUc08wdUNROGhTMndBSlJ3YkhtRmp3RXRSbEFvOGlSMk1CYTA4YUFmVkd3UlRnaUxDTFhwc1ZBQnpBTDAxOHZvM1N3MC0xZW9mSGR5N0d3VUJ1c0xlQW4zQzJvRFpTeWR3ak1QaENtcXQ1dkVONV9EQ1BR?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:48",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US Vice President Vance sent secret letter to Iran asking for direct talks 'to avoid escalation’ - All Israel News",
+      "sources": [
+        "All Israel News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEl3a2JjeGpMejhRT3ZRSkVicndkQXlmRF9yc0lhdjRXMWVJc3hRN0ZTSWQwWUxJMkMwWG5wNXUtd0hEWkJrZ1YzcEl6VHc1RVB2elBTX0EzeGRoNm03QlJqVkRZMkxkOVZteF8zNmZTc01mVzgyaTdvRlVhZzBJOFRXMnJQRm5vdzREM050enlTNmJtQzNIQzM3TXE3ZU1MOUhRQVBEUW4?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:47",
+      "actor": "US",
+      "action": "空袭",
+      "place": "Tehran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "From Tehran to Havana, US strikes highlight Iran's expanding military influence - The Jerusalem Post",
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE84amo4VFhzUzRuaVpuUElTWEp6NlNYNFRkYWdmemszVU53dU1HNm1XS2NQaHRKOV9pbWJmcThXVlZWYVNCU0lZU3M2bUE1ZG0tUDRUSjV2NERWY0FfTWZwdG1DdnB6UGFGcGc?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:40",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel’s Post-Netanyahu Government Shows No Sign of Easing Military Pressure on Hezbollah, Hamas - Algemeiner.com",
+      "sources": [
+        "Algemeiner.com"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFFLWk5pSU5kZ0IyQWM2VURmSzByUlNfWFFRcU5hYkdSWENRbHprOUxhcFVMTV9DM1QzbUpCaEs4UjhTQTQxYzFmOWFCV3k1UmxOOXVmZUdINXRoZXlrX1BzU3ZmMUp6UnRNRVNRLVpUS2VsVjZ4ejhrc2VuWXFqR2lDRlhYR3cxVnE4YzB1V2Zic1UwUGZnVVhWckJMUzhrN1hZbjBDeW55NG1HVWtkQXdNSXo2SkJ4MmRVNE8yejRQSzc3a3c?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:34",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel's killing of Hezbollah's military chief deepens tensions with Lebanon and Iran - Latin Times",
+      "sources": [
+        "Latin Times",
+        "Latin Times"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQVF0UVJsWHNBc1pOTHNXaThRR0xJdk93LVFWNndLWGpjUXV1eE0xZzgteTVKci0tbWRqSGxOak40WG4taDJUUlZyVW9Xc0pmNHNib0E0SFJOV19HOXN2b1BINlNHSzVManFXdVRFYTVnbEtLbmtkX3kzQzJKVVU?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQVF0UVJsWHNBc1pOTHNXaThRR0xJdk93LVFWNndLWGpjUXV1eE0xZzgteTVKci0tbWRqSGxOak40WG4taDJUUlZyVW9Xc0pmNHNib0E0SFJOV19HOXN2b1BINlNHSzVManFXdVRFYTVnbEtLbmtkX3kzQzJKVVU?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:26",
+      "actor": "未明确",
+      "action": "拦截",
+      "place": "未明确",
+      "result": "拦截",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "RAND Corporation report reveals why Kuwait shot down three USAF F-15Es - Aviacionline",
+      "sources": [
+        "Aviacionline"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ1Y1ZjZmenFXOWlWT3BoQVloeHloNjY1dVpQdWt4TTRIRmEwTkp3TFlpeUExNTcxTVF5alJYNkgzaTZGMXMwZzVEbS1CaDVJd0ZTek9QT2VPVFB5dGw4MWhZOGpFdkVtRTNiVWYwSnZOdThQYV9FdzRwZVJwc0pHY2x5OEtoWEhRRjI3M1loQzdLU1Rnb0NNeDVqNzd1MkFQXzJCbjJ6Sk1wVWdlSUU1cVRHcE9lWGJ2TzJjcjFIVWlmT2FXTE9ELTFmTU8zd0E3VXVXeERjdkVnbWg1Q1JUcW9XRlhyNHR2dlI4?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:19",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israeli Strike Kills Hezbollah Military Chief Near Beirut, Putting Aoun in a Tighter Vice - Latin Times",
+      "sources": [
+        "Latin Times"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0VfdWdLRERvcUZ6ejVpSmhyZUZCdFdQQzRLNjd6cXJyRXRDeGk0ejFOcWFneUpsVzRqQzZPRFRhYVNUQ0c1MHBzaDFHXzc0eE9YNU9XYmtFUHJZZzRmOWlVQUhXYmVVUE5Gd3FjYzZTOVhXelF1OW5jLWhfSlladDZqUHZYOEZyaFE?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:05",
+      "actor": "未明确",
+      "action": "空袭",
+      "place": "Yemen",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "12 killed in airstrike at Yemeni market, and other Mideast news - The Tribune-Democrat",
+      "sources": [
+        "The Tribune-Democrat"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMllOMGZKUEdzbjl1YmJmZHJxWEhtZ2l3RFg3WDhyOGVlU2NNdjBadGxyaWhoeWIxSlY2RWpCbjllUVlnMEVTYk01VDJLZWlEQ2NyNGJXU3pQMTFVeTczUzNPY3BOVXZpRDRNc180b3VTeV9BT25nMGJkUVZ4SFdrWnlZS3dqcnd1cDRGWDN0bHhHc0c2amMzcGdCRzl5Ni16NlkwMVByaWxFblE2OWVtRUttdWpwd0lKeUQ5M0t6UERrSmRrZTM0Q3Fodk9uYzFHcE9sd283U25CNmRFU3N4MHBFQklfSEp3?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:04",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Regional shifts across Syria, Iraq, IMEC - TV7 Israel News",
+      "sources": [
+        "TV7 Israel News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XRlZxOWhOV1hQakRITjRldFRaVHZGdUZEWDl6TFRuaVI2dzFXSEJ3Q2dNZHZLVVdTcEhOOGVnYnlwNVUtS1ZLWklCMVZvRE85YUdIbVg1NjBNUGlJaUN2bFp2bW1OUWlxZGFJREVTLWFVdWNlTERr?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-29 00:00",
+      "actor": "Hezbollah",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Assassination not helpful for stability: Hezbollah - Taipei Times",
+      "sources": [
+        "Taipei Times"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uQnVtRTh6S0RrTlFGLWZKTkhGQjFKRzJicndmck5HdUEySnE1SjkzdXlueUdic3V3Ym9KU2RQV3RtcExUWnB5N0lqWlA1bkxnWEItOU5pS2pVOVpNUVNxN3FvYUVxdy1ZNG54TnIyYW44N09ocVRjUw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:33",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Awoken by the sounds of explosions, Cubans fear what will come next after U.S. attack on Havana - The Tribune-Democrat",
+      "sources": [
+        "The Tribune-Democrat",
+        "The Tribune-Democrat"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEpQZjkzOU42Tlk4aWRERXB4WGVmNDZkZEtnM2F1cjJ4N0xieGlCS0d6UmxZV09oZlNRejVXd0pQbVlrTVVWbWtCTmdnalFKTU9VM01wZGw1WkN2Y1Q3RzBXempkNUIwVjNpVDEzMzdKcWJZczVDdjlZNzdCWUpJQ3FjalVBcXQzbTJMQmxpeVZfZGNXbzhuYjVRcWNfbG5iMmpzN3ZGRWNNaEF2SktKT054RnVfVGUzZXNXVWZtU1ZmRnYtS2R6OUhRVXhuUk1nY3FfU3YxTlk2WkxXX2NhY1hOQUtsQzFvMUtz?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEpQZjkzOU42Tlk4aWRERXB4WGVmNDZkZEtnM2F1cjJ4N0xieGlCS0d6UmxZV09oZlNRejVXd0pQbVlrTVVWbWtCTmdnalFKTU9VM01wZGw1WkN2Y1Q3RzBXempkNUIwVjNpVDEzMzdKcWJZczVDdjlZNzdCWUpJQ3FjalVBcXQzbTJMQmxpeVZfZGNXbzhuYjVRcWNfbG5iMmpzN3ZGRWNNaEF2SktKT054RnVfVGUzZXNXVWZtU1ZmRnYtS2R6OUhRVXhuUk1nY3FfU3YxTlk2WkxXX2NhY1hOQUtsQzFvMUtz?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:32",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "US F-16 Crashes Near Iran, Pilot Rescued In Drone Boat Mission - LEADERSHIP Newspapers",
+      "sources": [
+        "LEADERSHIP Newspapers"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWXVwdVJnMC1qX1FyWjVyMHZzR1BlV205ZjFXOVRBekJFSmp2WWtoR2lTa3RLYUxqMXpfNkk3bTY3REt1cGVEYUhacEdfM0V6Y1VZR3VIQktvMGhGTTAwM2UzQzJnRzdJcGVYclNZOXRMQUFwcFFQM2JpX0FLLTVTSkxIUlNtOG1oM0FBNg?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:27",
+      "actor": "Israel",
+      "action": "通报",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Israel set to allocate quarter of state budget to military as war costs threaten tax hikes - Middle East Monitor",
+      "sources": [
+        "Middle East Monitor"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN0YzbGZETVpFaXZBTlh4UXI3ZkZzT1VtOGJkdmlXai1HYTlVY3o3X3gzcGEtLXZxQ2pzZnE3MG02RnE2RHpmLXAxUjVCVkg5Um9Tb2ZMUWhxWlRTZl9leGtlY1ZTdjJiaS1CUVR3TjVWYmEyX0ZmRmNOWUY3ZUJiYm9TR0lSY2dTQTRFdWg1UHVIajNZVU12T3N3SHdxcTI5Nl9IM0FuMEVMT1Rva1c4X3JjbEhqb0ctWldwQm5GSUZqMFdncFJ1UXYxM3Y4X0HSAdQBQVVfeXFMUG1TNW1QbEtDM1o0MHpnbWpHc3RPMWpYbVE1c1B5MVgwTlJMZS01WnhKMG14aXlHR3EyZzNOTjh6Y1hTNU1LU21yaGtRRXI0eHp4cENFX3MxZG9NREU0cXlRVlpXMlhhTWhfaS0zWnUtVGpxS2hINktRZVdXZXNXeHlRdTBtdS1DdDZOd3RVREFKVmtVcmtnM1F4bXQ3YUhLY2JaZXYzVFVlaldmMDIzaXF1eUpUdkpycE82UWlQMXBNVjhyUDhCVmtBbmd1SUpxdnhLU2c?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:24",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths - Drop Site News",
+      "sources": [
+        "Drop Site News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTC10dWJkaHZGVUwyZHNVZmEyajBLWk85c09LdlNBcjQ2Z3dJSFMxdTgwSnVjeGM5bGVTQVZaOVZhLV9RbG56bE9SZGZKU3VCWU9nUFZKUGJyTl9Cc2tlTlFHcE42Mm14R09YZ2lQdTUyX3RYazI0NVROVHc4NU5DNUtJUTU4RnRZa1ZXVnV6Zi1qRjlFWjRaaTRJMlFLWUMtaTZmdlRKNTBkdw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:19",
+      "actor": "Israel",
+      "action": "空袭",
+      "place": "Israel",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says - Ada Derana",
+      "sources": [
+        "Ada Derana"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QMEJ5ZHNNclo4eEVLYmxvUnN3dHJxR2lZNkJ1SzBvTnlvVTZzNFdiVG1JMjg1OVhmZlJWbkpJdzFWeDd0VkJz?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:07",
+      "actor": "未明确",
+      "action": "通报",
+      "place": "未明确",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Farmers Question High Flour Prices, Demand Rs 500 Sugarcane Rate - Aaj News - Aaj English TV",
+      "sources": [
+        "Aaj English TV"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzY1YXJBQUkwTjJTMTJRTHA4VFVqUEh5VnEtMWpQVWZqRGV2UHFhMXRFclVRWm5PUDc2M0xTeHBBVHNTOVNaamUwVElyUGw1bEEzVDN6THRrUVBRaVFHWk9DRS1kX2RMRjgxdmN2RlR6RzYzUWZmNHhWakpUY09uQUpvbkF4N1ZKX3FIMFl5NlY2T2thaGZqaEZiUHJWNC1IdEs4QXc0cjl3bzZhYmdn0gFTQVVfeXFMUFpUTFl6ZzBKU0NHTmxUaGJLVzRXRUdSYlNsWDcxNDF0OTdMN1lWVXFxZHU1akhFZWswZ1pad21rQXMxeE9henZjeTM0Tl84WC1nSHM?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 23:03",
       "actor": "Israel",
       "action": "通报",
       "place": "Iran",
@@ -148,503 +588,69 @@
       ]
     },
     {
-      "time": "2026-12-28 11:09",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah supporters mourn military chief killed in Israeli strike - CNN",
-      "sources": [
-        "CNN"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTVRWRlZZdlk4djhvazJMYWF1WjlUTU42ZHJ1Z21DcURETGhsWHVjYVpNOERoNnBTSkdLc1hkTEhfcDZPZVJoSmJOQVFtQV9PNzgtUFpEeDdzNHE4a3dmYWx5bTZJZmVkLU9VMnlrLV94RXBnaHhRMFZzdFdnUXNKZ1U3UmMwYm9PRWpZSDdNMzZuNFE1ODNLWUlzOHVWUnhzRElFelNiY1hjQ2hFLWlPa0o0QnZ6aEVTVURDRXFXQVctemZHN3lsUC1lUzMtTXl0Z0Rvby1XUjNZaVdxTU52c2M3cGd0QUE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 10:55",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Beirut Explosions: What We Know About the Blasts in Hezbollah’s Southern Suburbs - Around Prague",
-      "sources": [
-        "Around Prague"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUtTTTVrYnRzaXRsY0NOLVJPMmhjTWRZX0JwVUl3VDdtTF84bnBacVlDQU9pSFI4dGNRM3JRUXVIa0hJRFFIblllYkdSMEM3TEdiWUg3Znp3Uk8yWVJMcTVZVG5RRTlZbGtIbkQzZTI0b2puSGYwT0NacVpCT3E1Y1B0RGN2ZXEzZHVxNEpqREUyUllBZ3Y1MVJZZ3VaZWFzakdsUzQ0Y3NaUlVjRlM1TG5TZUd5NHc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 10:37",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah's second-most influential leader was buried in Beirut – the group warns of a new escalation - Українські Національні Новини (УНН)",
-      "sources": [
-        "Українські Національні Новини (УНН)"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWFprQU5DRld5TUNyZTNqVUhUNlNoYTMxSzFUblBUejNTQVZuNmtrQ2dQRXdVcy10UlpDTFlQUzgzbUtNUVEwekZqbWczRE5Pd2Q1RmVxc3daLWJlcWhCTXVwUm9uYnZUdHZCbzVmMUJkbE1wMkhHbXpGMFhNUjRlQzBzZHZBcHFPSFpJUHFmU1gwTUxHQ0FLTmhNM2w3YVFkMDFaWHdyZWpSams0OUNiaDZrYUVQUWtOUVg0enhR0gG8AUFVX3lxTE1YZVhKeFJrZmkwVkNzaGNMVy1nTm1DOXNiaUFNZnhoTzJ6N2kzU0VVVk9DbC10Y1dWdkF1Z3o2N0sxZVJYMGl2dTl1T1dWdWxfS0pLVUVIOGRiOHVHbUpRRWlFeDhIOFFRUUYtOHphY2s4WllJTlo4WGI4THkyY3YzUFNYSDFmSU11UHhVRGNaYmVtMFpobzloVldsMERIN2lEUjEzal9ZQ1lmd1I3dW1Ud1RXa0dYc1NLelBZ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 10:37",
+      "time": "2026-12-28 22:53",
       "actor": "Israel",
       "action": "通报",
       "place": "Israel",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel Kills Hezbollah Military Chief Bilal Abu Issa. Could His Death Make Hezbollah Harder to Disarm? - Open Magazine",
+      "headline": "Palestinian Death Toll From the Israel-Hamas War Has Reached 75,000, Gaza’s Health Ministry Says - Military.com",
       "sources": [
-        "Open Magazine"
+        "Military.com"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWjJ1NmxEeWpveFZSUzJBTTczeEstMXc3MmkzZVV3OTlFbmdhNm1GcGRZTFdNUjBmU1lCSEExYUR6Yi1yeHBBLVQtWHRLazJ4R1VhUDMyemV1LXhUMl9RRUxwVlBXS1FndDlhNzFpejA2UjhLYlQwMHExTkx1ajJ5RW9rQTFGWWl3aVlid3dmeGN6SDk5VVlxZmR6dlFZUVNfaUN5aE44dklST3hWbE5jXzVfOXQ4bXV1OWFtSC1obVNJVXVNNXlkUVViSGc4ZkE?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT24weGI0QzFyRWhUeXE1bnBIR3pmM3pXcFRmOU9KS0FmT1Bid1RyaHlBejd4NG94SEFjekdBN0xnYzd0WDFESUgxYU8xMGpOUGxCTmNDM0dUS3daUFlocTVpNUtKMUhtd1JZVlpsRE9HUlZWbTdfejVqX0ZSaVNpLXROMUVTUDJZTUpjM1k4ZGxFNURjV2RkOFZzRFJzQmM4WHdCUDZ3UkxEbTVGUXN0UVZlV0hQUlZ1TWc?oc=5"
       ]
     },
     {
-      "time": "2026-12-28 10:16",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah military commander Abu Issa killed in Israeli strike - Global News",
-      "sources": [
-        "Global News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVh1MXVvUF9nSVJNdXNSV0EtOVdRaWRyZWlBSldnWC1Dd2NfTUJlWlFYVUhLajAxR2NYdUdaX1hfUmhKU1hvS3NUX1lsM3VwWmlQNkNVVHNPVDJCT1hfcEdVNERMSElNU0FRVS0tWDAzWDlRZWpxcU4wcGtiVGJQRy0zN3JBal8wdE9XeUluSkMtSkh4bzIyU1AzRjg0UzdHR0E?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 10:05",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Lebanese security sources report Israeli strikes in Beirut's southern suburbs; IDF source denies - The Times of Israel",
-      "sources": [
-        "The Times of Israel"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlRBdFVfcW1ZSmZjNFFCU3RadTU5aGdmZ2V3ZmtPUURjX29lZWh1LVNHRDhKNE4xOEJLT0pXYmpubm51YU1CN2RKcXI3MFUwaGU0QVJxc2RnVHprMTlyTlhsYkx3UExIN0w5MHRTVkJZZXRSdjFOOGpmX3dxcG9ZWnlQWmxkcEJwOTB5XzE0OVYzaHg2UDJuOGJiUVFFVXNnUWdUQlhGTTdSa2IzSW5OUjhMN25FLXJwSlJtdXNKelpkN2c?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:55",
-      "actor": "未明确",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Three blasts destroy buildings in Lebanon’s Beirut suburbs - Al Jazeera",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGtWSVNRMkFsQkdNcUlmWkZNclpzd0c1NWdQb3ZLY1pFWEV4Qm5GUHVIZUpldWotakJNY2ZhTDVXSUNrODJ5ckNjTGxXRmhpTkJXSUtuZWZmNF9lVFBJOFI4eTFINXoxNElfaHVEQ3NqVjlWc0hYNGFWcHFmcHdhX1BhVVE4dzc5blZmOV83QXBfZkV4cVE2aFF2TTBodEFZ0gGmAUFVX3lxTE8zWlJTWEdCWVVORjRDY19yQVVBTERNQl9nQndIYjBrS1ZSSXdQOG9oSlJmTkFjLTlKWlFudzdNNkVYVTVYdTRHQk1Sc0NraXYtekFoYTdBOEs4eGRwWEZBb2xiNXltLUdlbUpyMHVOQW5BeEU0Z2JFaVNGWGttQ08tMk9jcGNrQ0FJZmFER01YS3gxV2NNZ2FPN0I4bGhZT3BWSnBsUVE?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:54",
-      "actor": "Israel",
-      "action": "发射",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel launches fresh strikes on Beirut as explosions rock Hezbollah stronghold - Gulf News",
-      "sources": [
-        "Gulf News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd29BZWlBZmJPN29scHdUby0zQnA1cEFuWmVrNXZDOWJScnpvVk05bE5uQU03NXRjcERjdjBWQUdWQ28wUUhvLUlWb0trMDVyUDNHaU1jOUJfeUNrWTBTNFlXUzZPY2oybVh0cXdsdHdnNThTX3NHdXJDQjRaQVBpUU82OVNZSHEtczZVZHVtdjNVdVQ1WXJqSVQ1T29kMlF4c0t3M0VKTTFuY2cxanE3Rm5KT1lzQ0dka0phV1Iwc0HSAdMBQVVfeXFMUHN2Zy1CVFpMa0thQ1UtazlLTHdZZ3VRSjgtT1ZyZnZoWnlwV2tvYmpyVEYtWm45RjBiQnFmM3BRdFBMdTdES2doVThsS1dYcFVDNFl1NVAxSXRfWVdnYmtIVW1XTlFYbEw1VTVaY3RFVnk1M0FOZjN2WlJUb0tFX0tBancwRTY3T1pPWUo3dnVuQ2tZNUF6UmFFYUZ3Q2JsYmNaejB5dUJZMnNPUm1KNjhkdjQ4a1ZXZ2pKT01MY0xIaFh1MjdtOE1XMHBNMF9XMFF4MA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:50",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "'I liked it': Trump backs Israel strike that killed Hezbollah chief of staff - The Times of India",
-      "sources": [
-        "The Times of India"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEQ0a1pSUnoxNTBkQmJRTG9uR0RrV0tidkR3SlIwalI5S1g0ZlpWUnpmTEltbG0xNW1vV05CaElGVjBwVGRSMUtCbnFKby1LeDJVaHY2YU5LMm1xMnpjcFY0X0tlX2hxdExWTGZzcTZqXzR5b3dncmJwTXg5T2pfaFJ2dkpOa2lCZG5jMnpnVWpTQ2NUNmg4dE9GZEJlSjBrX2swbmVOa0pxYzM0V0ZKLXJCdFZNVHZwYWtIbUtzQ1hYT0pPR1lwQnpnSXF6LVdTQS1PNWVnYVB4TVFiRW9sdmpUcHU3ZWdQ0gHuAUFVX3lxTFBleVpQaXJvMnBIMFEyS0I0YWVYb2NBcWczeE83UW5zNVRxOVZLTFhYcFhzcUVhSzA5VkpPRXR5M0VrRVJ3bUpvck5mODBOYUJXZ1FuWE8xV2Zrd2VHMXVKeE8zVnlkbjdzMzJNSGQ4R00yZlV3b240d09WUm1OY1FLSGw5RTUtVGRLMXFFWU9NbUdXU0NEMHdBd2JJT3d6aHF3bG5DWUJTMHg2SmNid1JYbUhtNFdNT2xmb3ZfenN3bjd2akktUEQ4RVppV25jX2VmdC1xZjZYM1R6d0FuZ3VyeTlFMkJpek5lMjdHX0E?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:49",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah says military chief Abu Issa killed in Israeli strike - Daily Voice Of Asia",
-      "sources": [
-        "Daily Voice Of Asia"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGhOY0hQVXFLcFJPUjBOa2xURHZrZnNFby0tVTNGRXVVdGJnQ3BnTXRzTHdHMWI1Y2VXcFpCZjI4N0lEM1JTQmxteXJCTlRRRnZoc0hwelJydnFQbk5CdE5xRXlBdDBUUmF0VDVoVUhOR3MxNUZuZ0RZXzBoTHNmcVVvT0tFQXIzZ2lnME5EOXV2N0NsVmwwcEJn?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:40",
-      "actor": "Hezbollah",
-      "action": "通报",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "3 explosions rock Hezbollah stronghold in Beirut - TRT World",
-      "sources": [
-        "TRT World"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CN3hHbG1OVERLcF9YaDRpN182NER0UW1yUE94NGJwQWh6TVlSNjZiMTI2RnFyMlFGRV9fMXduSnhjUXI1bkFJcnZmN0p3Sy0wYU0wT3dXT2g?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:32",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "'Fine With It, Liked It...': Trump Backs Israeli Strike That Killed Hezbollah Chief of Staff, Bilal Abu Issa - Republic World",
-      "sources": [
-        "Republic World"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSGM3dmRqUFNoSnJ4WGdRa2tPZ0pJQmw2SGZVX0hWMERnZ0dMVGZsdmFTblBzbzhzQm9ERkN3cTBoLXpWR2YyX2JfR2FwVW5hQUhmWG1leWR3cFJaLTY5TWttaWIwNGo5UnZOV0d4ZUtGZmRJcnBFWnlWejdNWTB6V2VucXp3andFSGU4ZjBFX3BRcTRlVmZydTJtUm5uWmhzR0hHOUhDeUNjY3UxYUJLUkN2WDI4eTdpNmwtWDBFVTV5bFlRQjRYU0JydTdpaWxWLXRnckNRczlLaUNJTmJKbkk5Q3NIZDBTTEFJb3dlU0PSAfYBQVVfeXFMTnRXUlBhQkF3aEFsVk9yaFcxeXBtSE9HQ0tRY0djU0h0SkJtU1I5bUsxdVh5WDVMVG9XM0dpNnRwNnlIX1JKckRVcFZxR3VwaHVPb1RwR0RVb3JaSGFIQVdxLUVxcmR6TGtwdWhfRlhTV1RyeGhnR3htNkVnMkp4M0ZoTnJvWktNbndxU0xic2FQWTQ5Q0xrU2x1VTlKZjRkXzg5WjV0MW8wS0xtVXczNjhKYV8xYVBPMzNxcjhhZzVyMnpzOGxRSnBMU3o0NEp2TjVhbl9DODhOOUc2OGsyU3o4UlZNV3BkblpMd3BXejE0OFNYZXdn?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:26",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Large fire near Beirut after Lebanese sources report strikes, no Israeli confirmation - Arab News",
-      "sources": [
-        "Arab News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1FjMGVjYWhOR0JxYlhqUzVTVm90NnpxbGNTbDV2ZDVwQmNLTFAzZUpWS0tsSDdxTkVYdXZXSFhYWl8xR2VFTXhsSXBkWk1GNFpxRmhmeElqSkl5N0dmVmRHSFlOc2Z0YjZxdE9sZEM1UFd3Q3dFai1WWHVqQ3pBLUhnQkcySmxsQ2YwSGtoaDNxTWJHNjZKSFJRYlNXMDk1MTBMRlpNLUY2M1ZzOWd6Z3FuUGRUTHZrSUNWSXpoNXNuS01ZMUZxRQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:13",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah | The Guardian coverage analysed - NewsCord",
-      "sources": [
-        "NewsCord",
-        "The Guardian"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZajNqUXRMN1N1Sk9OTUVsZHlXZ1RyeFd5ZFRJMXdHZUp1dEZRVVcwUVZ5eFlCT0RUc0hxSkFlUnFXQUJFSnpYQkxOVmlwODlaRTQ5NWtYcGN0dm4zbTNjMlllWFF0WFBqRUs2cnVBTXFXTVhObS14NHcxbXdMdk0?oc=5",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlRZd0cwTm9lRFNKVUI2cDY4ZnYtQ3EtLXFDR09YdnFYRy1kSjdHUHRYVG1kYW5qdWNmVXMwSUFMNnBsUC1BT2g0TF81RHBEdGVHa2dBYjNzaDljdXhiX19UYk0xS1NLUHNfSldwanM3ak9rTnp4M0lhMld1SjIwaGRoNVZCOVBkWFJ3YUxSUGtDaDdMR0FWd1RBd21BTVQyX3JrdWlaSXMtTEMzT29xQ2tDSGJUcnRsemllUThRY1AzUQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 09:13",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel strikes east Lebanon after evacuation warning following death of Hezbollah commander - NewsCord",
-      "sources": [
-        "NewsCord"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEX0d1bEtRZG9yNUpMMkktczI5bnVaeGZ4SWZwdHlqXzdJT0dSZk5Bd3JMSHViTWhtVnFMblJEakplX2pORU0yX05ualoxMkQ3TFFsRV9hMVVrd0gta3lmNFRPUThUVGdLTzJBZWpoYjR3Wm9WQTMwdDc4bWk3THc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 08:43",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Beirut",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah MP Says Chemicals at Beirut Factory Caused Explosions, Not IDF Strikes - Haaretz",
-      "sources": [
-        "Haaretz"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTVhZS3Ztb1k4WmdLd3FBS0xFUGdMNzNjVHRndVJZZExrcmFPNWZRV3pOei1GWmZtb0lZRjNBS2RiMTRNYlhKelVOSFFjRlBvWlN1ZVV2eThYR0h3WWduS3VCeE5GMERydTRubUdrbURPWm9oMmIwVFdBdUc3alB3UDNDLTR1VkU5cENUc1haeG1qNFVQTTg3UjNoZGdPY2JmMkVqRkp0UGpZR2V4bnRKcWZmOWg0YTNtaUM3V29MLUVWNE1IcnYyNFBDTTc1cWZPMjVtZEN5WUI4WUwxZmdIRjhnSXA5akpEUWhXeUtFZjRvLWYwcmww?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 08:26",
-      "actor": "US",
-      "action": "通报",
-      "place": "Tehran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Trump: Iran in ‘Dangerous Territory,’ Tehran Vows 'Stronger' Nuclear Work - Breitbart",
-      "sources": [
-        "Breitbart"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNUNOemRkZE9rMm5YSjVkTGhDLTdzejR2Y0VYai1hb1dscHQ2a0xQdGs0cGloWHdKOGpKY0poZ0JnOEJmU1o4b1poT3pQRlRuT0JqNFE3amx4cXpVR2lha0hKbkUtX3ZlWkcycTA5QS1ORmY2S0x4OS1nemd5V2ZGNHUyZ1h5VDVSWU5kNFJpMkZJTllVUERKUmFySHVudUR6SzhCaGxmeVBzTlVpaGZCZ3M0V0ppRUVxTXFlc2RKY0FBUWNfeTlSUXk1YmVQaWQ3M1VLVQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 08:12",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah lawmaker blames Beirut explosions on factory fire after Israel denies strikes - Ynetnews",
-      "sources": [
-        "Ynetnews"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oUmEtUWNidXlta0FQOGlXUkE0WFdsbVpiSzR6UXFRdE1oNkJWSHNOdXVxTmJsTHhfX01Ub3hXT2ZUM2wzUjdwT054aTd1b0FzTjNCeVd3?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 08:04",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Fresh Israeli strikes reported in Beirut day after Hezbollah commander's killing | World News - Hindustan Times",
-      "sources": [
-        "Hindustan Times"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUzVXbHVPNkZNNXR6Q1ZEMjdRbTFaM2J2eHBGaTdvcHAwbU5uRGpsS2Y4UE82WVR2MFVnanRIUE1qeHdFUmc0eXBYOHowaEtqVnZBUUVEeVFYbzFiaVgycUVkeUFGS1NSdmNWbnRrZVJEWVFiaTNXU2hLczU4a1NKeEJwY0lKQ0hmdlkwSjV5OGJGZXYzdTdxTkJhRlp1UWJ6anBncVpnYlR5LTVNTHNUTExHdTQtQmlmY253aWxScUdkNnNQNnM4YTFhOFZwRzlmZVZWakhJUjhOZ9IB3wFBVV95cUxNdzhvY1drZTBRWVhSTEE3VktLb2tPRC1QaUhPTy1selBFSGhUaXpmd05TWVlWYkE0U0NucVVBLWYwcmpmdlJKOVhOOUxkS1BfYmIyMVR3c1JZUGxKUjFxektPMzRPeGRIaFhxM0QzLTBkek1YR3NZeVVpeGEweld4bEhPV09VODJzdlFKWmt2VkxBeVRvbVIzUVNNbjNQNWdxSTdLSm5jUUR2WlhfcDVKaDJBdUJNeHJobzhsMkhlNUVjTUllcFFDSUhGalFMV2NLRUY1a0dZZnVJQUhPcl9z?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 08:02",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon - Sky News",
-      "sources": [
-        "Sky News"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWkdXQ19WNFhZLXh4TTl4VGZLX1JQc3ZxSmV0dTlldWlaSHV5cUY4ZVhKbGNJbHc5Mm5sZ2JUTFZ1QWxCR1dZajF2ZWJqR2tQcE9RRnlsSDBNaEZOUUx4ajhMT0ZGN0phc1N0dW10ek5YNlB2QlF4cWUxNUZoZmNTekV2QWxLRUtLS2hZTFhIUDNPWEZXVnpabDBKakM5Z0dWVElUWV8wUEZBS2s0TGozVWxIZXBzU0RXNnVCRzNGaw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:59",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Jerusalem",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut - The Jerusalem Post",
-      "sources": [
-        "The Jerusalem Post"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmNDBENnJTVTNQSV9keVZJaEJBVWVaRmR2VEQzWFgyYVZqNHh5b3RxREpkUDBpVXBTRXZmUjgyakJ4bHdKVjNmeVFUNDV2bTRSOUZ2ZEpNUC1pUjRSd05XRmVlY0RCUUpkcFh2NWhR?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:44",
-      "actor": "US",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "US Air Force Study Reveals Planning, Targeting And Weapons Shortfalls In Iran War | Report - The Times of India",
-      "sources": [
-        "The Times of India"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZTNhUWp0clBUWFB2anplUGdWbV9INWNOZWhTMEhoSWdDdWZxYmtXSjJPb2p3cVlkaDU3ZzlDV25JRFNER2VKNWhqMEtGWDE0dEt0eVByY01XTmZ1QnhpQ1hYTERNVVlQY2p2TVRBSkwyWGpRMWlTOEc1cU1uTUNPTFVSbmN6OE9ENmNlWGczSVpvRjFSUnA1VGNrZHBtc29ZNi1zdHFKSmNiS1k4eDB5ZXl3REVjUHlrTWtLMi1vQkpRVGg0YjRQREZMX1pCbmwyYnBoblFQUl9hYnpzdTkxNWg0QXdjVTFla3F5Zm96WE1Qa0U3SllOcERoaWnSAYICQVVfeXFMUHRmMEFQaEc4d1JWeVVHX0Y1bE9kbnJYWHAteFEwZVNHUjZ4Q014RlpyOVBVNlNTMnY5eU9vYXJHdWlaSU5rd1ZhWmdXeDZGMVJia1c3V1dRUl9Ld1ZWS19ZN1pUcXpqMUJ4eno5WVVWcEZwdHdVVi1yMVRlVlI1Tk1pWEZlai1xYjN1dC1YeVBsVnctVUpJTzZVUmVNcjFtc0ZGcHBsMHpXRkdFc0hzY1paX2UwLTAtaXhPMHZmOEx3SVg3VEtXdHNnVUYtZDB2cVFVYU83ZzJKYkE4Rm9CektzLUtXY3RNbmNVbzBybVZFQUdQaFhXcVlJT3drZlpIQUNn?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:40",
-      "actor": "Israel",
-      "action": "发射",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel launches three airstrikes on Beirut’s Dahiyeh - Iran International",
-      "sources": [
-        "Iran International"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5NHBGTDBRRThMb1d4MzZja2pwUVVpYUdaOFdNR29sN0F4dkV5cTc1MjJrODhmWEE3eXdVRTNJUWZNaDFZckVBYWhxT0VydDBHa1E?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:37",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel Kills Hezbollah Commander Mohammad Ali Sharf, Hezbollah Confirms: 50 outlets compared - NewsCord",
-      "sources": [
-        "NewsCord"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT1RKdzZDWHpmR0hmWVQ4THV6ck5IOHJqMlFyUTZZM1VSMXBVbFl6d1pOckM5ZDdmOXpMUDVNakxzVW9CaDNKWUw5Tmt2VDVyTmhsekxjaGMwdzdLUHFGeWlLZDBNbUdoTkYxVmlnLUxSa1NJUDVwSl9jNHFBRzVtYTRBSEpaMEM1bFpfZGllNl9CaFlPVDJKbldTakIxMVFOV3RPSURyZ3k2QVR4ZHJ4bWZwMnpRLTA2ZXFaM3BYZ25oUQ?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:36",
-      "actor": "Israel",
-      "action": "空袭",
-      "place": "Jerusalem",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "IDF carries out series of targeted strikes as Gadi Eisenkot takes office - The Jerusalem Post",
-      "sources": [
-        "The Jerusalem Post",
-        "The Jerusalem Post"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZenpEdGlwS2p3bWxHWjhFaElYQmhyVko3X0dIWXdiaEE2a0VhNlhBeGREcHlXcWphY0tTTzRQb0dkaWZid1JsMm1GdElOa1FUTmdHR2FfQTIwM09CSGQ1YmxmY19xSVE3cDk2ZXVB?oc=5",
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZenpEdGlwS2p3bWxHWjhFaElYQmhyVko3X0dIWXdiaEE2a0VhNlhBeGREcHlXcWphY0tTTzRQb0dkaWZid1JsMm1GdElOa1FUTmdHR2FfQTIwM09CSGQ1YmxmY19xSVE3cDk2ZXVB?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:21",
-      "actor": "Iran",
-      "action": "通报",
-      "place": "Iran",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Maritime security incidents in Middle East waters reach 251 since March - Iran International",
-      "sources": [
-        "Iran International"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JaF9tYUZkZ0dndmFBOGI0MTl2OXVRRUNxOEVXMGhTejlIeER0RzBCVld4R3VmZ2lJcVJCZXBEN3VSMktOTHhwU0xtSlZzYkNjTnc?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:14",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news - hngnews.com",
-      "sources": [
-        "hngnews.com"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa0Foa1NWRl90eGhwalVJUGI1dWJIR3p6RDZFcjVTNHV4SFowUEstMHBZWlBXcXc5QWxqbEl2SnNxbUVmX0xUODF6dnR2RjNhTXVQbTNkTGVmMkt0MlE0MEJwSFdELUs5X2dBYnFLSS0xY0VjVl9JYlFPRTRMZ29Yc3dyOGpLd0FoM2RGS3lVYWlIOTJHVW4zc1hTb1RwVllKV0RRaHMzRFJlbzFOWEZVd0ZhMXFyank2d2d2c1gwdnl6MlBHbHE2NTZuQUNmUWNaMG5RQ1pmdlNudG9mbDgxQlFuSXNPN0J0Q1Rma3F4NDMtV2pSNjEyOWtEb1hrdXZaNXotRl95dmxuZlh0V0E?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 07:03",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Hezbollah holds funeral of top commander killed by Israel - Yahoo News Canada",
-      "sources": [
-        "Yahoo News Canada"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT2x2NUZuYjlpTUF2b2JxdV9OZDZaRTlkODNsemN1RDlaMGlieWY2T1pFa1ZfSEFkb0FnR3dLTlQ4eWt2dVBieEJIUW9NUzUxM3F3TlJnbWtYN2VwaWg0MFc1SUpvQU9yQm0yVzQ5dFBOb2F3aEZWQk9QMFVrVmNuTkhWblA?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 06:31",
-      "actor": "US",
-      "action": "空袭",
-      "place": "Israel",
-      "result": "伤亡",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Israeli media claims US gave green light for strike that killed a Hezbollah commander - Türkiye Today",
-      "sources": [
-        "Türkiye Today"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS3VLSVF4bTQyVC1CTkJaM3l0SkFJN21kemtHWVZadWN0VWNPem91OXZUaFhyRmlaNENrSkdVRlM1NklucFhGRTJoTnZQM3JwR2otWWowMUlzdDR0NWozZHBNU0ZIWnliZEQzc3lkOXpsalhlYXM5cTNQVS1sTG4wVjZyUThnUE9JV1VPcXV3dUxhYTVXVWpVZXJ1M3Q4ODdPUWp1dkNQTmNZYWFEb3BZYndsOUFGdUdsSTdWNzlKakhXRFFGVnhB?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 06:26",
-      "actor": "Israel",
-      "action": "通报",
-      "place": "Israel",
-      "result": "待确认",
-      "confidence": "C",
-      "confidenceNote": "C 现场初报待核实",
-      "headline": "Weeks of planning, an unexpected twist: Inside Israel's killing of Hezbollah's military chief - Ynetnews",
-      "sources": [
-        "Ynetnews"
-      ],
-      "links": [
-        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Za2plMWN0NG11NXlmNmE4ZzFOS3BtSlJFMkVPeUhTQzlvZzZtMEhjS055TzJ3Wk8tOE4yRTZNUE1RSzJTeUxwU3FZd1cyUkx4ZGpoNEtodw?oc=5"
-      ]
-    },
-    {
-      "time": "2026-12-28 06:24",
+      "time": "2026-12-28 22:42",
       "actor": "未明确",
       "action": "通报",
       "place": "未明确",
       "result": "待确认",
       "confidence": "C",
       "confidenceNote": "C 现场初报待核实",
-      "headline": "Opinion | Editorial • Eisenkot, military assassinations are not the way - Haaretz",
+      "headline": "War around the world in 2026: Conflict deepens humanitarian crises - upi",
       "sources": [
-        "Haaretz"
+        "upi",
+        "upi"
       ],
       "links": [
-        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVkFFemhJU2pwak80LW9Ea0x4T3RlNzFqX3hFbGNzSWQzWlo5dkdTUjYyekJsWUh5aFpWRklkSmJWUThtYUltX1A0WTR4RmZMbTRKRHVDQWw5N0tKWnFScmhBX0tidF9DNUY1S2R3blQ0Y2MwVXdOa1NYbS00ME16ZjIyUG0yNWQzbGNqdll6YXEtZHR5bTFwSS14dWhOSTZmRlVObEpiek0wUGd6MlF3Ump1SzlwaVc4Q2pCUm5DSmNraTRLSTk4dkFocmR0VS1mZEhRT2g2NVhjVTZ1UVNNMQ?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHhNMzBPcklUNGswQncxYmZfSjE1UDlQVV9KWlc4b2lMN25PRXBSYWRnSF9aaWdublhGT3djQTB5dzJlS21DbldFLS1EMXBqazZldkF4c3M5MWZJeVY4SFIxczJ1UldlaE5EQjB5aFRtQmR0T29EeFplcWFXSWZOemU5cWR4MEIzTFZSZHVabmhiN25zRXdaWERWLW9aSEpyTlVYRzZIYzVNZHdPLTRMMm4wWnRnV1M3R0HSAb8BQVVfeXFMTk9BTC0wMzNIUjdneU1JOEtjS1NoU2tGTGQyNzRtVjM2MWd5bkRWTDV3YXpTNDBYVlItSjQ5N2tUaTR5amN2eUk3WGcxOXVqalRLYWxTT2VEVENmbGVoZHU5cnlUSDFvS2RUbl90eU5PdXI1Yk93VzNOT2NvcVdRRkpEWGJvTjRjYmFDR0w0U1ZwM0pJSDE5R0t5MF94WVRJMWRMc1NDc2RvUUE3Y1h5TkJERlZMY2hJVnRQdjc1eDA?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHhNMzBPcklUNGswQncxYmZfSjE1UDlQVV9KWlc4b2lMN25PRXBSYWRnSF9aaWdublhGT3djQTB5dzJlS21DbldFLS1EMXBqazZldkF4c3M5MWZJeVY4SFIxczJ1UldlaE5EQjB5aFRtQmR0T29EeFplcWFXSWZOemU5cWR4MEIzTFZSZHVabmhiN25zRXdaWERWLW9aSEpyTlVYRzZIYzVNZHdPLTRMMm4wWnRnV1M3R0HSAb8BQVVfeXFMTk9BTC0wMzNIUjdneU1JOEtjS1NoU2tGTGQyNzRtVjM2MWd5bkRWTDV3YXpTNDBYVlItSjQ5N2tUaTR5amN2eUk3WGcxOXVqalRLYWxTT2VEVENmbGVoZHU5cnlUSDFvS2RUbl90eU5PdXI1Yk93VzNOT2NvcVdRRkpEWGJvTjRjYmFDR0w0U1ZwM0pJSDE5R0t5MF94WVRJMWRMc1NDc2RvUUE3Y1h5TkJERlZMY2hJVnRQdjc1eDA?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 22:26",
+      "actor": "US",
+      "action": "通报",
+      "place": "Iran",
+      "result": "待确认",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "Report: Iran conflict exposed critical weaknesses in US military - World Israel News",
+      "sources": [
+        "World Israel News"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWJORzM5eDZUdXQwTmhHNHZiUjl0elZfbk1QbWdYOVNXUENkS29qcVl5anNPbmJLY1JFdDJHVDNDMTZKa0otN3pYeW9FSGZ4SXpCUmhqTkQ3eHRnQzVvb0MzdmxtRjRRaG9jLVlGVU5kaGN0T0FqZDNQSWpFNXhsU2liV3g3eGxQNWdXXzVxeHZ4UWxtSmNF0gGcAUFVX3lxTE5SNTlIR3FOZ3AtREl2ZHJOVXlzV1V0VHRCaXpveXpJc050VWJZT0c2WU9GdVJyb0JtQ0VFWHpNaDVsWHdPY0ZwajdsQm1zU3BIOXpaT0UxVnpPdVNLR01EM3huRjZrVm5KNXFGdDZreVdWbWdaQ0dGZWtDZGtDN28wWEZaVUdFR0ZTQmJVWUxUUXcwOWk3T3Y4YzZEaw?oc=5"
+      ]
+    },
+    {
+      "time": "2026-12-28 22:09",
+      "actor": "未明确",
+      "action": "空袭",
+      "place": "Yemen",
+      "result": "伤亡",
+      "confidence": "C",
+      "confidenceNote": "C 现场初报待核实",
+      "headline": "12 killed in airstrike at Yemeni market, and other Mideast news - Audacy",
+      "sources": [
+        "Audacy"
+      ],
+      "links": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGNySjJ0NWNrZ2tTR2ZIaWpaYm16ZmRJdmRtRHd6NVQ5ZDgwUjhneEVuRjE5OGdXYWx1cDJWMGRONm9Qdy1qZWV2aXdqa041SFE3XzVjcmtYVWstamRsU00tT1BtNWpDMGsxT0F5YzZNQUdjTm9kdEJ2OWdoWDBUNHNlTWlhUzdDRUVLbm1MZWhVdzU5UDVxUFl0TVdKVkxobEhSaUtFNHduWUdVUWFPdUphTTl1ZUJWY1RJ?oc=5"
       ]
     }
   ]
